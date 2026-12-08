@@ -104,6 +104,11 @@ h2{margin:0 0 8px;font-size:22px;font-weight:650;letter-spacing:-.02em;color:#ff
 .det h3{margin:16px 0 6px;font-size:11px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
 .det p{margin:0;color:#f4f4f5}
 .src{list-style:none;margin:0;padding:0}
+.hostile{margin:10px 0 0;padding:10px 14px;border:1px solid #3a2a12;border-left:3px solid #F59E0B;border-radius:10px;background:#1a1208}
+.hostile-label{margin:0 0 4px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#FBBF24}
+.hostile-claim{margin:0;font-style:italic;color:#f4f4f5}
+.hostile-note{margin:6px 0 0;font-size:13px;color:var(--mute)}
+@media (max-width:520px){.hostile{padding:9px 12px}}
 .src li{margin:0 0 8px}
 .src a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#000;color:#fff;text-decoration:none}
 .src a:hover{border-color:var(--line-strong)}
@@ -294,7 +299,21 @@ function build(D){
     head.appendChild(el("p","one",s.oneLiner||""));
     head.appendChild(meter(s.veracity,s.label,false));
     var det=el("div","det");
-    [["What happened",s.whatHappened],["Why this rating",s.whyRating],["What it means",s.assessment]].forEach(function(p){
+    function hostileBoxes(list){
+      if(!Array.isArray(list))return;
+      list.forEach(function(h){
+        if(!h||!h.claim)return;
+        var box=el("div","hostile");
+        box.setAttribute("role","note");
+        box.appendChild(el("div","hostile-label","Unreliable source \u00b7 1/5"));
+        box.appendChild(el("p","hostile-claim",(h.source?h.source+": ":"")+h.claim));
+        if(h.note)box.appendChild(el("p","hostile-note",h.note));
+        det.appendChild(box);
+      });
+    }
+    if(s.whatHappened){det.appendChild(el("h3",null,"What happened"));det.appendChild(el("p",null,s.whatHappened))}
+    hostileBoxes(s.hostileClaims);
+    [["Why this rating",s.whyRating],["What it means",s.assessment]].forEach(function(p){
       if(p[1]){det.appendChild(el("h3",null,p[0]));det.appendChild(el("p",null,p[1]))}
     });
     if(s.sources&&s.sources.length){det.appendChild(el("h3",null,"Sources"));det.appendChild(srcList(s.sources))}
