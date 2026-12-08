@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>X-World Brief</title>
-<meta name="description" content="Facts first, from any source that earns it. Every story carries a veracity rating.">
+<meta name="description" content="Daily summary of the most significant world, defense, U.S., market, and technology developments, from a wide range of sources, with a veracity rating on every story.">
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
 <meta property="og:title" content="X-World Brief">
-<meta property="og:description" content="Facts first, from any source that earns it. Every story carries a veracity rating.">
+<meta property="og:description" content="Daily summary of the most significant world, defense, U.S., market, and technology developments, from a wide range of sources, with a veracity rating on every story.">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 :root{
@@ -242,7 +242,7 @@ function build(D){
   setCover(D);
   document.getElementById("date").textContent=D.date||"";
   document.getElementById("tag").textContent=D.tagline||"";
-  document.getElementById("win").textContent=D.window||"";
+  {const w=document.getElementById("win");w.textContent=D.window||"";w.hidden=!D.window;}
   if(D.date)document.title="X-World Brief, "+D.date;
   var items=D.items||[];
   if(items.length){
