@@ -1,0 +1,448 @@
+{
+ "date": "Mon Dec 7, 2026",
+ "tagline": "Facts first, from any source that earns it. Every story carries a veracity rating.",
+ "window": "Covers the 24 hours before publication.",
+ "items": [
+  {
+   "id": "hormuz-tankers",
+   "category": "World",
+   "headline": "Tankers hit off the UAE; US disables a ship running its Iran blockade",
+   "short": "Tankers hit off the UAE; US disables a blockade runner",
+   "oneLiner": "At least five anchored tankers were struck by projectiles off the UAE's east coast Dec 4–6. Attacker not identified.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "UK Maritime Trade Operations (UKMTO), the Royal Navy's shipping-safety center, logged projectile strikes on tankers at anchor 9–18 nautical miles east of Fujairah, off Dibba and off Khor Fakkan in advisories 230–234 (Dec 4–6). One crew member was injured, three were hospitalized and one ship caught fire. The maritime security firm Marisks counts up to six attacks in about 48 hours; the Indian-flagged supertanker Desh Viraat was hit and all 33 crew are safe. Separately, US Central Command (CENTCOM) says a US aircraft disabled the Angola-flagged tanker Fogas in the Gulf of Oman on Dec 6 after warnings, with no injuries. CENTCOM says it has redirected 166 ships and disabled seven since July, and blocked more than $35 billion of Iranian crude in 2026.",
+   "whyRating": "Both events come from official primary records: UKMTO's incident log and CENTCOM's own release. It stops at 4/5 because no one has been officially named as responsible for the tanker strikes.",
+   "assessment": "The strikes hit a major anchorage and ship-to-ship transfer area just outside the Strait of Hormuz, which tends to raise insurance and routing costs even when cargo keeps moving. A naval analyst notes Fogas was under US Treasury sanctions and had gaps in its ship-tracking (AIS) record. Al-Monitor reports the US asked Turkey and Pakistan to close their borders with Iran; both are seen as unlikely to comply. What to watch: official attribution, and oil prices (Brent crude sat near $91–94).",
+   "sources": [
+    {
+     "label": "UKMTO incident log",
+     "url": "https://www.ukmto.org/recent-incidents?gsid=ee1adc78-f558-4250-8d34-a9d25d546a89",
+     "kind": "Primary"
+    },
+    {
+     "label": "CENTCOM release (DVIDS)",
+     "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+     "kind": "Primary"
+    },
+    {
+     "label": "CrewMirror, maritime trade press",
+     "url": "https://crewmirror.com/six-tanker-attacks-reported-off-uae-east-coast-in-48-hours/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Matt Burnell, naval analyst (X)",
+     "url": "https://x.com/mdburnell/status/2129675098613322030",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "f16-hormuz",
+   "category": "Defense",
+   "headline": "US F-16 lost near Hormuz was hit by another US aircraft, military says",
+   "short": "US F-16 near Hormuz was hit by a US jet, military says",
+   "oneLiner": "US Central Command's early finding is a targeting error. Earlier anonymous reports blamed an Iranian missile.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "US Central Command (CENTCOM) said Sunday the F-16 pilot ejected on Dec 4 \"due to incorrect targeting by another U.S. aircraft\" while Iran's Revolutionary Guard (IRGC) was launching drones and missiles. An uncrewed surface vessel recovered the pilot, who is in good condition. The Pentagon is using the term \"incorrect targeting\" rather than \"friendly fire.\"",
+   "whyRating": "CENTCOM is the primary source, but its finding is preliminary and comes from the party under scrutiny. On Dec 4 the Washington Post, citing one unnamed US official, reported a likely Iranian surface-to-air missile (SAM). NBC, citing two unnamed officials, said it was unclear anything hit the jet. Both of those reports rest on anonymous officials, so they count as single-source (2/5).",
+   "assessment": "The best-supported explanation is a US-on-US engagement in crowded airspace. What to watch: the final investigation and any radar or flight data that settles the missile question.",
+   "sources": [
+    {
+     "label": "CBS, quoting CENTCOM",
+     "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Iran International on the Washington Post claim",
+     "url": "https://www.iranintl.com/en/202612042881",
+     "kind": "Independent"
+    },
+    {
+     "label": "Russell Shaw, analyst, quoting NBC (X)",
+     "url": "https://x.com/therussellshaw/status/2129809730067718618",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT Middle East Observer (X)",
+     "url": "https://x.com/osintmeobserver/status/2129757333395738864",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "category": "World",
+   "headline": "Ukraine: think tank sees Russian advances stalling",
+   "short": "Russian advances in Ukraine stalling, think tank says",
+   "oneLiner": "The Institute for the Study of War says Ukraine holds the initiative in several sectors. Russian strikes continued overnight.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "The Institute for the Study of War (ISW), a Washington think tank that maps the war from public evidence, said on Dec 6 that Russian forces are generally not advancing on the Kharkiv, Lyman, Sloviansk, Kostiantynivka and southern fronts, and that Ukraine has the initiative in several sectors. ISW estimates Russian losses above 40,000 a month since July. Ukrainian officials report 13 killed and 62 injured in a day, and 127 drones launched overnight, 117 of them shot down. Ukraine's top commander says Ukrainian losses are down 25%, and that Russia took 1,700 km² this year while Ukraine retook 1,200 km². President Zelensky says the US did not invite him to the Dec 14–15 G20 summit in Miami; Putin was invited but is not expected, and Foreign Minister Lavrov will attend. The CIA director expects no serious talks with Putin before spring.",
+   "whyRating": "ISW's work is analysis of public evidence. Casualty and territory numbers come from Ukrainian officials. A pro-Ukraine analyst says the pro-war Russian channel Rybar acknowledged Ukrainian flags in two villages, Komar and Fedorivka, but that rests on one account's summary.",
+   "assessment": "The war remains a grind with no date set for talks. Winter strikes on power grids, and the supply of air-defense interceptors, are the main variables to watch.",
+   "sources": [
+    {
+     "label": "ISW assessment, Dec 6",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-6-2026/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/",
+     "kind": "Independent"
+    },
+    {
+     "label": "WW3finalboss on Rybar (X)",
+     "url": "https://x.com/WW3finalboss/status/2129532390766698637",
+     "kind": "OSINT"
+    },
+    {
+     "label": "New Voice of Ukraine on the G20",
+     "url": "https://english.nv.ua/nation/zelenskyy-confirms-no-u-s-invitation-to-g20-summit-remains-open-to-meeting-putin-50665611.html",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "israel-eisenkot",
+   "category": "World",
+   "headline": "Israel: Eisenkot says he has formed a government; vote expected Wednesday",
+   "short": "Eisenkot says he has formed an Israeli government",
+   "oneLiner": "His bloc holds 47 seats and needs one Arab party's votes plus another's abstention to pass.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Gadi Eisenkot told President Herzog he had formed a government shortly before his deadline, and Haaretz published his statement. His bloc has 47 seats in Israel's parliament (the Knesset), against 53 for Prime Minister Netanyahu's bloc. Israeli outlets report that Mansour Abbas, leader of the Arab party Ra'am, will vote in favor without a signed agreement. That would give 55 votes to 54 if all 11 members of the Joint List, another Arab-led alliance, abstain or are absent, because approval needs only a majority of those voting. The vote is tentatively set for Wednesday, Dec 9. Netanyahu's Likud party is urging members of Eisenkot's bloc to vote no, and the ultra-Orthodox party United Torah Judaism (UTJ) has no deal on military conscription.",
+   "whyRating": "The announcement is confirmed by Eisenkot's own statement and several outlets. The vote count comes from Israeli press reports, and the Joint List's position is not settled.",
+   "assessment": "A one-vote path that depends on abstentions and no defections. What to watch: a Monday deadline for undecided lawmakers reported by Matzav, and the Joint List's decision. Separately, Netanyahu said he ordered a wider buffer zone in southern Lebanon (Sky News Arabia, seen in a search excerpt only).",
+   "sources": [
+    {
+     "label": "Eisenkot's full statement (Haaretz)",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-07/ty-article/read-eisenkots-full-statement-announcing-his-government-in-english/000001a2-4e69-dbb4-a5bf-fe7bdacf0000",
+     "kind": "Primary"
+    },
+    {
+     "label": "Matzav on the vote math",
+     "url": "https://matzav.com/the-numbers-game-eisenkot-could-establish-government-without-61-votes-as-undecided-mks-face-monday-deadline/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Kikar HaShabbat (Hebrew)",
+     "url": "https://www.kikar.co.il/news/raam-joint-list-eizenkot-government-support",
+     "kind": "Independent"
+    },
+    {
+     "label": "Times of Israel on Likud",
+     "url": "https://www.timesofisrael.com/liveblog_entry/likud-urges-mks-in-eisenkots-bloc-to-vote-against-government-as-deadline-looms/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "category": "Markets",
+   "headline": "US lost jobs in November; Fed expected to raise rates Wednesday",
+   "short": "US lost 6,000 jobs in November; Fed hike expected",
+   "oneLiner": "Payrolls fell by 6,000 vs. about 90,000 gains expected. Separately, Nvidia disclosed a board investigation and internal-control problems.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The Bureau of Labor Statistics (BLS) reported payrolls fell by 6,000 in November, against forecasts of about 90,000 added; October was revised to 144,000 added. Unemployment is 4.0% and labor-force participation slipped to 61.8%. On Friday the S&P 500 fell 1.48%, the Nasdaq 2.59% and the Dow 0.78%. Markets expect the Federal Reserve to raise rates by a quarter point on Wednesday, Dec 9, with consumer-price (CPI) inflation data on Thursday. Separately, Nvidia's Dec 4 filing with the Securities and Exchange Commission (SEC) says its board is investigating CEO Jensen Huang's relationship with a former Megaspeed executive and possible export-control violations. The filing discloses material weaknesses in internal controls, says earlier conclusions about those controls should no longer be relied on, and says Nvidia is re-checking shipments of export-controlled products in Taiwan.",
+   "whyRating": "The jobs numbers are official BLS data reported by several outlets, and the S&P 500's weekly close (7,297) matches the prior closing data on record. The Nvidia details come straight from its SEC filing. A reported OpenAI revenue shortfall is not part of this rating (see Unverified).",
+   "assessment": "Weak jobs data is not expected to stop the hike. What to watch: the Fed's rate projections (one preview expects the 2027 median to rise) and Nvidia's full quarterly report (10-Q), due within five days of its filing deadline.",
+   "sources": [
+    {
+     "label": "Newsquawk market wrap",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-us-market-wrap---stocks-hit-on-more-tech-woes-while-bonds-rally-on-weak-jobs-report",
+     "kind": "Independent"
+    },
+    {
+     "label": "Nvidia late-filing notice (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+     "kind": "Primary"
+    },
+    {
+     "label": "Reuters on the jobs report",
+     "url": "https://www.investing.com/news/economic-indicators/instant-view-soft-november-jobs-report-complicates-fed-math-5067510",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Fed meeting preview (fattail.ai)",
+     "url": "https://fattail.ai/dec-9-fomc-preview-2026/",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "shutdown",
+   "category": "US",
+   "headline": "US government funding runs out Dec 11",
+   "short": "US government funding runs out Dec 11",
+   "oneLiner": "Congress is weighing a short-term funding bill that could carry defense policy and limits on Iran war spending.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "Federal funding expires Dec 11. Congress is weighing a stopgap bill that could include the National Defense Authorization Act (NDAA, the annual defense policy law), the farm bill and disaster aid. Senators Duckworth, Kaine and Merkley want language blocking money for offensive operations against Iran without congressional authorization. When the current stopgap expires, a delayed ban on intoxicating hemp products also takes effect, which is dividing Republicans. Sen. Thune said bill text might be released over the weekend.",
+   "whyRating": "The deadline and the issues are consistent across The Hill, Politico and the Jerusalem Post, with named lawmakers on record. Only search excerpts were reviewed, no independent non-legacy source was found, and deal terms are not public yet.",
+   "assessment": "The Iran spending limits are the central negotiating point, and a lapse would affect federal agencies including the Federal Aviation Administration (FAA). What to watch: bill text this week.",
+   "sources": [
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/newsletters/this-week-on-the-hill/6260609-congress-government-shutdown-threat-deadline/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Politico on the hemp ban",
+     "url": "https://www.politico.com/news/2026/12/06/hemp-products-ban-shutdown-01194783",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Jerusalem Post",
+     "url": "https://www.jpost.com/american-politics/article-917226",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Luke Nicastro, The American Conservative (X)",
+     "url": "https://x.com/luke_nicastro/status/2129588815807324627",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "nsa-pqc",
+   "category": "Tech",
+   "headline": "NSA urges fast move to quantum-safe encryption; Bitcoin hits two-year low",
+   "short": "NSA urges quantum-safe encryption; Bitcoin at two-year low",
+   "oneLiner": "The NSA cites AI-lab findings affecting some encryption. No public break of any system has been shown.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "The National Security Agency (NSA) said in a Dec 2 release that frontier AI companies \"responsibly disclosed\" discoveries affecting some cryptographic systems in use, and urged an immediate move to post-quantum cryptography, meaning encryption designed to resist future quantum computers. Bitcoin fell to about $50,800, its lowest since August 2024, and more than $1 billion of leveraged bets on rising prices were liquidated, according to CoinDesk.",
+   "whyRating": "The NSA statement is a primary document and the price drop is documented. The findings themselves have not been disclosed, and several cryptographers, including a co-author of Bitcoin's Schnorr signature upgrade, say nothing public shows Bitcoin's security is broken.",
+   "assessment": "A warning to start a long migration, not evidence of a working attack. What to watch: what the AI labs publish, and Bitcoin proposals to move funds to quantum-resistant addresses (BIP-360).",
+   "sources": [
+    {
+     "label": "NSA press release",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "kind": "Primary"
+    },
+    {
+     "label": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+     "kind": "Independent"
+    },
+    {
+     "label": "Galaxy Research",
+     "url": "https://www.galaxy.com/insights/research/nsa-post-quantum-warning-bitcoin-migration",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "china-orbital",
+   "category": "Defense",
+   "headline": "China tested a satellite that fired at a missile, US admiral says",
+   "short": "China tested a satellite that fired at a missile",
+   "oneLiner": "The test took place in late October. Whether it hit is unknown.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Reuters reported on Dec 4 that China's Shiyan-33 satellite fired a projectile at a ground-launched missile in late October. Adm. Paparo, head of US Indo-Pacific Command, said Saturday that China tried to mask the test with a simultaneous surface-to-air missile launch. Reuters could not establish whether it hit.",
+   "whyRating": "The story began as a Reuters exclusive based on unnamed sources, which alone would cap it at 2/5. It rises because a senior US commander confirmed it on the record. China has not commented on the test.",
+   "assessment": "If accurate, it is the first publicly acknowledged attempt to intercept a missile from orbit. Expect it to feature in US debates over space-based interceptors and the Golden Dome missile-defense program.",
+   "sources": [
+    {
+     "label": "Reuters, admiral on record",
+     "url": "https://www.investing.com/news/world-news/chinas-brazen-weapon-test-lifts-veil-on-space-warfare-us-admiral-says-5069296",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Lianhe Zaobao (Singapore)",
+     "url": "https://www.zaobao.com.sg/en/news/china/china-reportedly-attempts-first-space-based-interception-ground-launched-missile-potentially",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "patriot",
+   "category": "Defense",
+   "headline": "Patriot interceptor shortage strains US partners",
+   "short": "Patriot interceptor shortage strains US partners",
+   "oneLiner": "US Secretary of State Rubio: “The world is out of interceptors.” Reports of specific US holds rest on anonymous sources.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "Bloomberg, as carried by Japan Times, reports the US turned down Japan's request to expand licensed production of PAC-3 interceptors (the missiles fired by Patriot air-defense systems), citing a bottleneck in Boeing-made seekers. Mitsubishi builds about 30 a year, against roughly 620 from Lockheed Martin in 2025. NBC, citing one US official and three others, reported on Dec 4 that Pete Hegseth, head of the US Defense Department, is withholding approval for about 60 NATO-funded PAC-3s for Ukraine. Ukraine's envoy says none have arrived through PURL, NATO's program for buying US weapons for Ukraine, since September. Rubio told NBC \"the world is out of interceptors.\"",
+   "whyRating": "The overall shortage is supported on the record by Rubio, by Ukrainian officials and by a Hudson Institute analysis of the seeker bottleneck. The specific claims, the hold on Ukraine's 60 missiles and the refusal to Japan, each rest on a major outlet's anonymous sources, so those details are held at 2/5. NATO Secretary General Rutte earlier said all PURL-purchased PAC-3s had been delivered, which conflicts with the NBC report.",
+   "assessment": "Production capacity, not funding, is the limit, which caps how much air defense Ukraine and others can get this winter. What to watch: a Pentagon statement on the 60 missiles.",
+   "sources": [
+    {
+     "label": "Hromadske on the NBC report",
+     "url": "https://hromadske.ua/en/war/275562-hegseth-holding-up-delivery-of-nato-funded-patriot-missiles-to-ukraine-nbc-news",
+     "kind": "Independent"
+    },
+    {
+     "label": "Japan Times / Bloomberg",
+     "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/patriot-production-us-japan/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Hudson Institute analysis (June)",
+     "url": "https://www.hudson.org/defense-strategy/sustaining-fight-munitions-acquisition-industrial-capacity-integrated-air-missile-masashi-murano-william-chou",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "sarov",
+   "category": "Defense",
+   "headline": "Blast at Russian nuclear research center in Sarov kills five",
+   "short": "Blast at Russian nuclear center in Sarov kills five",
+   "oneLiner": "Russia says a conventional explosive charge went off in a non-nuclear workshop and no radiation was released.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "An explosion on Dec 3 at the Russian Federal Nuclear Center (VNIIEF) in Sarov killed five people. Russian officials say a powder charge detonated on its own in an experimental assembly section of a conventional-munitions workshop, that no nuclear material was at risk, and that no radiation was released. The Institute for the Study of War (ISW) says Ukrainian drone strikes about 145 km away could not have caused it, and notes Russian state TV gave it little coverage.",
+   "whyRating": "The blast and the death toll are confirmed by AP, DW and ISW, and the International Atomic Energy Agency (IAEA) told the outlet The Insider the work involved non-nuclear explosives. The cause comes from Russian officials and ISW cannot verify it. Russian insider channels claim a weapons developer died and link it to a failed Burevestnik nuclear-powered missile test; that is unverified.",
+   "assessment": "An industrial accident is the best-supported explanation, though secrecy leaves room for doubt. What to watch: independent radiation-monitoring data. Separately, social posts tied a US WC-135R air-sampling flight (Offutt, Nebraska to RAF Mildenhall, UK, Dec 5–6) to Sarov without tracking links; a community note calls the deployment routine, and no US statement connects the two.",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/russia-nuclear-deaths-d0cea32447d316c4ee474f552e3dbb7b",
+     "kind": "Legacy"
+    },
+    {
+     "label": "ISW assessment, Dec 4",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-updates-december-2026-february-2027/",
+     "kind": "Independent"
+    },
+    {
+     "label": "New Voice of Ukraine on ISW",
+     "url": "https://english.nv.ua/nation/sarov-nuclear-center-blast-why-russia-is-hiding-details-isw-analysis-50665410.html",
+     "kind": "Independent"
+    },
+    {
+     "label": "Aircraft spotter's note on the WC-135R (X)",
+     "url": "https://x.com/PlanesOfLegend/status/2129784219521982682",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "sudan",
+   "category": "World",
+   "headline": "Sudan: drone strike kills 23 civilians in West Kordofan",
+   "short": "Drone strike kills 23 civilians in Sudan's West Kordofan",
+   "oneLiner": "A rights group says a drone hit a vehicle carrying civilians on Dec 4. Who launched it is unconfirmed.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "The Sudanese rights group Emergency Lawyers says a drone struck a civilian vehicle between Al-Muglad and Al-Dibab on Dec 4, killing 23 people, including five children and five women, as they returned from a social event. Tasis, a political alliance backed by the paramilitary Rapid Support Forces (RSF), blames the army and puts the toll at 30. The army has not commented.",
+   "whyRating": "The toll comes from a rights group and is reported by The New Arab and France 24 Arabic. The attacker is unverified, and no satellite or geolocation evidence was found.",
+   "assessment": "Both sides are using drones more heavily in Kordofan. Amnesty International separately documented RSF drone strikes on El Obeid between June and August that killed 37 civilians, and called for war-crimes investigations. What to watch: UN or independent attribution.",
+   "sources": [
+    {
+     "label": "The New Arab",
+     "url": "https://www.newarab.com/news/drone-strike-kills-23-sudans-west-kordofan-rights-group",
+     "kind": "Independent"
+    },
+    {
+     "label": "Africalix (X)",
+     "url": "https://x.com/Africa_lix/status/2129750449691537837",
+     "kind": "Independent"
+    },
+    {
+     "label": "Amnesty International on El Obeid",
+     "url": "https://www.amnesty.org/en/latest/news/2026/11/sudan-devastating-rsf-drone-strikes-on-civilians-in-el-obeid-should-be-investigated-as-war-crimes/",
+     "kind": "Primary"
+    },
+    {
+     "label": "Sudan Tribune",
+     "url": "https://sudantribune.com/article/321423",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "a220",
+   "category": "Aviation",
+   "headline": "FAA restricts Airbus A220 takeoffs in freezing fog from Dec 14",
+   "short": "FAA restricts A220 takeoffs in freezing fog",
+   "oneLiner": "A temporary fix for an engine-stall risk on 220+ US-registered jets. Airlines expect limited disruption.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "A Federal Aviation Administration (FAA) directive published Nov 27 bars takeoffs in ground-level freezing fog with visibility under 150 meters for more than 220 US-registered A220s with Pratt & Whitney geared turbofan engines. Public comments are open until Jan 11, 2027. Delta, JetBlue and Breeze are the largest US operators; Delta and Breeze expect limited schedule impact, and Pratt & Whitney calls the restriction temporary while it validates a permanent fix. Separately, a British Airways A320 (flight BA892) lost cabin pressure at 35,000 feet on Dec 6 and diverted safely to Munich.",
+   "whyRating": "Directive details and airline statements come from Fox Business; the directive text itself was not reviewed. The British Airways event is reported by The Aviation Herald and Airlive.",
+   "assessment": "A narrow restriction that applies only in specific weather. What to watch: the permanent engine fix.",
+   "sources": [
+    {
+     "label": "Fox Business on the FAA directive",
+     "url": "https://www.foxbusiness.com/lifestyle/faa-bars-delta-jetblue-breeze-airbus-a220-jets-taking-off-freezing-fog-engine-stall-risk",
+     "kind": "Legacy"
+    },
+    {
+     "label": "The Aviation Herald: BA A320",
+     "url": "https://avherald.com/h?article=5496da31",
+     "kind": "Independent"
+    },
+    {
+     "label": "Airlive",
+     "url": "https://airlive.net/emergency/2026/12/06/british-airways-ba892-to-sofia-is-declaring-an-emergency-and-diverting/",
+     "kind": "Independent"
+    },
+    {
+     "label": "The Aviation Herald: Breeze A220",
+     "url": "https://avherald.com/h?article=5492e5a6",
+     "kind": "Independent"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "Claims by Iran's Revolutionary Guard (IRGC) of mines hitting a tanker east of Hormuz, five tankers burning during unauthorized ship-to-ship transfers, a captured US MQM-170 drone and a seized US drone boat. All come from Iranian state-linked channels; UKMTO names no attacker.",
+  "An automated aggregator account on X says \"Iran struck five vessels\" off Fujairah. UKMTO records do not support that attribution.",
+  "\"Five ships through Hormuz Saturday, none Sunday,\" attributed to ship-tracker Kpler. The only Reuters link found is dated Aug 16, so it could not be confirmed as this weekend's data.",
+  "Claims that a US WC-135R air-sampling flight signals \"something serious.\" Speculation; a community note calls the deployment routine.",
+  "A video billed as \"Putin's unexpected message to Americans.\" A reply cites a fact-check calling it an edited version of his New Year address; only one debunk was found.",
+  "A leaked Macron–Burnham call transcript. ISW calls it fabricated and notes Russian state TV aired it for 10 minutes; Russia's foreign minister says it is accurate.",
+  "Reports that OpenAI's annualized revenue is about $50 billion, nearly 20% below target. No company confirmation or primary report was found.",
+  "A viral X account's claim of a statement by a Rapid Support Forces (RSF) defector about \"Israel's war.\" No corroboration was found.",
+  "A Queens, New York nightclub shooting video shared as new. An X news summary identifies it as footage from Jan 1, 2025."
+ ],
+ "splits": [
+  {
+   "topic": "F-16 cause",
+   "detail": "US Central Command: a targeting error by a US aircraft. Washington Post (one unnamed official): likely an Iranian surface-to-air missile. NBC (two unnamed officials): unclear anything hit the jet."
+  },
+  {
+   "topic": "Riyadh tower strike",
+   "detail": "Yemen's Houthis, as relayed by China's Xinhua agency, claim a direct hit with significant damage. Saudi civil defense, via Reuters, reports limited damage and no injuries."
+  },
+  {
+   "topic": "Ukraine territory",
+   "detail": "Kyiv claims net gains and falling losses. ISW sees Russian advances stalling but limited Ukrainian counterattacks. Russia's Defense Ministry claims captures that ISW rates as infiltration only."
+  },
+  {
+   "topic": "Macron–Burnham transcript",
+   "detail": "Moscow says it is accurate; Paris, London and ISW say it is fabricated."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "Xinhua on the Houthi claim",
+   "url": "https://english.news.cn/20261207/22fae33ce1f14574a8ca467e22887620/c.html",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Reuters world summary (Devdiscourse)",
+   "url": "https://www.devdiscourse.com/article/international/4017427-reuters-world-news-summary",
+   "kind": "Legacy"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad."
+ ]
+}
