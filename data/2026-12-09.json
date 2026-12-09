@@ -1,0 +1,449 @@
+{
+ "date": "Wed Dec 9, 2026",
+ "tagline": "A daily summary of the most significant world, defense, U.S., market, and technology developments from the past 24 hours, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "",
+ "items": [
+  {
+   "id": "riyadh-kingdom-tower",
+   "category": "World",
+   "headline": "Houthi projectile strikes Riyadh’s Kingdom Tower; 13 injured",
+   "short": "Houthi strike hits Riyadh’s Kingdom Tower; 13 hurt",
+   "oneLiner": "Saudi Civil Defense says a projectile launched by Yemen’s Houthis hit a Riyadh tower early Dec 9, injuring 13. The building’s owner confirmed it was Kingdom Tower.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "Shortly after 1:20 a.m. Riyadh time on Dec 9 (22:20 UTC Dec 8), a projectile struck near the base of Kingdom Tower, the 99-storey landmark in the Olaya district; AFP and Reuters reporters in the city saw the strike and the smoke that followed. Saudi Arabia’s Civil Defense said a projectile launched by the Houthis hit “one of the towers” in Riyadh, injuring 13 people (seven Saudi citizens and six residents from Syria, Egypt, India, Yemen, Tunisia and Palestine) and causing material damage; the projectile type is still being identified. The Saudi-led coalition said it intercepted two ballistic missiles fired at Riyadh and, earlier in the evening, two cruise missiles. Prince Alwaleed bin Talal, whose Kingdom Holding owns the tower, confirmed the hit and ordered repairs to begin. The Houthi military spokesman had warned on Dec 8 that the tower was a target and urged occupants to leave. Reuters counts this as the third building in the Olaya district hit in under a week; Al Faisaliah Tower was struck by a drone days earlier.",
+   "whyRating": "The strike, the injury count and the attribution come from Saudi Civil Defense and the coalition on the record, the owner confirmed the building, and AFP and Reuters reporters witnessed the impact. The weapon type is not yet established and is not stated.",
+   "assessment": "The Houthi campaign has moved from intercepted salvos to repeated hits on commercial landmarks in the capital, which shows that some projectiles are getting through Saudi air defences. The targets chosen are symbols of Riyadh’s commercial development, and each strike has been preceded by a public warning. What to watch: identification of the weapon, any Saudi escalation against Houthi-held Yemen, and whether foreign firms in Olaya change their posture.",
+   "sources": [
+    {
+     "label": "Saudi Civil Defense statement (X)",
+     "url": "https://x.com/SaudiDCD/status/2130475172159209502",
+     "kind": "Primary"
+    },
+    {
+     "label": "Alwaleed bin Talal confirms Kingdom Tower hit (X)",
+     "url": "https://x.com/Alwaleed_Talal/status/2130456679716184120",
+     "kind": "Primary"
+    },
+    {
+     "label": "CNA (Reuters): third Olaya building in a week",
+     "url": "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056",
+     "kind": "Legacy"
+    },
+    {
+     "label": "CBS News (AFP): eyewitness account",
+     "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "qatar-blames-iran-lng",
+   "category": "World",
+   "headline": "Qatar blames Iran for the attack on its LNG carrier Umm Slal",
+   "short": "Qatar blames Iran for LNG carrier attack",
+   "oneLiner": "The LNG carrier hit near Khasab on Dec 7 is Nakilat’s Umm Slal. Qatar called the strike a hostile Iranian act; it is the first state attribution in this wave.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "The liquefied natural gas (LNG) carrier struck about 9 nautical miles northeast of Khasab, Oman, on Dec 7, which UKMTO did not name, is the Umm Slal, owned by Qatar Gas Transport Company (Nakilat). Nakilat said the ship was hit by an unidentified object, sustained damage still being assessed, and that no crew were injured. On Dec 8 Qatar’s Ministry of Foreign Affairs condemned “the targeting” of the vessel as a hostile act and a flagrant violation of international law, called on the Islamic Republic of Iran to cease hostile acts against its neighbours, and said Qatar reserves the right to take necessary measures to protect itself. Lloyd’s List reports that two security firms identified the tanker struck the same day as the Sinokor-managed Tonga Prosperity. UKMTO has logged no further Hormuz incident since; its Dec 8 warning concerned a small craft that fired on a cargo ship off Yemen and was repelled by armed guards. Brent crude settled up 0.96% at $90.75 a barrel on Dec 8.",
+   "whyRating": "The ship’s identity and damage come from its owner, and the attribution is Qatar’s formal statement, both primary. Held at 4/5 because Qatar did not publish evidence for the attribution and no independent investigation has confirmed who fired.",
+   "assessment": "Qatar hosted Iran’s foreign minister at the Doha Forum days earlier, so naming Iran publicly is a notable shift and raises the diplomatic cost of further strikes on Gulf energy shipping. It also complicates Iran’s offer, reported in yesterday’s brief, to reopen the strait on conditions. What to watch: any Qatari step at the UN, Iranian response, LNG freight and insurance rates, and whether Nakilat shuttle transits continue.",
+   "sources": [
+    {
+     "label": "Qatar Ministry of Foreign Affairs statement",
+     "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-condemns-in-strongest-terms-iranian-attack-on-lng-carrier-'umm-slal'",
+     "kind": "Primary"
+    },
+    {
+     "label": "Nakilat: Umm Slal incident",
+     "url": "https://www.nakilat.com/umm-slal-vessel-incident-in-the-arabian-gulf/",
+     "kind": "Primary"
+    },
+    {
+     "label": "Lloyd’s List: Sinokor and Nakilat vessels struck",
+     "url": "https://www.lloydslist.com/LL1159512/Sinokor-and-Nakilat-vessels-struck-in-Hormuz",
+     "kind": "Independent"
+    },
+    {
+     "label": "UKMTO warning 238-26 (off Yemen)",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261208-ukmto_warning_238_26.pdf",
+     "kind": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "shutdown-votes",
+   "category": "US",
+   "headline": "House votes today on a stopgap to March 19; Senate releases its own",
+   "short": "House votes today on stopgap; Senate offers its own",
+   "oneLiner": "Speaker Johnson brings a clean funding bill to the floor needing two-thirds support. Senate Republicans released a rival stopgap as talks on Iran-war funding limits near a deal.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "House Appropriations chair Tom Cole released a continuing resolution (CR) that keeps most of the government funded at current levels through March 19, with full-year 2027 bills for the legislative branch, military construction and veterans affairs, and extensions of expiring health and agriculture programs. Speaker Mike Johnson said the House will vote Wednesday, Dec 9; a House Republican aide told The Hill it will come up under suspension of the rules, which requires a two-thirds majority. Late Tuesday, Senate Republican leaders released their own stopgap, also to March 19, which Politico reports includes $12.5 billion for air traffic control modernization but not yet the farm bill, defense policy bill or Iran provisions they hope to add; a first procedural vote is expected Wednesday. Sen. Tammy Duckworth said Democrats and the White House are “very close” on language barring funds for offensive operations against Iran, and Sen. Tim Kaine said the sides are “in shouting distance.” Funding expires at the end of Friday, Dec 11.",
+   "whyRating": "Bill texts, the Speaker’s announcement and senators’ remarks are on the record and reported consistently. Held at 4/5 because the vote procedure comes from an aide and the Senate bill’s contents are reported, not yet read in full.",
+   "assessment": "Both chambers now have a vehicle that avoids a lapse; the dispute is whether to send a narrow bill now or one large package with only eight legislative days left. A House vote under suspension would need substantial Democratic support, which would test whether Democrats prefer to defer the Iran fight to March, when they control both chambers. What to watch: the House tally, the Senate procedural vote, and whether Iran language is attached as an amendment.",
+   "sources": [
+    {
+     "label": "The Hill: House CR text and suspension vote",
+     "url": "https://thehill.com/homenews/house/6266374-house-proposes-march-stopgap/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Politico live: Senate stopgap and ATC funds",
+     "url": "https://www.politico.com/live-updates/2026/12/08/congress/senate-cr-megadeal-01199496",
+     "kind": "Legacy"
+    },
+    {
+     "label": "The Hill: Duckworth on Iran language",
+     "url": "https://thehill.com/homenews/senate/6266433-duckworth-white-house-iran-war-funding-deal/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Newspim: vote set, Iran limits left out",
+     "url": "https://global.newspim.com/news/view/20261209000033",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "fed-decision-trump",
+   "category": "Markets",
+   "headline": "Fed decides today; Trump presses the board for lower rates",
+   "short": "Fed decides today; Trump presses for lower rates",
+   "oneLiner": "Markets expect a quarter-point rise to 4.00%–4.25%. On the eve of the decision the president wrote to Fed board members on Truth Social that the US should have the world’s lowest rates.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "The Federal Reserve’s rate-setting committee (FOMC) concludes its meeting on Wednesday, Dec 9, with a statement and Chair Kevin Warsh’s press conference in the afternoon, US time. Futures pricing and analysts point to a 0.25-percentage-point increase from 3.75%–4.00%. On Tuesday evening President Trump posted on Truth Social, addressed “To Members of the Federal Reserve Board,” that current rates are “not sustainable” and that the US should pay the “Lowest Interest Rate of any Country in the World.” CNBC, citing two people familiar with it, reports that presidential aide Natalie Harp emailed Fed governors over the weekend with the same demand; the Fed declined to comment. The Fed’s preferred inflation gauge rose 3.8% in the year to October. Stocks recovered on Tuesday: the S&P 500 rose 0.5% to 7,257.08, the Nasdaq 0.8% to 24,026.10 and the Dow 0.6% to 50,738.80. Consumer price data follow on Thursday.",
+   "whyRating": "The meeting schedule, the president’s post and closing prices are public record. The Harp email rests on two unnamed people via one outlet and is attributed accordingly; it is the weakest element and is not stated as fact.",
+   "assessment": "A rate rise against the president’s public demand would be the clearest test yet of the Fed’s independence under a chair he appointed. Markets will read the statement and new projections for how many further increases officials expect in 2027. What to watch: the vote split, any dissent in favour of holding, and Thursday’s inflation report.",
+   "sources": [
+    {
+     "label": "Federal Reserve: December calendar",
+     "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+     "kind": "Primary"
+    },
+    {
+     "label": "CNBC: Trump post on rates",
+     "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "CNBC: aide’s email to Fed governors",
+     "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "RTTNews: Dec 8 market close",
+     "url": "https://www.rttnews.com/3721507/u-s-stocks-close-mostly-higher-following-early-volatility.aspx",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "israel-utj",
+   "category": "World",
+   "headline": "Ultra-Orthodox rabbi clears UTJ to finalize a deal with Eisenkot",
+   "short": "UTJ cleared to finalize deal with Eisenkot",
+   "oneLiner": "Rabbi Dov Lando authorized United Torah Judaism to complete coalition talks. A confidence vote could come as early as Thursday; no agreement had been signed as of Wednesday morning.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "On Dec 8 Rabbi Dov Lando, the leading spiritual authority of United Torah Judaism (UTJ), authorized party chairman Yakov Asher to finalize coalition negotiations with Gadi Eisenkot’s Yashar party, after fellow rabbi Moshe Hillel Hirsch said he would neither endorse nor block the agreement. Israeli outlets report the aim is to sign by Wednesday morning for a Knesset swearing-in on Thursday, Dec 10; coalition agreements must be filed at least 24 hours before the vote, and the legal deadline remains Monday, Dec 14. A conscription framework leaked by Channel 12’s Amit Segal appears to preserve broad exemptions for ultra-Orthodox men; Yashar called the published details “partial and inaccurate,” and Eisenkot said his aim is to strengthen the military. Shas leader Aryeh Deri reportedly moved to have his party’s rabbinic council rule out joining.",
+   "whyRating": "UTJ’s decision was announced by the party and is reported consistently across Israeli outlets of differing leanings. The Thursday timing, ministerial allocations and the Shas move rest on unnamed sources and are attributed, which holds the story at 4/5.",
+   "assessment": "With UTJ inside, Eisenkot would not need the Joint List, which removes the main objection from within his own bloc, but at the cost of a draft compromise that cuts against a central campaign pledge. What to watch: the signed text on military service, the date of the vote, and whether Shas formally stays out.",
+   "sources": [
+    {
+     "label": "Times of Israel: Lando tells UTJ to advance talks",
+     "url": "https://www.timesofisrael.com/top-utj-rabbi-tells-party-to-advance-talks-with-eisenkot-paving-way-into-coalition/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Jerusalem Post: deal terms and timing",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917476",
+     "kind": "Independent"
+    },
+    {
+     "label": "Ynet: talks continue, deal unsigned",
+     "url": "https://www.ynetnews.com/article/sktafeilxg",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "lebanon-hezbollah-case",
+   "category": "World",
+   "headline": "Lebanon sends Hezbollah explosives case to its top security court",
+   "short": "Lebanon refers Hezbollah explosives case to court",
+   "oneLiner": "President Aoun signed the referral and said there is “no going back.” Hezbollah has called a nationwide strike for Wednesday after a week of street protests.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "President Joseph Aoun signed Decree No. 4492 on Dec 8 referring the case of explosives seized at the Dahr al-Baidar checkpoint east of Beirut on Oct 5 to the Judicial Council, the court that tries offences against state security. Military prosecutors have charged 13 people. Hezbollah has acknowledged that the roughly half-tonne of explosives belonged to it. Aoun said “the state’s authority must not be undermined… there is no going back,” adding that his issue is with Hezbollah’s weapons, not the party. Information Minister Paul Morcos said more than 115 soldiers and police had been injured since protests began on Dec 1, and a judge opened proceedings against 32 detained protesters, AFP reports. Hezbollah called a general strike and mass demonstrations from 9 a.m. on Wednesday. Parliament Speaker Nabih Berri, whose Amal movement has not joined the protests, warned Aoun of the risks of the decision.",
+   "hostileClaims": [
+    {
+     "source": "Hezbollah",
+     "claim": "The seized explosives were intended for use against Israeli forces occupying parts of southern Lebanon, and the court referral was a “foreign decision.”",
+     "note": "Hezbollah’s acknowledgment that it owned the explosives is consistent with the state’s case; its account of their intended use and of foreign direction has not been addressed by any independent party. Hezbollah has a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "The decree is a presidency document and Aoun’s words are on the record; the injury figure comes from a named minister and is attributed. Held at 4/5 because the scale of protests and clashes is reported mainly through wire accounts.",
+   "assessment": "This is the most direct confrontation yet between the Lebanese state and Hezbollah over its arms, and Aoun has left himself little room to retreat. Amal’s distance from the protests limits Hezbollah’s ability to frame this as a sectarian confrontation. What to watch: turnout for the strike, any clashes with the army, and whether Berri brokers a delay.",
+   "sources": [
+    {
+     "label": "Naharnet: Aoun signs decree",
+     "url": "https://naharnet.com/stories/en/324287-aoun-signs-decree-referring-dahr-al-baidar-case-to-judicial-council",
+     "kind": "Independent"
+    },
+    {
+     "label": "Anadolu: decree and injuries",
+     "url": "https://www.aa.com.tr/en/middle-east/lebanese-president-refers-hezbollah-explosives-case-to-judicial-council/4151740",
+     "kind": "Legacy"
+    },
+    {
+     "label": "France 24 (AFP): strike call, Berri warning",
+     "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-storm-shadow",
+   "category": "Defense",
+   "headline": "UK pledges new Storm Shadow missiles to Ukraine; NATO rejects pullback demand",
+   "short": "UK pledges new Storm Shadows; NATO rejects pullback",
+   "oneLiner": "Deliveries begin in January; the quantity was not disclosed. NATO’s Rutte said the alliance’s eastern deployments are not up for negotiation in any peace talks.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Prime Minister Andy Burnham announced a “significant” new package of Storm Shadow long-range cruise missiles for Ukraine, to be delivered from January, as he hosted President Volodymyr Zelensky in London; neither number nor cost was given, and the defence secretary said the package can be sustained from UK stockpiles. The Netherlands pledged €350 million to NATO’s Prioritized Ukraine Requirements List (PURL), through which allies buy US-made weapons, mainly for air defence. NATO Secretary General Mark Rutte said forces and infrastructure in the alliance’s eastern members are not subject to any Ukraine negotiation, calling Russia’s demand that NATO pull back from its newer eastern members unacceptable. Ukrainian officials reported seven people killed and 49 injured in Russian attacks over Dec 7–8, including a drone strike that damaged more than 200 apartments in Poltava; Ukrainian media also reported a ballistic-missile salvo toward Brovary, east of Kyiv, with damage unconfirmed.",
+   "whyRating": "The UK announcement is on GOV.UK and Rutte spoke on the record. Casualty figures come from named Ukrainian regional officials and are attributed; reports of the Brovary salvo and its targets are not yet confirmed and are presented as such.",
+   "assessment": "Allied deliveries are being framed around Ukraine’s ability to strike back during winter, while Rutte’s statement closes off one of Moscow’s central conditions for a settlement. With the Kremlin saying no talks are planned this year, the near-term contest is over air defence and energy infrastructure. What to watch: the scale of Russian winter strikes and whether US support is affected by a shutdown.",
+   "sources": [
+    {
+     "label": "GOV.UK: Storm Shadow package",
+     "url": "https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership",
+     "kind": "Primary"
+    },
+    {
+     "label": "The Defense Post: UK and Dutch pledges",
+     "url": "https://thedefensepost.com/2026/12/08/uk-storm-shadow-missiles-ukraine-2/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Kyiv Post: Rutte rejects pullout demand",
+     "url": "https://www.kyivpost.com/post/92362",
+     "kind": "Independent"
+    },
+    {
+     "label": "Kyiv Independent: casualties Dec 7–8",
+     "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "pakistan-afghanistan-strikes",
+   "category": "Defense",
+   "headline": "Pakistan strikes Afghanistan’s Nimroz province over Balochistan mine attack",
+   "short": "Pakistan strikes Afghanistan after mine attack",
+   "oneLiner": "Islamabad says it hit a militant complex linked to the attack on the Reko Diq mine. Kabul’s authorities claim a retaliatory strike in Balochistan (unverified, 1/5).",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "Pakistan’s information minister, Attaullah Tarar, said on Dec 8 that the military struck a “terrorist planning and facilitation complex” in Nimroz province, Afghanistan, overnight, killing more than three dozen militants linked to last week’s attack on the Reko Diq copper-gold project in Balochistan, which killed eight people and was claimed by the Balochistan Liberation Front (BLF). He named Sudais Baloch among those killed and accused India’s intelligence service of involvement; India has rejected any role in the mine attack. AFP photographed Taliban security personnel guarding a military compound in Zaranj, Nimroz’s capital, after the strike. Pakistan’s military did not immediately respond to Afghan claims of retaliation.",
+   "hostileClaims": [
+    {
+     "source": "Taliban authorities in Afghanistan (Ministry of Defence and an unnamed official)",
+     "claim": "Afghan forces struck a facility linked to Pakistan’s Inter-Services Intelligence (ISI) in Nushki, Balochistan, killing or injuring 24 Pakistani intelligence and military personnel; Pakistan’s strike killed three Afghan soldiers and wounded four.",
+     "note": "Pakistan has not confirmed any retaliatory strike, its own casualty account is entirely different, and no independent party has verified either version. The Taliban have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "The Pakistani strike is acknowledged by Pakistan and corroborated by AFP photographs at the site. Held at 3/5 because Pakistan’s figures and its India link are a party’s claims without public evidence, and are attributed throughout.",
+   "assessment": "This is the latest of several cross-border exchanges this year and the first tied to an attack on a flagship foreign mining investment, operated by Canada-based Barrick, which raises the economic stakes for Balochistan. What to watch: whether Pakistan confirms an Afghan strike, any further raids, and the status of Reko Diq financing.",
+   "sources": [
+    {
+     "label": "Al Jazeera: strikes and competing claims",
+     "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Hindustan Times: Afghan retaliation claim",
+     "url": "https://www.hindustantimes.com/world-news/afghanistan-claims-retaliatory-drone-strikes-on-pakistans-isi-facility-nushki-balochistan-says-24-killed-or-injured-nimroz-101796779333442.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Business Standard: retaliation report",
+     "url": "https://www.business-standard.com/world-news/afghanistan-retaliates-with-deadly-airstrikes-on-pak-after-nimroz-attack-126120900042_1.html",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "somalia-baidoa",
+   "category": "World",
+   "headline": "Forces of ousted Somali regional leader take most of Baidoa",
+   "short": "Ousted leader’s forces take most of Baidoa",
+   "oneLiner": "Residents say fighters loyal to former South West State president Laftagareen patrol the city; federal troops are confined near the palace and the airport.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "After fighting that began on Dec 6, forces loyal to Abdiaziz Hassan Mohamed Laftagareen, whom federal troops removed as head of South West State in March, controlled most of Baidoa on Dec 8, residents told AFP. Government soldiers and allied militia were confined to a camp beside the regional presidential palace under the protection of African Union (AUSSOM) peacekeepers, and Ethiopian AUSSOM troops held the airport. Federal troops evacuated two camps on the city’s outskirts, an official inside the palace told AFP. Garowe Online reports that Laftagareen’s forces seized the base of the army’s 60th Division with weapons and vehicles supplied by Turkey. Local sources told AFP at least 20 people were killed in the latest assault; electricity, water and phone lines were down. A South West police officer called the claims of capture “a lie and propaganda.”",
+   "whyRating": "Control of the city rests on residents and an official speaking to AFP, with regional outlet Garowe Online reporting the base seizure. Held at 3/5 because the regional police dispute the account and casualty figures vary widely between sources.",
+   "assessment": "Baidoa is a hub for aid and for operations against al-Shabaab, so a split between federal and regional forces there weakens the campaign against the insurgents. The dispute is tied to President Hassan Sheikh Mohamud’s push to replace clan-based selection with direct elections. What to watch: whether AUSSOM brokers a ceasefire and what happens to the captured Turkish-supplied equipment.",
+   "sources": [
+    {
+     "label": "AFP: anti-government forces seize much of city",
+     "url": "https://www.afp.com/en/somali-anti-government-forces-seize-much-key-city",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Garowe Online: 60th Division base seized",
+     "url": "https://www.garoweonline.com/en/news/somalia/south-west-state/laftagareen-forces-seize-somali-armys-60th-division-in-baidoa",
+     "kind": "Independent"
+    },
+    {
+     "label": "Somalia Today: government loses control",
+     "url": "https://somaliatoday.com/politics/somalias-government-loses-control-of-baidoa-to-rival-forces-2026-12-08/",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "rotor-act-adsb",
+   "category": "Aviation",
+   "headline": "Congress agrees to require ADS-B In on US aircraft by 2031",
+   "short": "Deal requires ADS-B In on US aircraft by 2031",
+   "oneLiner": "The ROTOR Act deal, a response to the 2025 Reagan National collision, would make aircraft that broadcast their position also receive others’ signals, and narrows military exemptions.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "Leaders of the Senate Commerce, House Transportation and both Armed Services committees announced a bipartisan agreement on aviation safety legislation, combining the ROTOR Act and the ALERT Act. Aircraft required to carry ADS-B Out, the system that broadcasts an aircraft’s position, would also have to carry and operate ADS-B In, which receives other aircraft’s broadcasts, by Dec 31, 2031. Non-military fixed-wing aircraft of 12,500 lb or more would need integrated systems; smaller aircraft could use portable receivers. Military aircraft, except special-mission flights, would have to transmit ADS-B Out, including on training flights; exemptions would be limited to flights carrying the president, vice president, cabinet heads, Joint Chiefs or combatant commanders. The bill orders an action plan for the next-generation collision avoidance system ACAS X, a new FAA-Pentagon coordination office, and bars use of ADS-B data to levy fees. It responds to the Jan 29, 2025 collision near Reagan National Airport that killed 67 people. Separately, the Senate stopgap includes $12.5 billion for air traffic control modernization, Politico reports.",
+   "whyRating": "The provisions come from the committees’ own release and are confirmed by Aviation Week’s reading of the bill summary. Full legislative text has not yet been published.",
+   "assessment": "The National Transportation Safety Board (NTSB) had recommended ADS-B In 18 times; this would be the first mandate, though the five-year runway is long. Closing the training-flight exemption addresses the specific gap in the 2025 crash. What to watch: whether the bill rides on the year-end package and how the FAA writes the equipment standards.",
+   "sources": [
+    {
+     "label": "Senate Commerce Committee: deal announced",
+     "url": "https://www.commerce.senate.gov/press/rep/release/key-congressional-leaders-announce-deal-on-rotor-act/",
+     "kind": "Primary"
+    },
+    {
+     "label": "Aviation Week: mandate details",
+     "url": "https://aviationweek.com/air-transport/safety-ops-regulation/us-lawmakers-agree-ads-b-mandate",
+     "kind": "Independent"
+    },
+    {
+     "label": "AVweb: ROTOR Act deal",
+     "url": "https://avweb.com/aviation-news/congress-reaches-deal-rotor-act-ads-b-in/",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "france-epr2",
+   "category": "Tech",
+   "headline": "France orders eight more EPR2 nuclear reactors",
+   "short": "France orders eight more EPR2 reactors",
+   "oneLiner": "President Macron said four new pairs will be built at Chinon, Nogent-sur-Seine, Le Blayais and Creys-Mépieu, bringing the EPR2 program to 14 reactors.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "After France’s Nuclear Policy Council met on Dec 8, President Emmanuel Macron announced eight additional EPR2 reactors, in four pairs at Chinon, Nogent-sur-Seine, Le Blayais and Creys-Mépieu, on top of six under way at Penly, Gravelines and Bugey. EDF said it aims for a final investment decision on the second phase in 2030, with preparatory work at the first two sites in 2031, and that its board will be asked this week to approve the final investment decision for the first six, after the European Commission gave in-principle approval of state financing. EDF will also study a third phase at Belleville, Golfech and Tricastin, and a first NUWARD small modular reactor is planned at Tricastin, with construction from early 2030.",
+   "whyRating": "Announced by the president in a published statement and confirmed in EDF’s own release.",
+   "assessment": "France is committing to a long nuclear build-out; Macron tied the decision to the rising cost of imported energy during this year’s crises. The binding steps are still ahead: EDF’s first investment decision this week and the 2030 decision on the new eight. What to watch: financing terms, cost estimates and EDF’s record on schedule after Flamanville.",
+   "sources": [
+    {
+     "label": "Élysée: president’s statement (French, PDF)",
+     "url": "https://www.elysee.fr/front/pdf/elysee-module-27840-fr.pdf",
+     "kind": "Primary"
+    },
+    {
+     "label": "EDF release (French)",
+     "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-salue-les-orientations-definies-dans-le-cadre-du-sixieme-conseil-de-politique-nucleaire",
+     "kind": "Primary"
+    },
+    {
+     "label": "Le Monde: sites named",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/08/nucleaire-emmanuel-macron-annonce-huit-reacteurs-epr2-supplementaires-et-devoile-les-sites-retenus_6819474_823448.html",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "doj-jet-russia",
+   "category": "Aviation",
+   "headline": "US Justice Department jet makes second unexplained trip to Russia",
+   "short": "US Justice Department jet returns to Russia",
+   "oneLiner": "Flight tracking shows the Boeing 757 visited Moscow on Dec 6 and Moscow and St. Petersburg on Dec 8. Neither government has explained the flights.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "A Boeing 757-200 registered N874TW and operated by the US Department of Justice flew from Riga, Latvia, to Moscow’s Vnukovo Airport on Dec 6, staying just over an hour, according to flight-tracking data. On Dec 8 it returned to Moscow for about an hour, then flew to St. Petersburg, where it spent about three hours before departing west from Pulkovo Airport at about 14:30 local time. Kremlin spokesman Dmitry Peskov declined to comment, while indicating that US envoy Steve Witkoff was not expected in Russia in the coming days. Reuters could not establish who was aboard. US government aircraft have been used before for prisoner exchanges and diplomatic travel.",
+   "whyRating": "The movements come from public flight-tracking data and are reported consistently by aviation and regional outlets. Held at 3/5 because the purpose and passengers are unknown; links to any prisoner case are speculation and are kept out of the facts.",
+   "assessment": "Short, repeated visits by a government aircraft usually indicate logistics for a transfer or a negotiation rather than routine travel. What to watch: any announcement of a released detainee or of US-Russia talks, and the aircraft’s next destination.",
+   "sources": [
+    {
+     "label": "Aviation24.be: flight sequence",
+     "url": "https://www.aviation24.be/military-aircraft/usaf/us-department-of-justice-boeing-757-makes-second-unexplained-trip-to-russia-in-three-days/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Agentstvo (Russian): St. Petersburg landing",
+     "url": "https://www.agents.media/samolet-minyusta-ssha-priletel-v-sankt-peterburg-zdes-otbyvaet-srok-amerikanets-osvobozhdeniya-kotorogo-dobivayutsya-vlasti-ssha/",
+     "kind": "Independent"
+    },
+    {
+     "label": "NV (Ukraine): tracking data",
+     "url": "https://english.nv.ua/nation/u-s-justice-department-plane-lands-in-st-petersburg-50666237.html",
+     "kind": "Independent"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "Claims by Afghanistan’s Taliban authorities that Afghan forces struck an ISI-linked facility in Nushki, Balochistan, killing or injuring 24 Pakistani personnel, and that Pakistan’s strike killed three Afghan soldiers. Pakistan has not confirmed a retaliatory strike. (1/5)",
+  "Hezbollah’s account that the explosives seized at Dahr al-Baidar were intended for use against Israeli forces, and that the court referral was a foreign decision. (1/5)",
+  "Pakistan’s claim that more than three dozen militants were killed in Nimroz and that India’s intelligence service was behind the Reko Diq attack. No public evidence has been presented; India denies involvement.",
+  "Posts claiming Turkish F-16s killed 172 civilians in Baidoa. Turkey denies conducting airstrikes, and no independent source supports the figure.",
+  "Speculation that the Justice Department jet’s visits to Russia concern the release of a specific imprisoned American. No official has said who was aboard or why.",
+  "The contents of an email from presidential aide Natalie Harp to Fed governors, reported by CNBC from two unnamed people.",
+  "A CNN report, citing unnamed officials, that the head of US Central Command has asked staff to draft definitions of victory in the Iran war. No on-record confirmation."
+ ],
+ "splits": [
+  {
+   "topic": "Pakistan–Afghanistan strikes",
+   "detail": "Pakistan says it killed more than three dozen militants at a planning complex in Nimroz. Taliban authorities say three Afghan soldiers died and claim a retaliatory strike in Balochistan (unverified, 1/5). Neither side’s figures have been independently confirmed."
+  },
+  {
+   "topic": "Control of Baidoa",
+   "detail": "Residents and an official inside the palace told AFP that Laftagareen’s forces hold most of the city. A South West State police officer called that “a lie and propaganda” and said the army controls large parts."
+  },
+  {
+   "topic": "Israel’s draft-service framework",
+   "detail": "A leaked document suggests broad exemptions for ultra-Orthodox men would remain. Eisenkot’s Yashar party says the published details are partial and inaccurate and that the plan will strengthen the military."
+  },
+  {
+   "topic": "Funding strategy",
+   "detail": "House Republicans want a clean stopgap now. Senate Republicans and Democrats want one larger package with defense, farm and Iran provisions. Some senators say they will oppose a bill without the farm bill."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "Al Jazeera on Pakistani and Afghan claims",
+   "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+   "kind": "Legacy"
+  },
+  {
+   "label": "AFP on the Baidoa dispute",
+   "url": "https://www.afp.com/en/somali-anti-government-forces-seize-much-key-city",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Jerusalem Post on the leaked framework",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917476",
+   "kind": "Independent"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ],
+ "articleUrl": "https://x.com/pleasegeaux/article/2130506340971765761"
+}
