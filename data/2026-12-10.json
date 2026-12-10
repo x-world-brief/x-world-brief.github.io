@@ -1,0 +1,448 @@
+{
+ "date": "Thu Dec 10, 2026",
+ "tagline": "A daily summary of the most significant world, defense, U.S., market, and technology developments from the past 24 hours, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "",
+ "items": [
+  {
+   "id": "israel-eisenkot-vote",
+   "category": "World",
+   "headline": "Knesset votes today on Eisenkot’s government after UTJ signs coalition deal",
+   "short": "Knesset votes today on Eisenkot’s government",
+   "oneLiner": "Yashar and United Torah Judaism signed a coalition agreement on Dec 9. A confidence vote at 5:30 p.m. Israel time would replace Benjamin Netanyahu if it passes.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Gadi Eisenkot’s Yashar party and the ultra-Orthodox United Torah Judaism (UTJ) party announced a signed coalition agreement on Wednesday, Dec 9, accepting UTJ’s demand for legislation securing army draft exemptions for ultra-Orthodox men, a reversal of Yashar’s pre-election pledge on conscription. Two of UTJ’s seven members, Meir Porush and Eliakim Stark, did not sign; Stark is expected to vote against. Yashar member Elyasaf Peretz said he will vote against the government over the draft concessions and its reliance on Arab-majority parties. The Knesset Arrangements Committee set the confidence vote for 5:30 p.m. Israel time (15:30 UTC) on Thursday, Dec 10; a simple majority is required, and the legal deadline is Dec 14. The Times of Israel projects at least 58 votes in favour against 49 or 50, with the Joint List expected to abstain. If approved, Eisenkot becomes Israel’s 15th prime minister at the head of its 38th government. Also on Wednesday, the Knesset voted 65–44 to repeal the 2025 law that changed the composition of the Judicial Selection Committee, the outgoing coalition’s main judicial-overhaul measure.",
+   "whyRating": "The coalition agreement, the vote schedule and the 65–44 repeal are on the record and reported consistently by Israeli outlets of differing leanings. Held at 4/5 because the vote has not yet taken place; the vote counts are projections and are attributed as such.",
+   "assessment": "Eisenkot appears likely to take office, but with a narrow and heterogeneous base: a minority coalition that depends on ultra-Orthodox votes bought with draft concessions and on Arab-party abstention. The draft compromise is the fault line most likely to test it early, both within Yashar and with the public. What to watch: defections in the plenum, the final tally, and the first legislative steps on conscription and on the October 7 inquiry the coalition has promised.",
+   "sources": [
+    {
+     "label": "Times of Israel: vote today, projected tally",
+     "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Times of Israel: judicial-selection law repealed 65–44",
+     "url": "https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: vote timing and UTJ signatures (X)",
+     "url": "https://x.com/Osint613/status/2130751793667727755",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Al-Monitor (Reuters): stakes of the vote",
+     "url": "https://www.al-monitor.com/originals/2026/12/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "shutdown-senate-blocks",
+   "category": "US",
+   "headline": "House passes stopgap to March 19; Senate blocks Thune’s broader package 45–50",
+   "short": "House passes stopgap; Senate blocks broader plan",
+   "oneLiner": "The House voted 344–74 to fund most of the government through March 19. In the Senate a procedural vote on a larger package failed, with funding due to lapse at the end of Friday.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "On Dec 9 the House passed the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027, by 344 to 74 under suspension of the rules, which requires two-thirds. The continuing resolution (CR) extends current funding through March 19 and carries full-year bills for the legislative branch and for military construction and veterans affairs; 24 Republicans and 50 Democrats voted no. In the Senate, cloture on the motion to proceed to H.R. 2913, the vehicle for Majority Leader John Thune’s broader package, failed 45 to 50; Thune then moved to reconsider. Senate Republicans want to attach the annual defense authorization bill (NDAA), a five-year farm bill, emergency defense funding and $12.5 billion for air traffic control; Bloomberg Government reports the ROTOR Act aviation-safety bill would also ride on it. Democrats said they had not seen the full text, and they seek language barring Pentagon funds for offensive operations against Iran. At 7:46 p.m. Thune filed cloture on a separate CR vehicle, H.R. 1520. The Senate reconvenes at 10 a.m. Thursday. Funding expires at the end of Friday, Dec 11.",
+   "whyRating": "Both roll calls are public record, recorded by the House Appropriations Committee and the Senate Press Gallery’s floor log, and reported consistently. The ROTOR Act’s inclusion rests on one trade report and is attributed.",
+   "assessment": "With the broader package stalled, the House bill is the readiest route to avoiding a shutdown, and Senate Democrats prefer it so that the new Congress, which their party will control from Jan 3, can take up the remaining issues. Republicans see the lame-duck session as their last leverage on the farm bill, NDAA and defense money. What to watch: whether Thune brings up the House CR, and whether the Iran-war language is settled in time.",
+   "sources": [
+    {
+     "label": "Senate floor log: 45–50 cloture vote, next steps",
+     "url": "https://www.dailypress.senate.gov/",
+     "kind": "Primary"
+    },
+    {
+     "label": "House Appropriations: bill passed 344–74",
+     "url": "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch",
+     "kind": "Primary"
+    },
+    {
+     "label": "NBC News: House vote breakdown, Senate talks",
+     "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Bloomberg Government: ROTOR Act in package",
+     "url": "https://news.bgov.com/bloomberg-government-news/senate-to-include-air-safety-overhaul-in-year-end-mega-package",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "fed-hike-warsh",
+   "category": "Markets",
+   "headline": "Fed raises rates to 4.00%–4.25% and signals more increases in 2027",
+   "short": "Fed hikes to 4.00%–4.25%, signals more in 2027",
+   "oneLiner": "The Federal Open Market Committee voted 12–0 for a quarter-point rise despite the president’s call for cuts. Officials’ projections show at least another half point next year.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The Federal Open Market Committee (FOMC) raised the federal funds target range by a quarter point to 4.00%–4.25% on Dec 9, its second increase this year, by a 12–0 vote. The statement said economic activity is expanding at a strong pace and that inflation remains elevated. New projections show at least another half point of increases in 2027, with 8 of 18 officials pencilling in a third quarter-point rise, and inflation forecasts revised higher. Chair Kevin Warsh said: “Inflation is too high, and it’s our job to bring it down,” adding that 52% of the components of the Personal Consumption Expenditures (PCE) price index are rising faster than 3% a year. Asked about pressure from the White House, Warsh said the president and others may express their views and that it “doesn’t upset me”; he said he had not received the aide’s email to governors reported this week. The Dow closed at 50,735.17 (−0.01%), the S&P 500 at 7,258.07 (+0.01%) and the Nasdaq at 24,063.38 (+0.16%); the 10-year Treasury yield fell 7.7 basis points to 4.931%. CME futures put the chance of a January increase at about 70%. The Bank of Canada also raised its rate, to 2.75%. November consumer price data are due Thursday.",
+   "whyRating": "The decision, vote and projections come from the Fed’s own release; Warsh’s remarks were public, and closing prices and futures odds are market data reported consistently by wire services.",
+   "assessment": "A unanimous hike in the face of direct presidential pressure is a clear statement of the committee’s independence under a chair the president selected. The projections point to a longer tightening cycle than markets had assumed, while the fall in long yields suggests investors read the move as credible on inflation. What to watch: Thursday’s CPI report and January futures pricing.",
+   "sources": [
+    {
+     "label": "Federal Reserve: FOMC statement, Dec 9",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "kind": "Primary"
+    },
+    {
+     "label": "Reuters (via Investing.com): projections and Warsh",
+     "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Reuters (via Euronext): market close",
+     "url": "https://live.euronext.com/en/financial-news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-after-hours",
+     "kind": "Legacy"
+    },
+    {
+     "label": "CNBC: press conference takeaways",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "iran-shutdown-pickaxe",
+   "category": "World",
+   "headline": "Iran shuts public offices for a day over fuel shortages; Trump points to Pickaxe Mountain",
+   "short": "Iran shuts offices over fuel; Trump eyes new target",
+   "oneLiner": "Iran’s government closed public offices and moved schools online on Dec 9, citing fuel conservation and flu. Trump said the US “perhaps” has another site to strike, Pickaxe Mountain.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Iran’s government declared a one-day nationwide closure of government offices and public institutions on Wednesday, Dec 9, with schools and universities moved online; military, police and essential services stayed open. Government spokeswoman Fatemeh Mohajerani cited the need to conserve fuel, particularly gas in the north, and to slow a flu outbreak. BBC Persian and AFP reporters described the closure in Tehran, where some shops and cafés stayed open. The BBC reports scheduled two-hour power cuts to homes every other day and reduced gas supply to steel, petrochemical and cement plants. The war began on Feb 28 with joint US and Israeli strikes; a preliminary June agreement collapsed and the US reinstated a naval blockade of Iranian ports. At a White House Hanukkah reception that evening, President Trump said US strikes had hit sites “nobody thought were accessible” and that “we perhaps have another one to do — Pickaxe Mount[ain].” The head of the International Atomic Energy Agency (IAEA), Rafael Grossi, told Fox News Digital that inspectors cannot verify whether any of Iran’s roughly 970 pounds of uranium enriched to 60% has been diverted.",
+   "hostileClaims": [
+    {
+     "source": "Navy of Iran’s Islamic Revolutionary Guard Corps (IRGC), via Fars and IRNA",
+     "claim": "Two “violating” oil tankers suffered explosions and severe fires while transferring crude ship-to-ship, with transponders off, in the eastern Strait of Hormuz on Dec 9.",
+     "note": "No ship names, flag states or casualties were given. The United Kingdom Maritime Trade Operations centre (UKMTO) has issued no matching incident report, and no independent party has confirmed the incident. Iranian state and military sources have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "The closure was announced on the record and observed by independent correspondents in Tehran; Trump’s remarks were public and on video. Iran’s stated reasons are attributed. The IRGC’s tanker account is kept apart as a 1/5 claim. Held at 4/5 because conditions inside Iran are hard to verify independently.",
+   "assessment": "A government closing the country to save fuel, while sitting on the world’s second-largest proven gas reserves, is a measure of the strain from sanctions, blockade and strikes on energy facilities. The president’s remark keeps further strikes openly on the table as Congress debates limits on offensive operations. What to watch: whether shutdowns recur as winter deepens, and any change in US posture toward Pickaxe Mountain.",
+   "sources": [
+    {
+     "label": "BBC: Iran’s shutdown and energy shortfall",
+     "url": "https://www.bbc.com/news/articles/cm04w2vdw7d0o",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Times of Israel: Trump on Pickaxe Mountain",
+     "url": "https://www.timesofisrael.com/liveblog_entry/trump-teases-us-attack-on-irans-pickaxe-mountain-nuclear-site-at-white-house-hanukkah-party/",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: Grossi on 60% uranium (X)",
+     "url": "https://x.com/Osint613/status/2130789554839859253",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Iran International: IRGC tanker claim",
+     "url": "https://www.iranintl.com/en/202612094340",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-10q",
+   "category": "Tech",
+   "headline": "Nvidia files delayed quarterly report disclosing control weaknesses and federal probes",
+   "short": "Nvidia’s late 10-Q flags control flaws and probes",
+   "oneLiner": "The 10-Q reports material weaknesses tied to its CEO’s undisclosed relationships, investigations by the SEC, Justice and Commerce, and possible material export-control fines.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "Nvidia filed its delayed Form 10-Q for the quarter ended Oct 25 with the Securities and Exchange Commission (SEC) on Dec 9, reporting revenue of $115.8 billion against $57.0 billion a year earlier. The filing discloses material weaknesses in internal control over financial reporting, including that senior management failed to report relationships as required by the company’s conflict-of-interest policy. It recounts that the board opened an investigation into Jensen Huang’s relationships on Nov 8, accepted his resignation on Nov 11 and reinstated him on Nov 22. The SEC, the Justice and Commerce Departments and several state authorities are investigating matters including export-control compliance, Huang’s conduct and the board’s decisions. Nvidia is reviewing certain Taiwan deliveries of controlled products to one customer and says fines are “reasonably possible and could be material.” A separate filing (8-K) says Huang’s base salary is cut to $1 through fiscal 2028, with no cash bonus or new equity, after he forfeited unvested awards worth about $189 million. The shares closed up 2.3% at $132.82 and rose about 1% after hours. Reuters reports Huang is due to testify Thursday in a closed hearing of the House Intelligence Committee.",
+   "whyRating": "Every material fact comes from Nvidia’s own filings with the SEC. Share prices are market data. Huang’s testimony is a wire report and is attributed. Reports on Dec 9 that Huang had resigned again were false; they repeated November news.",
+   "assessment": "Filing within its extended deadline appears to explain the relief in the share price, but the substance is serious: material weaknesses that must be remediated, an export review that could restrict sales, and parallel federal inquiries. What to watch: Thursday’s closed hearing, any self-report on the Taiwan deliveries, and the remediation timetable.",
+   "sources": [
+    {
+     "label": "Nvidia Form 10-Q (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+     "kind": "Primary"
+    },
+    {
+     "label": "Nvidia Form 8-K: CEO pay cut (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+     "kind": "Primary"
+    },
+    {
+     "label": "investingLive: three warnings in the filing",
+     "url": "https://investinglive.com/stocks/nvidia-s-stop-start-10-q-carries-three-warnings-yet-shares-finish-after-hours-higher/",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "patel-moscow",
+   "category": "US",
+   "headline": "Attorney general confirms FBI Director Patel made an unannounced visit to Russia",
+   "short": "FBI director’s unannounced Russia trip confirmed",
+   "oneLiner": "Todd Blanche called it “coordination” with Russian counterparts. Flight data tie it to the Justice Department jet’s Moscow trips we reported on Dec 9.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Attorney General Todd Blanche confirmed on Dec 9 that FBI Director Kash Patel had visited Russia, describing the trip as “coordination and work and discussions” with counterparts on matters such as cybersecurity and counter-terrorism. An FBI spokesperson said Patel “just returned from a series of counterpart engagements” and declined further comment. Axios, citing four unnamed sources, first reported the trip and said Patel arrived in Moscow on Sunday, Dec 6, on a US government plane and left on Tuesday, Dec 8. Flight-tracking data reviewed by CBS News and Meduza show the Justice Department Boeing 757 landed in Moscow on Dec 6 and again on Dec 8, with a stop in Riga, Latvia, between. It is the first visit by an FBI director since Robert Mueller in 2013. Secretary of State Marco Rubio declined to comment on the report but said such contacts between law-enforcement agencies are routine. Democratic Reps. Jim Himes and Jamie Raskin had urged Patel to cancel the trip when it was planned for October.",
+   "whyRating": "The visit is confirmed on the record by the attorney general and the FBI, and the flights are in public tracking data. Held at 4/5 because whom Patel met and the trip’s purpose rest on unnamed sources; those details are attributed or listed as unverified.",
+   "assessment": "The confirmation answers the question raised by the jet’s movements but not its purpose. A visit by the head of the agency responsible for countering Russian espionage, during an active war in Ukraine, will draw congressional scrutiny over what was discussed or shared. What to watch: requests for a briefing from the intelligence committees, and whether Moscow characterises the talks.",
+   "sources": [
+    {
+     "label": "AP: Blanche confirms Patel visit",
+     "url": "https://apnews.com/article/patel-russia-fbi-secretive-trip-25d0f8323d264b4e7de389261d9cbdbf",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Meduza: flight data and timeline",
+     "url": "https://meduza.io/en/news/2026/12/09/fbi-director-kash-patel-made-a-secret-trip-to-moscow-and-met-the-head-of-russia-s-fsb-security-service-alexander-bortnikov-axios-reports",
+     "kind": "Independent"
+    },
+    {
+     "label": "CBS News: flight data, Blanche remarks",
+     "url": "https://www.cbsnews.com/news/kash-patel-russia-fbi/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Axios: first report",
+     "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "lebanon-protests-day9",
+   "category": "World",
+   "headline": "Road closures by Hezbollah supporters widen across Beirut; Aoun calls them unacceptable",
+   "short": "Hezbollah supporters widen Beirut road closures",
+   "oneLiner": "The ninth day of protests over the explosives case was the largest yet. Correction: our Dec 9 edition wrongly stated that Hezbollah itself had called a nationwide strike.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "On Dec 9, the ninth day of protests against the government’s referral of the Dahr al-Baidar explosives case to the Judicial Council, Hezbollah supporters blocked main roads in Beirut from early morning, including both directions of the airport road, with burning tyres, bins and earth mounds; roads were also closed in the south and north-east, and the army worked to reopen them, according to the National News Agency (NNA). Closures briefly lifted late in the morning, then resumed. The American University of Beirut cancelled exams. President Joseph Aoun said the protests had departed from their peaceful nature, that road closures were “unacceptable,” and that targeting security forces would be treated as an attack on the state. Former prime ministers Najib Mikati, Fouad Siniora and Tammam Salam backed the referral, and Gebran Bassil, a former Hezbollah ally, called the forced shutdown “repression and a coup.” Correction: our Dec 9 edition stated that Hezbollah had called a nationwide strike. The call was circulated by a member of the group’s media team, and Hezbollah’s media relations office publicly disowned it on the evening of Dec 8, before that edition appeared. It should have been attributed, not stated as Hezbollah’s own call.",
+   "hostileClaims": [
+    {
+     "source": "Hezbollah media relations office",
+     "claim": "Hezbollah issued no call for a general shutdown; the notice came from supporters and constituents of the group.",
+     "note": "AFP reports the notice was distributed by a member of Hezbollah’s own media team, who said the call “remained in effect,” and supporters carried it out. No independent party has established who organised the closures. Hezbollah’s statements have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "The closures were filmed and reported by correspondents on the ground and by Lebanon’s state news agency; Aoun’s and Bassil’s statements are on the record. Held at 4/5 because the scale of the protests is described rather than measured, and responsibility for organising them is disputed.",
+   "assessment": "The government is holding its line on prosecuting the explosives case, and opposition to the protests is broadening across sects, including from Hezbollah’s former Christian ally. Hezbollah, meanwhile, keeps formal distance from the disruption while its base sustains it. What to watch: whether the army clears roads by force, any mediation by Speaker Nabih Berri, and the Judicial Council’s first steps.",
+   "sources": [
+    {
+     "label": "Naharnet: major roads blocked",
+     "url": "https://www.naharnet.com/stories/en/324308-hezbollah-supporters-block-major-roads-in-and-around-beirut",
+     "kind": "Independent"
+    },
+    {
+     "label": "MTV Lebanon: Hezbollah’s denial",
+     "url": "https://www.mtv.com.lb/en/news/1766496",
+     "kind": "Independent"
+    },
+    {
+     "label": "Arab News (AFP): origin of the strike call",
+     "url": "https://www.arabnews.com/middle-east/hezbollah-distances-itself-from-call-for-nationwide-strike-protests-3015669",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Al Jazeera: largest day, Aoun statement",
+     "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-rubio-putin",
+   "category": "Defense",
+   "headline": "Rubio calls Zelensky “ungrateful” as Putin orders continued strikes on Ukrainian industry",
+   "short": "Rubio rebukes Zelensky; Putin orders more strikes",
+   "oneLiner": "Rubio said the war is not near resolution and rebuked Zelensky for saying Washington does not want Ukraine to win. Putin told his top general to keep striking defence industry.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "At a State Department news conference on Dec 9, Secretary of State Marco Rubio called President Volodymyr Zelensky’s remark to Politico, that the administration does not want Ukraine to win, an “ungrateful statement,” and said Ukraine would not exist as a sovereign state without US support. He said all parties should assume a war of almost five years “is not on the verge of a resolution.” In a televised meeting the same day, President Vladimir Putin told Chief of the General Staff Valery Gerasimov that Russia must continue targeting Ukraine’s defence manufacturing and logistics, and called taking the rest of Donetsk region a priority. Gerasimov claimed the capture of Orikhiv in Zaporizhzhia region, said Russian units are within two kilometres of Zaporizhzhia city, and put Russian gains this year at more than 8,100 square kilometres; none of these claims has been independently confirmed. Ukraine’s Air Assault Forces said they retook the village of Komar in Donetsk region. Rostov Governor Yury Slyusar said a Ukrainian drone attack on Taganrog killed at least eight people and injured 77.",
+   "whyRating": "Rubio’s and Putin’s statements are on the record, the latter in the Kremlin’s own transcript. Battlefield gains and casualty figures from either side are attributed and not stated as fact, which holds the rating at 4/5.",
+   "assessment": "The public rebuke shows strain between Washington and Kyiv just as US envoys describe progress, and Rubio’s outlook is markedly bleaker than theirs. Moscow’s stated priorities, Donetsk and an approach on Zaporizhzhia city, signal no interest in pausing operations through winter. What to watch: Western-Ukrainian talks this week, and independent verification of the Orikhiv claim.",
+   "sources": [
+    {
+     "label": "Kremlin transcript: Putin–Gerasimov meeting",
+     "url": "http://en.special.kremlin.ru/events/president/transcripts/81503",
+     "kind": "Primary"
+    },
+    {
+     "label": "CBS News: Rubio’s remarks",
+     "url": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: Rubio on Zelensky (X)",
+     "url": "https://x.com/Osint613/status/2130721200309670097",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Al Jazeera (Reuters): front line and Taganrog",
+     "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "yemen-strikes-houthis",
+   "category": "World",
+   "headline": "Yemeni government announces new strikes on Houthis after Riyadh tower attack",
+   "short": "Yemeni forces step up strikes on the Houthis",
+   "oneLiner": "Government forces reported 13 air strikes in Taiz on Dec 9. The Saudi-led coalition has not commented on raids the Houthis report in Sanaa.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Yemen’s internationally recognised government said on Dec 9 that its forces carried out 13 air strikes on Houthi positions in Taiz governorate under “Operation Dawn of Yemen,” and reported clashes in Marib, al-Jawf and Lahij. Government forces said on Dec 8 that more than 1,100 attacks with coalition air support had “neutralised” 249 Houthi fighters; that figure has not been independently verified. The Saudi-led coalition said on Dec 8 that it destroyed a ballistic-missile launch pad in Saada used against Saudi Arabia’s Jazan region, and that a Houthi drone struck the Al-Ahliya gas plant in Khamis Mushait; Saudi Arabia’s Energy Ministry said four workers were injured and the fire was contained. The coalition has not commented on strikes the Houthis report in Sanaa, Taiz and Saada. The exchanges follow the Dec 9 Houthi strike on Riyadh’s Kingdom Tower, which injured 13.",
+   "hostileClaims": [
+    {
+     "source": "Houthi-run Ministry of Health and Houthi media",
+     "claim": "Air raids on Sanaa on Dec 9 killed or wounded 59 people and hit a tax authority building; a Dec 8 strike on the al-Hafa substation killed 8 and wounded 51; 133 air strikes were carried out in 24 hours.",
+     "note": "The Saudi-led coalition has not commented, and no independent party has verified the casualty figures or targets. The Houthis have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "Government and coalition operations are stated by the parties themselves on the record, and the Khamis Mushait attack by the Saudi Energy Ministry. Combat results claimed by belligerents are attributed. Houthi casualty figures are shown separately at 1/5. Held at 4/5 because no independent observer has assessed the strikes.",
+   "assessment": "The war has moved into open reciprocal escalation: Houthi strikes on Saudi cities and energy sites, and an intensified government and coalition campaign inside Yemen. Riyadh’s silence on strikes in Sanaa leaves the scale of its own role unclear. What to watch: further hits on Saudi infrastructure, the siege of Taiz, and any diplomatic intervention by Oman or the UN.",
+   "sources": [
+    {
+     "label": "Saudi Press Agency: Energy Ministry on Khamis Mushait",
+     "url": "https://www.spa.gov.sa/N2746406",
+     "kind": "Primary"
+    },
+    {
+     "label": "Al Jazeera: government and coalition operations",
+     "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: Houthi media claims on Sanaa (X)",
+     "url": "https://x.com/Osint613/status/2130840248510804143",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "unemployment-cyberattacks",
+   "category": "Tech",
+   "headline": "Cyberattacks hit unemployment systems in at least 17 states; several take portals offline",
+   "short": "Cyberattacks hit 17 states’ unemployment systems",
+   "oneLiner": "An official told AP the attacks, which began Dec 4, appear to use artificial intelligence. AP found portals down in nine states on Wednesday evening.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "Unemployment-insurance systems in at least 17 states have been targeted since Friday, Dec 4, and at least seven states took their online portals offline, according to a state official who spoke to The Associated Press without authorisation and a slide from a call between state workforce agencies and the Labor Department seen by The Washington Post. The official said the attacks appeared to involve artificial intelligence and that states saw spikes in claims filed in the names of deceased people and unusual changes to claimants’ email and bank details. On Wednesday evening the AP found portals offline in nine states, Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin, though it is not clear that every outage was caused by attacks. The Labor Department did not respond to questions.",
+   "whyRating": "Two outlets report the scale independently, one from a document, and the outages were checked directly. Held at 3/5 because no agency has spoken on the record and the AI attribution rests on one unnamed official.",
+   "assessment": "If confirmed, this would be among the first broad, automated fraud campaigns against public benefits infrastructure, and the outages themselves deny payments to eligible claimants. What to watch: an on-record statement from the Labor Department or the Cybersecurity and Infrastructure Security Agency (CISA), how many states restore service, and whether tax agencies see similar activity.",
+   "sources": [
+    {
+     "label": "AP: 17 states, seven offline",
+     "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Washington Post: Labor Department call slide",
+     "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: AP report flagged (X)",
+     "url": "https://x.com/Osint613/status/2130849341413700050",
+     "kind": "OSINT"
+    },
+    {
+     "label": "FOX 7 Austin: Texas portal down",
+     "url": "https://www.fox7austin.com/news/texas-takes-portal-offline-cyberattacks-hit-least-17-states-unemployment-systems",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "north-korea-srbm",
+   "category": "Defense",
+   "headline": "North Korea fires several short-range ballistic missiles, its first launch in a month",
+   "short": "North Korea fires short-range ballistic missiles",
+   "oneLiner": "South Korea’s Joint Chiefs of Staff detected the launch from the Pyongyang area on Dec 9; the missiles flew more than 800 km into the sea east of the peninsula.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "South Korea’s Joint Chiefs of Staff (JCS) said North Korea fired multiple short-range ballistic missiles (SRBMs) from the Pyongyang area at about 4:30 p.m. local time on Dec 9 toward the sea east of the Korean Peninsula, and that they flew more than 800 kilometres. Japan’s Defense Ministry said it detected two apparent ballistic missiles. A South Korean military official, speaking unnamed, said the North appeared to have tested a KN-23-type missile with extended range. It is the North’s first known weapons test since Nov 4, and comes less than a week after Kim Jong Un ended his first state visit to China, where he met President Xi Jinping. President Trump has said in recent days that he expects to meet Kim “pretty soon.”",
+   "whyRating": "The launch and range come from the South Korean military on the record, corroborated by Japan’s Defense Ministry. The missile type is from an unnamed official and is attributed.",
+   "assessment": "An 800-kilometre flight from Pyongyang places all of South Korea within reach of the system. Coming immediately after the Kim-Xi summit, the launch suggests closer ties with Beijing have not moderated testing, while keeping pressure on Washington ahead of any meeting. What to watch: North Korea’s own description of the test, and any response from Washington, Seoul and Tokyo.",
+   "sources": [
+    {
+     "label": "Yonhap: JCS statement and details",
+     "url": "https://en.yna.co.kr/view/AEN20261209009251315",
+     "kind": "Independent"
+    },
+    {
+     "label": "Japan Times: Japanese detection",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: range over 800 km (X)",
+     "url": "https://x.com/Osint613/status/2130589332927078531",
+     "kind": "OSINT"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "Claims by the navy of Iran’s Revolutionary Guard that two “violating” tankers exploded and caught fire during a ship-to-ship oil transfer in the eastern Strait of Hormuz. No ship has been named and UKMTO has issued no matching report. (1/5)",
+  "Claims by the Houthi-run health ministry and Houthi media that air raids killed or wounded 59 people in Sanaa on Dec 9, and that a Dec 8 strike on the al-Hafa substation killed 8 and wounded 51. (1/5)",
+  "Hezbollah’s statement that the general-shutdown call came from its supporters rather than the group. AFP reports it was circulated by a member of Hezbollah’s media team. (1/5)",
+  "An Axios report, citing two unnamed sources, that FBI Director Patel met FSB Director Alexander Bortnikov in Moscow, and one source’s claim that the US asked Ukraine not to strike Moscow during the visit.",
+  "That the attacks on state unemployment systems were AI-driven. The claim rests on one unnamed state official; the Labor Department has not commented.",
+  "Russian claims that Orikhiv has been captured and that Russian units are within two kilometres of Zaporizhzhia city. Not independently confirmed.",
+  "Reports on Dec 9 that Nvidia’s Jensen Huang had resigned again. False: they repeated November news; his reinstatement stands.",
+  "A video circulating with subtitles in which Benjamin Netanyahu supposedly says “they want to kill me” and “I won’t step down.” Mistranslated: he said “my heart is with you” and “I won’t back down, I am by your side.”"
+ ],
+ "splits": [
+  {
+   "topic": "Russian territorial gains in 2026",
+   "detail": "Gen. Gerasimov told Putin that Russian forces have taken more than 8,100 square kilometres this year. The head of Britain’s Secret Intelligence Service (MI6), Blaise Metreweli, said on Dec 5 that Russia had captured about 1,811 square kilometres this year."
+  },
+  {
+   "topic": "Patel’s time in Moscow",
+   "detail": "Axios’s sources say Patel arrived on Dec 6 and left on Dec 8. Flight data reported by Meduza show the Justice Department jet spent about an hour in Moscow on Dec 6 before returning to Riga, then flew to Moscow again on Dec 8."
+  },
+  {
+   "topic": "Who called Lebanon’s shutdown",
+   "detail": "AFP reports the strike notice was distributed by a member of Hezbollah’s media team, who said it remained in effect. Hezbollah’s media office says it issued no such call and attributes it to supporters (unverified, 1/5)."
+  },
+  {
+   "topic": "Size of Eisenkot’s majority",
+   "detail": "The Times of Israel projects at least 58 votes in favour against 49 or 50. A projection by Ynet, cited by OSINT613, put it at 52 to 48 if Naftali Bennett abstains."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "Al Jazeera (Reuters) on Gerasimov and MI6 figures",
+   "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Meduza on the flight timeline",
+   "url": "https://meduza.io/en/news/2026/12/09/fbi-director-kash-patel-made-a-secret-trip-to-moscow-and-met-the-head-of-russia-s-fsb-security-service-alexander-bortnikov-axios-reports",
+   "kind": "Independent"
+  },
+  {
+   "label": "Arab News (AFP) on the strike call",
+   "url": "https://www.arabnews.com/middle-east/hezbollah-distances-itself-from-call-for-nationwide-strike-protests-3015669",
+   "kind": "Legacy"
+  },
+  {
+   "label": "OSINT613 on the Knesset count (X)",
+   "url": "https://x.com/Osint613/status/2130751793667727755",
+   "kind": "OSINT"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ],
+ "articleUrl": "https://x.com/pleasegeaux/article/2130870330717511680"
+}
