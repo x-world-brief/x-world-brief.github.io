@@ -173,10 +173,10 @@
    "category": "World",
    "headline": "Lebanon sends Hezbollah explosives case to its top security court",
    "short": "Lebanon refers Hezbollah explosives case to court",
-   "oneLiner": "President Aoun signed the referral and said there is “no going back.” Hezbollah has called a nationwide strike for Wednesday after a week of street protests.",
+   "oneLiner": "President Aoun signed the referral and said there is “no going back.” After a week of street protests, a call for a nationwide strike for Wednesday was circulated by a member of Hezbollah’s media team; Hezbollah’s media relations office later disowned it (see correction).",
    "veracity": 4,
    "label": "Strong",
-   "whatHappened": "President Joseph Aoun signed Decree No. 4492 on Dec 8 referring the case of explosives seized at the Dahr al-Baidar checkpoint east of Beirut on Oct 5 to the Judicial Council, the court that tries offences against state security. Military prosecutors have charged 13 people. Hezbollah has acknowledged that the roughly half-tonne of explosives belonged to it. Aoun said “the state’s authority must not be undermined… there is no going back,” adding that his issue is with Hezbollah’s weapons, not the party. Information Minister Paul Morcos said more than 115 soldiers and police had been injured since protests began on Dec 1, and a judge opened proceedings against 32 detained protesters, AFP reports. Hezbollah called a general strike and mass demonstrations from 9 a.m. on Wednesday. Parliament Speaker Nabih Berri, whose Amal movement has not joined the protests, warned Aoun of the risks of the decision.",
+   "whatHappened": "President Joseph Aoun signed Decree No. 4492 on Dec 8 referring the case of explosives seized at the Dahr al-Baidar checkpoint east of Beirut on Oct 5 to the Judicial Council, the court that tries offences against state security. Military prosecutors have charged 13 people. Hezbollah has acknowledged that the roughly half-tonne of explosives belonged to it. Aoun said “the state’s authority must not be undermined… there is no going back,” adding that his issue is with Hezbollah’s weapons, not the party. Information Minister Paul Morcos said more than 115 soldiers and police had been injured since protests began on Dec 1, and a judge opened proceedings against 32 detained protesters, AFP reports. A call for a general strike and mass demonstrations from 9 a.m. on Wednesday was circulated by a member of Hezbollah’s media team; Hezbollah’s media relations office publicly disowned it on the evening of Dec 8, AFP reports. Parliament Speaker Nabih Berri, whose Amal movement has not joined the protests, warned Aoun of the risks of the decision.",
    "hostileClaims": [
     {
      "source": "Hezbollah",
@@ -200,6 +200,11 @@
     {
      "label": "France 24 (AFP): strike call, Berri warning",
      "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Arab News (AFP): Hezbollah distances itself from strike call",
+     "url": "https://www.arabnews.com/middle-east/hezbollah-distances-itself-from-call-for-nationwide-strike-protests-3015669",
      "kind": "Legacy"
     }
    ]
@@ -445,5 +450,6 @@
   "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
   "A story's rating reflects its weakest claim stated as fact."
  ],
- "articleUrl": "https://x.com/pleasegeaux/article/2130506340971765761"
+ "articleUrl": "https://x.com/pleasegeaux/article/2130506340971765761",
+ "correctionNote": "Corrected edition: the Lebanon item stated that Hezbollah had called a nationwide strike for Wednesday. AFP reports the call was circulated by a member of Hezbollah’s media team, and Hezbollah’s media relations office publicly disowned it on the evening of Dec 8, before this edition appeared."
 }
