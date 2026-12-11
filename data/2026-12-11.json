@@ -1,0 +1,381 @@
+{
+ "date": "Fri Dec 11, 2026",
+ "tagline": "A daily summary of the most significant world, defense, U.S., market, and technology developments, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "",
+ "items": [
+  {
+   "id": "israel-eisenkot-sworn-in",
+   "category": "World",
+   "headline": "Eisenkot sworn in as Israel’s prime minister after 58–50 confidence vote",
+   "short": "Eisenkot sworn in as Israel’s prime minister",
+   "oneLiner": "The Knesset approved his minority government on Dec 10, ending Benjamin Netanyahu’s tenure. Ra’am voted in favour and the Joint List abstained.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The Knesset voted 58–50 on Thursday, Dec 10, to approve Gadi Eisenkot’s government, Israel’s 38th, and Eisenkot was sworn in as its 15th prime minister. The coalition comprises Yashar, six B’Yachad members who left Naftali Bennett, Yesh Atid, the Democrats, Yisrael Beytenu and United Torah Judaism (UTJ); it falls short of 61 seats and took office as a minority government. The Arab party Ra’am voted in favour from outside the coalition, and the Joint List’s 11 members abstained. Bennett, Yashar’s Elyasaf Peretz, Yisrael Beytenu’s Sharon Sharabi and UTJ’s Meir Porush and Eliakim Stark voted against. Likud’s Nir Barkat, who earlier in the day had called on Netanyahu to step aside as party leader, did not vote with his party. Eisenkot told the Knesset he will also serve as interior minister, with Avigdor Liberman at defence, Yair Lapid at foreign affairs and Yair Golan as national security minister. The Defence Ministry reported that Liberman held his first working meeting on Friday morning with the chief of staff, Lt. Gen. Eyal Zamir. Netanyahu, now opposition leader, has pledged determined opposition and, with his allies, argues the government lacks legitimacy because it relies on an Arab party.",
+   "whyRating": "The vote, the swearing-in and the cabinet posts are on the parliamentary record and reported consistently by Israeli, British and Arab outlets of differing leanings. Accounts differ only on whether Barkat abstained or was absent (see Where sources differ), which does not affect the result.",
+   "assessment": "Eisenkot holds office, but on a narrow and heterogeneous base: a minority coalition that depends on Ra’am’s votes and the Joint List’s abstention, and on UTJ, two of whose members voted against on the first day. The opposition’s “Jewish majority” argument signals that legitimacy, not only arithmetic, will be contested. What to watch: the first votes on ultra-Orthodox conscription and the budget, the stability of UTJ, and early decisions on Iran and Lebanon under a new defence minister.",
+   "sources": [
+    {
+     "label": "Jerusalem Post: vote breakdown and coalition",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: Defence Ministry on Liberman’s first meeting (X)",
+     "url": "https://x.com/Osint613/status/2131283983333773401",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Al Jazeera: cabinet posts and Ra’am support",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+     "kind": "Legacy"
+    },
+    {
+     "label": "BBC: tally, abstentions and walkout",
+     "url": "https://www.bbc.com/news/live/c63rg2x951qwt",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "stocks-ai-selloff-cpi",
+   "category": "Markets",
+   "headline": "Stocks fall about 3% as AI-financing worries meet 3.7% inflation",
+   "short": "Stocks fall about 3% on AI and inflation worries",
+   "oneLiner": "The Dow lost 1,586.58 points on Dec 10 after November CPI held at 3.7% a year earlier and Nscale paused a data-centre campus built for Anthropic.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The Dow Jones Industrial Average fell 1,586.58 points, or 3.13%, to 49,148.59 on Thursday, Dec 10, its worst day since Nov 5. The S&P 500 fell 2.91% to 7,046.57, 9.9% below its Oct 6 record of 7,818.93, and the Nasdaq Composite fell 3.03% to 23,334.34; the Cboe Volatility Index (VIX) rose above 26. Nvidia closed down more than 5%, AMD and Intel about 7%, Caterpillar almost 8%, CoreWeave 6% and Nebius nearly 10%. The Bureau of Labor Statistics reported that the Consumer Price Index (CPI) fell 0.1% in November but stood 3.7% higher than a year earlier, unchanged from September and in line with forecasts; no annual figure was published for October because the 2025 shutdown disrupted price collection. Separately, the Nvidia-backed British firm Nscale said it was “beginning a managed ramp-down of work” at its Monarch Compute Campus in West Virginia, a site planned to supply computing power to Anthropic, while it secures financing. The selloff came a day after the Federal Reserve raised its policy rate to 4.00%–4.25% and signalled further increases in 2027.",
+   "whyRating": "Index levels are exchange closing data, the inflation figures come from the BLS release itself, and Nscale’s pause is in its own on-record statement. Explanations for the move are offered as context, not as established cause.",
+   "assessment": "Two pressures met on one day: evidence that inflation is not falling, which supports the Fed’s tightening, and the first visible financing strain on a large AI-infrastructure project, which questions the spending plans behind this year’s gains in chip and equipment shares. A single project pause is not a trend, but markets priced it as a warning. What to watch: further delays or refinancing among “neocloud” operators, Nvidia’s financing commitments, and producer-price and Fed commentary in the coming week.",
+   "sources": [
+    {
+     "label": "BLS: CPI release for November 2026",
+     "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+     "kind": "Primary"
+    },
+    {
+     "label": "TechCrunch: Nscale pauses Anthropic campus",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Portfolio Terminal: closing levels and record",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026",
+     "kind": "Independent"
+    },
+    {
+     "label": "CNBC: market wrap and movers",
+     "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "senate-stopgap-vote",
+   "category": "US",
+   "headline": "Senate to vote on House stopgap hours before funding lapses at midnight",
+   "short": "Senate votes on stopgap before midnight lapse",
+   "oneLiner": "After his broader package failed, Majority Leader John Thune moved to the House bill funding most of the government to March 19; a cloture vote is set for about 11:45 a.m.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "Senate Majority Leader John Thune said on Thursday, Dec 10, that the Senate would take up the stopgap the House passed 344–74 on Dec 9, a day after a procedural vote on his broader package, which would have added the annual defence policy bill, a farm bill and other measures, failed. “We play the hand we’re dealt,” he told reporters. The Senate schedule lists a cloture vote at about 11:45 a.m. Eastern on Friday, Dec 11, on H.R. 1520, which extends most funding at current levels through March 19 and provides full-year funding for Veterans Affairs, military construction and the legislative branch. Funding lapses at the end of Friday. Minority Leader Chuck Schumer called the House bill “a viable solution to avert a shutdown.” President Trump said on Thursday that the House version “maybe” would have to be used and predicted a shutdown would be averted. The House also advanced a bipartisan farm bill on Thursday, with a final House vote expected Friday.",
+   "whyRating": "The vote schedule and bill title are from the Senate’s own published schedule; the leaders’ and the president’s remarks were made on the record and reported consistently by several outlets.",
+   "assessment": "With leaders of both parties now behind the same bill, passage before the deadline appears likely; the cost is that the defence policy bill, the farm bill and other year-end measures are left to separate votes or to the new Congress, in which Democrats will hold the Senate majority from Jan 3. What to watch: the cloture tally, any amendments that delay final passage past midnight, and whether the farm bill and the defence policy bill can move before the session ends.",
+   "sources": [
+    {
+     "label": "Senate Democrats: Friday floor schedule",
+     "url": "https://www.democrats.senate.gov/2026/12/10/schedule-for-friday-december-11-2026",
+     "kind": "Primary"
+    },
+    {
+     "label": "NPR: what the bill contains",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+     "kind": "Legacy"
+    },
+    {
+     "label": "USA Today: Thune changes course",
+     "url": "https://www.usatoday.com/story/news/politics/2026/12/10/senate-vote-government-funding-shutdown/93174824007/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-strikes-putin",
+   "category": "Defense",
+   "headline": "Russia strikes Kyiv bridge and power plants hours after Putin vows to press on",
+   "short": "Russia strikes Kyiv bridge after Putin vows to press on",
+   "oneLiner": "Ukrainian officials report six killed. Zelensky says 28 missiles and more than 150 drones hit 12 regions; the US Embassy in Kyiv moved to maximum telework.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Overnight into Friday, Dec 11, Russia launched 28 missiles and more than 150 drones against 12 Ukrainian regions, according to President Volodymyr Zelensky, who said 16 ballistic missiles struck Kyiv and Dnipro within an hour. Regional governors reported two people killed near Kyiv, two in Dnipro and two in the Sumy region. A strike damaged Kyiv’s Southern Bridge over the Dnipro River, where traffic was partially restricted; Russia’s defence ministry said it hit power substations around Kyiv and in Volyn, and Naftogaz said its thermal power plant in the Kherson region was struck and set on fire. Ukraine’s Energy Ministry said power was cut in parts of Kyiv and seven other regions. Separately, Kyiv police said an explosion involving two cars killed four people; the mayor said it was not linked to the air attack. The US Embassy in Kyiv declared a maximum telework day and said it will reopen to the public on Monday, Dec 14. At his annual news conference on Thursday, Vladimir Putin said the capture of all of Donetsk region was “inevitable,” that the war would end “within a few months” if Western support for Kyiv stopped, and that Russia would “strengthen the military component” in Kaliningrad, adding that Russia’s nuclear arsenal exceeds NATO’s combined. Early on Friday, Finland briefly restricted air and sea traffic in the eastern Gulf of Finland as a precaution against stray drones.",
+   "whyRating": "The embassy notice and Putin’s remarks are primary records. Casualty figures come from Ukrainian regional officials and the missile counts from Zelensky, consistent across several outlets but not independently counted; held at 4/5 on that basis.",
+   "assessment": "Putin’s remarks offered no movement toward a ceasefire while US-brokered talks continue, and the overnight strikes fit a winter campaign against power, heat and the Dnipro crossings that link Ukraine’s east and west. The embassy’s precaution suggests specific warning of a heavy attack. What to watch: repairs to Kyiv’s bridges and grid, any change in the US negotiating stance, and Western responses at next week’s Group of Twenty (G20) summit.",
+   "sources": [
+    {
+     "label": "US Embassy Kyiv: maximum telework alert",
+     "url": "https://ua.usembassy.gov/security-alert-maximum-telework-at-u-s-embassy-kyiv-ukraine-11-december-2026/",
+     "kind": "Primary"
+    },
+    {
+     "label": "Kremlin: transcript of the year-end conference",
+     "url": "http://en.kremlin.ru/events/president/news/81516",
+     "kind": "Primary"
+    },
+    {
+     "label": "Kyiv Independent: embassy and strikes",
+     "url": "https://kyivindependent.com/us-embassy-moves-staff-to-remote-work-as-russia-continues-to-attack-kyiv/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Al Jazeera (Reuters): casualties and targets",
+     "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-huang-intel-hearing",
+   "category": "Tech",
+   "headline": "Nvidia’s Huang apologises to House Intelligence panel, proposes owning overseas systems",
+   "short": "Nvidia’s Huang apologises; proposes owning systems",
+   "oneLiner": "In a closed hearing he called his conduct “poor judgement about security.” Lawmakers of both parties said their concerns were not resolved.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Nvidia chief executive Jensen Huang appeared on Thursday, Dec 10, before a closed hearing of the House Permanent Select Committee on Intelligence titled “Foreign CI Threats to Advanced U.S. Technology Companies,” his third congressional appearance in 10 days. In written testimony reported by CNBC and AP, he called his relationship with Alice Huang, whom lawmakers describe as a suspected Chinese intelligence asset, “a serious personal mistake” that “reflected poor judgement about security,” said the same of his handling of his devices while stating he had seen no evidence they were compromised, and acknowledged holding security clearances in the past. He proposed that, for smaller cloud providers, Nvidia supply complete systems and retain ownership of them for their useful life, with software tracking and mandatory disclosure of end customers. Afterwards Rep. Pat Fallon (R-Texas) said, “I don’t think he should be CEO”; Rep. Jim Himes (D-Conn.), the committee’s ranking Democrat, called the episode “a massive counterintelligence failure” by both Nvidia and the government; Chairman Rick Crawford (R-Ark.) said he was disappointed by Huang’s “inability to answer some questions.”",
+   "whyRating": "The hearing is on the House’s official calendar and lawmakers’ comments were made on the record. The testimony text comes from copies obtained by reporters rather than a public release, so the rating is 4/5.",
+   "assessment": "The proposed ownership model is a substantive concession: it would give Nvidia, and by extension regulators, visibility over where its most advanced systems run, but it would also change the company’s economics and its relationships with cloud partners. Bipartisan dissatisfaction keeps open the prospect of legislation or of pressure on the board. What to watch: release of the testimony, any board action, the export-control review, and whether the Commerce Department endorses the new model.",
+   "sources": [
+    {
+     "label": "House docs: hearing listing (closed)",
+     "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+     "kind": "Primary"
+    },
+    {
+     "label": "CNBC: testimony and lawmakers’ reactions",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "AP: apology and reaction on Capitol Hill",
+     "url": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "iran-shutdown-grossi",
+   "category": "World",
+   "headline": "IAEA chief says Iran’s nuclear programme came through this year’s war largely intact",
+   "short": "IAEA: Iran’s nuclear programme largely intact",
+   "oneLiner": "Rafael Grossi told The New York Times diplomacy on Iran’s enriched uranium has stalled. Iran ordered a second nationwide shutdown, for Saturday, citing fuel shortages.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Rafael Grossi, director general of the International Atomic Energy Agency (IAEA), told The New York Times that the war that began in late February had done nothing meaningful to set back Iran’s nuclear programme, that its three main nuclear sites were largely untouched, and that diplomacy over its enriched uranium was suspended; he said the June 2025 strikes had been “a success, militarily” and “the rest has been a waste of time and a mistake.” The Times reports that Iran still holds more than 400 kilograms of uranium enriched close to weapons grade. In Tehran, government spokeswoman Fatemeh Mohajerani announced on Friday, Dec 11, a further nationwide shutdown of public offices for Saturday, citing fuel shortages and an influenza outbreak and a need to cut energy use by 20%; it follows a similar closure on Dec 9. Schools and universities in at least five provinces have also closed, and student councils at nine Tehran universities have protested the closure of dormitories.",
+   "hostileClaims": [
+    {
+     "source": "Navy of Iran’s Islamic Revolutionary Guard Corps (IRGC)",
+     "claim": "Two oil tankers using “unauthorized routes” with tracking switched off struck naval mines in the Strait of Hormuz, one north of Oman’s Ghanam Island and one in the eastern strait, causing explosions and severe fires.",
+     "note": "No vessel has been named and no crew status given. We found no matching report from the UK Maritime Trade Operations (UKMTO) centre or other independent maritime authorities at the time of writing; a similar unconfirmed IRGC claim appeared on Dec 10. The IRGC and Iranian state media have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "Grossi’s remarks are on the record in a single interview, reported by The New York Times and relayed by others, and the stockpile figure is the Times’s own. The shutdown is an official announcement. Held at 4/5 because the interview is one account and the IAEA has no inspection access to verify site conditions.",
+   "assessment": "If Grossi’s judgment holds, the military campaign since February has not achieved the nuclear objective claimed for it, while the stockpile of near-weapons-grade uranium remains outside any agreement. Inside Iran, repeated shutdowns to save fuel show the strain of the blockade and of strikes on energy facilities. What to watch: any resumption of IAEA contacts, US statements on the uranium stockpile, independent confirmation of mine strikes in Hormuz, and public reaction to further closures.",
+   "sources": [
+    {
+     "label": "Iran International: Grossi interview and stockpile",
+     "url": "https://www.iranintl.com/en/202612116150",
+     "kind": "Independent"
+    },
+    {
+     "label": "Iran International: second nationwide shutdown",
+     "url": "https://www.iranintl.com/en/202612113624",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: Grossi remarks; IRGC claim marked unverified (X)",
+     "url": "https://x.com/Osint613/status/2131266372575347020",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "lebanon-cabinet-blocked",
+   "category": "World",
+   "headline": "Protesters block Lebanon’s cabinet meeting; Prime Minister Salam says he will not retreat",
+   "short": "Protesters block Lebanon’s cabinet; Salam holds firm",
+   "oneLiner": "Hezbollah called a day of protest on Dec 10; crowds surrounding the Grand Serail kept ministers out, and the session was moved to next week.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "On Thursday, Dec 10, the tenth day of protests, Hezbollah called a day of “popular protest” timed to an afternoon cabinet meeting. Crowds surrounded the Grand Serail, the seat of government in Beirut, and blocked roads with burning tyres and debris; Prime Minister Nawaf Salam said several ministers could not reach the building and postponed the session to next week. In a televised address he said the government would not “under pressure or threat, retreat” from decisions on state sovereignty, that the referral of the Dahr al-Baidar explosives case to the Judicial Council was “not a politically motivated choice,” and that injuries among the army and security forces were ten times those among protesters. President Joseph Aoun welcomed the address and warned against “shaking civil peace.” The protests began after the cabinet on Dec 1 referred 13 people suspected of smuggling explosives for Hezbollah to the Judicial Council, Lebanon’s highest criminal court, a referral Aoun confirmed by decree on Dec 8. Further protests were organised in Beirut on Friday.",
+   "whyRating": "The postponement, Salam’s address and Aoun’s statement are on the record and reported consistently by Lebanese, Gulf and international outlets with on-the-ground reporters. The injury ratio is Salam’s claim and is attributed to him.",
+   "assessment": "Hezbollah has moved from tolerating disruption by its supporters to openly calling it, and the government has chosen to hold its position rather than seek a compromise on the case. The result is a direct test of the state’s authority in its own capital, with the army caught between the two. What to watch: whether the rescheduled cabinet meeting convenes, the army’s handling of road closures, and any escalation in the Israel-Lebanon border area, where Israel has announced a large multi-day drill beginning Sunday.",
+   "sources": [
+    {
+     "label": "L’Orient Today: live coverage, Aoun’s response",
+     "url": "https://today.lorientlejour.com/article/1557276/hezbollah-calls-for-mass-rally-in-beirut-at-2-pm-ahead-of-cabinet-meeting-live.html",
+     "kind": "Independent"
+    },
+    {
+     "label": "The National: cabinet meeting cancelled",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/10/hezbollah-protesters-assemble-in-beirut-before-cabinet-meeting/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Al Jazeera (AFP): Salam’s address",
+     "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: further protests on Friday (X)",
+     "url": "https://x.com/Osint613/status/2131341198547968289",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "yemen-coalition-strikes",
+   "category": "Defense",
+   "headline": "Saudi-led coalition widens air strikes in Yemen after Houthi attack on Riyadh’s Kingdom Tower",
+   "short": "Saudi-led coalition widens strikes in Yemen",
+   "oneLiner": "AFP reports strikes on Sanaa and other areas on Dec 10, and Hodeidah port was reported hit on Dec 11. Riyadh has not commented.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "The Saudi-led coalition carried out widespread air strikes across Yemen, including the capital Sanaa, on Thursday, Dec 10, AFP reported, a day after a Houthi attack damaged the 99-storey Kingdom Tower in Riyadh and wounded 13 people. On Friday, Dec 11, Houthi positions at the port of Hodeidah were reported struck, with reported counts differing (see Where sources differ), and OSINT613 reported two coalition strikes on the Ma’baq front in Taiz governorate. Saudi Arabia has not commented. Yemen’s internationally recognised government said its forces were fighting the Houthis around Taiz. In the Gulf of Aden, UKMTO reported that a tanker 60 nautical miles southwest of Aden came under fire from a small skiff on Friday; the armed security team returned fire, the skiff left, and crew and vessel are safe.",
+   "hostileClaims": [
+    {
+     "source": "Houthi-run health ministry (spokesman Anees Alasbahi) and Houthi media (Saba, Houthi-linked outlets)",
+     "claim": "Strikes destroyed an applied veterinary laboratory at Sanaa University with casualties; one person was killed in Taiz by government fire; a strike on an oil facility in Bani Matar west of Sanaa killed at least eight and injured 12; an attack on Hodeidah wounded two, including a child.",
+     "note": "Saudi Arabia and the coalition have not addressed these claims, and no independent party has confirmed the casualty figures. The Houthis have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "AFP states the wave of strikes as fact, and OSINT monitors and regional outlets report the Hodeidah strikes, but the coalition has not confirmed any of them and accounts of targets rely partly on Houthi media; rated 3/5 Likely.",
+   "assessment": "The Saudi-Houthi conflict is now an open exchange of blows on each other’s cities and infrastructure, with Riyadh choosing not to acknowledge its own strikes. Attacks on the port of Hodeidah risk renewed pressure on Yemen’s main channel for imports of food and fuel. What to watch: coalition statements, further Houthi attacks on Saudi cities or energy sites, and shipping incidents in the Gulf of Aden and Red Sea.",
+   "sources": [
+    {
+     "label": "Dawn (AFP): coalition strikes after Riyadh attack",
+     "url": "https://www.dawn.com/news/2050470/saudis-hit-targets-in-yemen-after-attack-on-riyadh-tower",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: Hodeidah strikes report (X)",
+     "url": "https://x.com/Osint613/status/2131330204576748030",
+     "kind": "OSINT"
+    },
+    {
+     "label": "OSINT613: UKMTO Gulf of Aden incident (X)",
+     "url": "https://x.com/Osint613/status/2131327799780610559",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "ntsb-hudson-helicopter",
+   "category": "Aviation",
+   "headline": "NTSB finds goose strike on rotor blade broke up Hudson River sightseeing helicopter",
+   "short": "NTSB: bird strike broke up Hudson helicopter",
+   "oneLiner": "The board again urged the FAA to set helicopter bird-strike standards that reflect current bird weights, 15 years after first recommending it.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The National Transportation Safety Board (NTSB) issued its final report on Thursday, Dec 10, on the April 10, 2025, crash of a Bell 206L-4 operated by New York Helicopter Charter near Jersey City, New Jersey, which killed the pilot and a family of five. Investigators found the helicopter struck at least four birds, including a goose that hit a main rotor blade; the resulting severe rotor imbalance caused it to break apart in flight. The birds exceeded the 2.2-pound weight used in current certification standards for transport-category helicopters. The board again recommended that the Federal Aviation Administration (FAA) set bird-strike certification standards reflecting current strike data and bird populations. It first recommended standards for normal-category helicopters, and updated ones for transport-category helicopters, in 2010; the FAA did not act, and both were closed as “Unacceptable Action.” Chairwoman Jennifer Homendy said the safety gaps “remain today.”",
+   "whyRating": "The findings and recommendations are in the NTSB’s own final report and press release.",
+   "assessment": "The finding moves the issue from one operator’s accident to aircraft certification: light helicopters flying low over waterways share airspace with large birds that current standards do not anticipate. What to watch: the FAA’s formal response to the recommendation, and any rulemaking or interim guidance for sightseeing operators.",
+   "sources": [
+    {
+     "label": "NTSB: press release and recommendations",
+     "url": "https://www.ntsb.gov/news/press-releases/Pages/nr-20261210.aspx",
+     "kind": "Primary"
+    },
+    {
+     "label": "NTSB: final report AIR-26/07 (PDF)",
+     "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2607.pdf",
+     "kind": "Primary"
+    },
+    {
+     "label": "AP: sequence of the break-up",
+     "url": "https://apnews.com/article/new-york-sightseeing-helicopter-crash-ntsb-bird-418b5bd7deaa02ee1283b378d687623a",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "rbnz-website-offline",
+   "category": "Tech",
+   "headline": "New Zealand’s central bank takes its website offline over security vulnerabilities",
+   "short": "NZ central bank takes website offline",
+   "oneLiner": "The Reserve Bank says payment and settlement systems are unaffected, and it urged banks and the public to prepare for cyber outages over the holidays.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The Reserve Bank of New Zealand (RBNZ) took its main website offline on Friday, Dec 11, first citing a “potential cyber security exploit” and later saying it had “taken proactive action to address recently identified vulnerabilities.” It said payment and settlement systems were unaffected and posted notices on a temporary backup site. Scott McKinnon, its director of specialist supervision, said cyber attacks and other incidents “may temporarily affect people’s ability to access their accounts or make payments,” described keeping an account with a second deposit taker as “a sensible precaution,” told regulated institutions to be ready to respond to incidents over the holiday period, and said the bank was in contact with Australian counterparts about recent cyber outages there. The Financial Markets Authority said it would join an assessment of the sector’s cyber preparedness in early 2027.",
+   "whyRating": "Every factual element comes from the Reserve Bank’s and the Financial Markets Authority’s own on-record statements, quoted consistently by several New Zealand outlets. The nature of the vulnerabilities has not been disclosed, and the brief makes no claim about it.",
+   "assessment": "A central bank advising the public to hold a second bank account is unusual and reflects concern about a regional run of cyber incidents rather than any disclosed breach of its own systems. What to watch: whether the RBNZ describes the vulnerabilities or confirms any intrusion, and further outages at Australian and New Zealand banks and retailers.",
+   "sources": [
+    {
+     "label": "NZ Herald: statements by RBNZ and regulators",
+     "url": "https://www.nzherald.co.nz/business/companies/banking-finance/reserve-bank-takes-its-website-offline-in-face-of-potential-cybersecurity-exploit/VCCOAQ5H3NHPJGBJ3T2Y7XOFX4/",
+     "kind": "Independent"
+    },
+    {
+     "label": "RNZ: backup website set up",
+     "url": "https://www.rnz.co.nz/news/business/3167311/reserve-bank-sets-up-second-website-after-cyber-threat",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: first report (X)",
+     "url": "https://x.com/Osint613/status/2131265732252250346",
+     "kind": "OSINT"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "Claims by the navy of Iran’s Revolutionary Guard that two tankers struck naval mines in the Strait of Hormuz on Dec 11. No ship has been named and no independent maritime authority has confirmed it. (1/5)",
+  "Claims by the Houthi-run health ministry and Houthi media of casualties from coalition strikes, including eight killed at an oil facility in Bani Matar and an attack on a Sanaa University laboratory. (1/5)",
+  "Putin’s suggestion that a purported transcript of a British-French leaders’ call about the Baltics may be genuine. London has called it fabricated, and the transcript bears the hallmarks of a state disinformation campaign.",
+  "The cause of the explosion of two cars in Kyiv on Dec 11 that police say killed four people. The mayor says it was unrelated to the air attack; no cause has been given.",
+  "That the attacks on state unemployment systems were AI-driven. The claim still rests on one unnamed state official. Clarification: the Labor Department’s Inspector General acknowledged “cybersecurity incidents” on Dec 9; our Dec 10 note that the department had not commented referred only to the AI attribution."
+ ],
+ "splits": [
+  {
+   "topic": "Abstentions in the Knesset vote",
+   "detail": "The BBC, Reuters and Al Jazeera report 11 abstentions and one member, Likud’s Nir Barkat, absent from the tally. The Jerusalem Post reports 12 abstentions and says Barkat abstained."
+  },
+  {
+   "topic": "Strikes on Hodeidah port",
+   "detail": "The Houthi-run Saba agency reports five strikes on the port (unverified, 1/5); Saudi-owned Al Hadath, cited by regional outlets, reports four strikes on Houthi operational capabilities there. The coalition has not commented."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "BBC live: 58–50 with 11 abstentions",
+   "url": "https://www.bbc.com/news/live/c63rg2x951qwt",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Jerusalem Post: 12 abstentions",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786",
+   "kind": "Legacy"
+  },
+  {
+   "label": "JFeed: five strikes reported at Hodeidah",
+   "url": "https://www.jfeed.com/latest-news/houthi-positions-at-yemen-s-hodeidah-port-hit-in-5-airstrikes-61910",
+   "kind": "Independent"
+  },
+  {
+   "label": "CGTN citing Al Hadath: four strikes",
+   "url": "https://news.cgtn.com/news/2026-12-11/news-1SN2i9vSr4Y/p.html",
+   "kind": "Legacy"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ],
+ "articleUrl": "https://x.com/pleasegeaux/status/2131368981650866611"
+}
