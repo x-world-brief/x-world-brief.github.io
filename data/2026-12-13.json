@@ -1,0 +1,476 @@
+{
+ "date": "Sun Dec 13, 2026",
+ "tagline": "The Weekend Edition: a fuller summary of the most significant world, defense, U.S., market, and technology developments since Friday's edition, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "Weekend Edition",
+ "items": [
+  {
+   "id": "ukraine-holiday-ceasefires",
+   "category": "World",
+   "headline": "Putin agrees to New Year and Orthodox Christmas ceasefires and a 3,404-prisoner exchange",
+   "short": "Russia agrees to holiday ceasefires in Ukraine",
+   "oneLiner": "After separate calls with Trump, Moscow and Kyiv backed pauses on Dec 31–Jan 2 and Jan 6–8; a 3,404-person prisoner exchange is due next week.",
+   "veracity": 4,
+   "whatHappened": "President Trump said on Friday, Dec 11, after a call with Vladimir Putin, that Russia had agreed to ceasefires from Dec 31 to Jan 2 and from Jan 6 to 8, the Orthodox Christmas period. The Kremlin adviser Yuri Ushakov confirmed the agreement, saying Putin had proposed the pauses “along the entire line of contact” and that Trump had backed them. Trump said the two had also finalised a prisoner exchange agreed in earlier talks; the U.S. envoy Steve Witkoff said it would return 3,404 prisoners, half from each side, next week, the largest exchange of the war. President Zelensky, after his own call with Trump, said Ukraine supports the ceasefires and that a pause from Dec 24 to 26 is also under discussion. Putin said Trump had committed to free the Russian journalist Mikhail Akinchenko, and the Department of Homeland Security said he had been released from detention pending removal. On Saturday Trump said he had told Zelensky “you gotta make a deal,” and that he would visit Ukraine “as soon as they have peace.”",
+   "whyRating": "The two ceasefire windows are confirmed on the record by both the White House and the Kremlin, and Zelensky’s support by his own statement. The rating is held at 4 because terms and monitoring have not been published, the Dec 24–26 window rests on Kyiv’s statement alone, and the 3,404 figure is the U.S. envoy’s and awaits the exchange itself.",
+   "assessment": "Calendar-bound truces have been declared before in this war and did not hold, and strikes continued through the same 48 hours (see the next items). The more concrete test is the exchange: whether 3,404 prisoners actually cross next week. Also watch whether a Dec 24–26 pause is added and whether either side publishes rules for observing the line.",
+   "sources": [
+    {
+     "label": "Guardian: Trump, Kremlin and Zelensky statements, prisoner numbers",
+     "url": "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call",
+     "kind": "Legacy"
+    },
+    {
+     "label": "BBC: Ushakov on “the entire line of contact”; Zelensky’s three windows",
+     "url": "https://www.bbc.com/news/articles/cm782y0v445do",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: Trump on his call with Zelensky (X)",
+     "url": "https://x.com/OSINT613/status/2132012244527698063",
+     "kind": "OSINT"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "serbia-baric-blast",
+   "category": "World",
+   "headline": "Blasts at Serbian explosives plant kill 13 and injure about 1,770 near Belgrade",
+   "short": "Serbian explosives plant blasts kill 13",
+   "oneLiner": "Explosions at the Prva Iskra factory in Barič early on Saturday devastated the town centre; organised-crime prosecutors are investigating the cause.",
+   "veracity": 4,
+   "whatHappened": "A series of explosions struck the Prva Iskra explosives factory in Barič, about 29 km (18 miles) from Belgrade, early on Saturday, Dec 12, causing a large fire. Officials said on Sunday that two more bodies had been found, bringing the death toll to 13, among them a police officer and a firefighter; they put the number injured at 1,772, including 41 children. The town’s mayor said its entire centre had been destroyed. Serbia’s organised-crime prosecutor’s office has been assigned the investigation. The caretaker defence minister, Bratislav Gašić, said sabotage could not be ruled out, while the director of the Military Security Agency said there was no intelligence pointing to sabotage, and the acting president, Aleksandar Cupić, asked the media not to speculate. China’s embassy said more than 20 Chinese workers at two nearby Chinese-owned companies were injured, none critically. Serbia has declared three days of mourning.",
+   "whyRating": "The casualty figures come from Serbian officials and are reported consistently by DW (drawing on AP, Reuters and AFP), and the regional agency Srna, with drone footage of the damage. The rating is held at 4 because the toll has risen with each update (earlier reports gave 11 dead and 1,642 injured) and may change again. The cause is unknown; the sabotage remark is stated as a possibility, not a finding.",
+   "assessment": "The scale of the damage points to a very large stock of explosives on site, which is where investigators’ first questions will fall: storage quantities, safety compliance and the sequence of detonations. Treat sabotage claims with caution until prosecutors or the national security council report findings.",
+   "sources": [
+    {
+     "label": "DW: toll of 13, 1,772 injured, investigation",
+     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Srna: no evidence of sabotage, says security chief",
+     "url": "https://srna.rs/novost/1456415/nesovic%3A-no-evidence-that-sabotage-caused-accident-at-prva-iskra-factory",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: drone footage of the aftermath (X)",
+     "url": "https://x.com/OSINT613/status/2131835073074811259",
+     "kind": "OSINT"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "ukraine-kyiv-car-bomb-bus-strike",
+   "category": "Defense",
+   "headline": "Kyiv car bomb kills a Ukrainian brigadier general; Russian strike on a Zaporizhzhia bus kills 20",
+   "short": "Kyiv car bomb kills general; bus strike kills 20",
+   "oneLiner": "Ukrainian officials reported 29 killed in Russian attacks on Dec 11, including three senior officers in a Kyiv car bombing and 20 on a bus in Zaporizhzhia.",
+   "veracity": 4,
+   "whatHappened": "A car bombing in central Kyiv on Friday, Dec 11, killed four people, among them Brig. Gen. Serhiy Sirchenko, a Hero of Ukraine and deputy commander of an operational command, Lt. Col. Bogdan Kalyniuk and Maj. Viktor Romaniuk. Ukraine’s SBU security service linked the blast to what it called a Russian campaign to sow political instability; Russia has not commented. The same day, a Russian strike on a passenger bus in Zaporizhzhia killed 20 people and injured 11, according to the regional administration; five people had been killed in a strike on a minibus in the city on Wednesday. Ukrainian officials put Friday’s toll across the country at 29. Moscow’s mayor, Sergei Sobyanin, said air defences downed 133 drones approaching the capital over about 12 hours.",
+   "whyRating": "The deaths and the officers’ names come from Ukrainian officials and are reported consistently by the BBC, Reuters and the Guardian, with images from the scenes. Responsibility for the car bomb is attributed to the SBU rather than stated as fact, and the Moscow drone count is attributed to Sobyanin. Daily tolls differ between counts (see Where sources differ).",
+   "assessment": "A bombing that kills a general in the capital is a security failure Kyiv will be pressed to explain, whoever is responsible. The bus strikes and the drone raid on Moscow came in the same hours the holiday truces were announced, a reminder that the pauses are short and the fighting outside them unchanged.",
+   "sources": [
+    {
+     "label": "BBC: 29 killed; officers named; bus strikes",
+     "url": "https://www.bbc.com/news/articles/cm782y0v445do",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Reuters: SBU on the Kyiv blast",
+     "url": "https://www.reuters.com/3fec1b0a85a0/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Kyiv Independent: daily casualty count",
+     "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/",
+     "kind": "Independent"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "iran-blockade-shutdown",
+   "category": "World",
+   "headline": "Iran shuts public offices for a second time in four days as the U.S. blockade cuts its oil exports",
+   "short": "Iran shuts offices again as blockade bites",
+   "oneLiner": "Tehran cites fuel shortages and flu for nationwide closures; Treasury Secretary Bessent says the naval blockade has cut off Iranian oil sales to China.",
+   "veracity": 4,
+   "whatHappened": "Iran kept government offices closed nationwide on Saturday, Dec 12, under days declared as “holidays,” its second shutdown in four days; officials cited fuel shortages and a flu outbreak. On Sunday the science minister, Hossein Simayi Sarraf, said university classes could stay online until the end of the semester because of energy shortages and damage to infrastructure, and students at the University of Tehran protested the closure of their dormitories. Treasury Secretary Scott Bessent said on Saturday that the U.S. naval blockade had “effectively cut off Iran’s oil exports to China, once its biggest customer,” and that China’s crude imports rose 20% in November to their highest level of the year. An Iranian lawmaker, Alaeddin Boroujerdi, called the continued blockade unacceptable. Fox News and the OSINT613 account separately reported that the Islamic Revolutionary Guard Corps (IRGC) rejected a U.S. offer of medicine, and in OSINT613’s account gasoline, in exchange for a pause in attacks on Hormuz shipping; neither government has confirmed this publicly.",
+   "whyRating": "The closures are reported first-hand by the Washington Post and Iran International and were publicly announced. Bessent’s remarks are on the record, though the export claim is his assessment and is attributed to him. The reported U.S. offer and its rejection rest on media reports without official confirmation, so they are attributed and listed under unverified.",
+   "assessment": "Repeated nationwide closures show the blockade reaching domestic fuel supply as winter begins. Bessent’s point that Chinese imports rose regardless suggests Iran’s leverage over its largest buyer has weakened. Watch for further closures, protest activity beyond campuses, and any confirmed humanitarian channel.",
+   "sources": [
+    {
+     "label": "Washington Post: second day of nationwide closures",
+     "url": "https://www.washingtonpost.com/world/2026/12/12/holidays-declared-iran-amount-public-sector-shutdown-under-us-pressure/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Iran International: Bessent on exports to China",
+     "url": "https://www.iranintl.com/en/202612125044",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: reported rejection of U.S. offer (X)",
+     "url": "https://x.com/OSINT613/status/2131826333273456879",
+     "kind": "OSINT"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "hormuz-israel-port-ban",
+   "category": "Defense",
+   "headline": "Iran says ships that call at Israeli ports will be barred from Hormuz for two years from Jan 1",
+   "short": "Iran bars Israel-port ships from Hormuz",
+   "oneLiner": "Iran’s strait authority announced the 24-month ban on Dec 11; separate IRGC claims that tankers struck mines remain unconfirmed (1/5).",
+   "veracity": 4,
+   "whatHappened": "Iran’s Persian Gulf Strait Authority announced on Dec 11 that vessels calling at Israeli ports from Jan 1, 2027 will be refused passage through the Strait of Hormuz for 24 months. The Institute for the Study of War and the Critical Threats Project (ISW-CTP) assessed that the IRGC Navy likely attacked a vessel with an unspecified projectile about 15 nautical miles north-east of Khasab, Oman, on Dec 11, and said it could not independently verify IRGC claims that tankers had struck mines, having seen no independent reports of vessels hitting mines on the southern route. It assessed that such claims are likely meant to deter ships from using the U.S.-approved route through the strait.",
+   "hostileClaims": [
+    {
+     "source": "Iran’s Islamic Revolutionary Guard Corps (IRGC) and its navy",
+     "claim": "Three oil tankers suffered explosions and caught fire after striking naval mines in the Strait of Hormuz since Saturday night; separately, an oil tanker on the southern route struck a mine on Dec 12, damaging its engine room.",
+     "note": "No vessel has been named in the reports we found, and ISW-CTP said it could not verify the claims and had seen no independent reports of mine strikes on the southern route; similar unconfirmed IRGC claims were made on Dec 10 and 11. These sources have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "The ban is a published announcement by an Iranian state body, so its existence is documented, though whether and how it will be enforced is not. The likely projectile attack is attributed to ISW-CTP’s assessment. The IRGC mine claims are shown separately at 1/5 under the hostile-source rule and do not lower the story’s rating.",
+   "assessment": "The ban extends Iran’s attempt to set the terms of passage through the strait and would raise costs for carriers serving Israel. The practical test is whether insurers and shipping lines change routing before Jan 1, and whether any mine strike is confirmed by a named vessel or a maritime authority.",
+   "sources": [
+    {
+     "label": "Seatrade Maritime: the 24-month ban",
+     "url": "https://www.seatrade-maritime.com/security/iran-closes-hormuz-to-vessels-calling-israeli-ports",
+     "kind": "Independent"
+    },
+    {
+     "label": "ISW-CTP Iran Update, Dec 12",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026",
+     "kind": "Independent"
+    },
+    {
+     "label": "Iran International: IRGC claims of three mine strikes",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297",
+     "kind": "Independent"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "houthi-saudi-strikes",
+   "category": "Defense",
+   "headline": "Houthis claim strikes on Jeddah port and a Saudi pipeline as Saudi defences intercept missiles",
+   "short": "Houthis claim wider strikes on Saudi Arabia",
+   "oneLiner": "Saudi air defences intercepted two missiles and two drones on Dec 11; Houthi claims of damage at Jeddah and an oil pumping station are unverified (1/5).",
+   "veracity": 3,
+   "whatHappened": "According to ISW-CTP, Saudi air defences intercepted two Houthi missiles and two drones over Riyadh and western Saudi Arabia on Dec 11. A drone attack on the Yemeni Coast Guard headquarters in Aden, which ISW-CTP attributes to the Houthis, killed at least three people and injured seven. On Saturday and early Sunday the Houthis announced a series of further attacks on Saudi targets. Saudi Arabia had not commented on those claims at the time of writing.",
+   "hostileClaims": [
+    {
+     "source": "Houthi military spokesman Yahya Saree",
+     "claim": "Houthi forces struck pumping station No. 9 on the East-West oil pipeline, causing a fire; Jeddah Port, causing material damage; the King Abdullah Financial District in Riyadh; a gas pumping station supplying Riyadh, causing a fire; and a Border Guard headquarters on Ramin Island in the Red Sea, causing casualties.",
+     "note": "Saudi Arabia had issued no statement on these claims, and we found no independent imagery or confirmation of damage at the sites named. These sources have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "The interceptions are reported by ISW-CTP from Saudi reporting, and the Aden attack by ISW-CTP and Al Jazeera, which differ on the toll (see Where sources differ). Rated 3 because the Aden attribution is an assessment and the toll is not settled. The Houthi damage claims are shown separately at 1/5.",
+   "assessment": "The Houthis are widening their claimed target set from Riyadh to Red Sea ports and energy infrastructure. Whether any of the claimed hits on the East-West pipeline or Jeddah are real matters for oil flows that bypass Hormuz; watch for Saudi statements, shipping notices at Jeddah and commercial satellite imagery.",
+   "sources": [
+    {
+     "label": "ISW-CTP: interceptions and the Aden attack",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026",
+     "kind": "Independent"
+    },
+    {
+     "label": "Anadolu: Houthi spokesman’s claims; Saudi silence",
+     "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port/4157143",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Al Jazeera: four killed in Aden coastguard attack",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Likely"
+  },
+  {
+   "id": "israel-eisenkot-first-days",
+   "category": "World",
+   "headline": "Eisenkot convenes his security chiefs as Netanyahu supporters block a Tel Aviv highway",
+   "short": "Eisenkot begins; protesters block Ayalon",
+   "oneLiner": "The new prime minister met Netanyahu and held his first defence meeting; hundreds blocked the Ayalon Highway on Saturday evening and police made three arrests.",
+   "veracity": 4,
+   "whatHappened": "On his first full day in office, Dec 11, Prime Minister Gadi Eisenkot attended a memorial for his son, who was killed in Gaza, met his predecessor Benjamin Netanyahu, now leader of the opposition, and pledged to strengthen the army’s ranks. The Prime Minister’s Office said Eisenkot and Defence Minister Avigdor Liberman held their first working meeting on Saturday night at Shin Bet headquarters in Tel Aviv. The chief of staff, Lt. Gen. Eyal Zamir, told Liberman in an earlier meeting: “We need more soldiers, that’s the truth.” On Saturday evening, hundreds of right-wing protesters blocked Tel Aviv’s Ayalon Highway in both directions until police cleared it; two were arrested on suspicion of assaulting officers and a third for disturbing public order, according to Army Radio. The U.S. ambassador, Mike Huckabee, said he did not expect a fundamental change in Israeli policy toward Gaza, Lebanon or Iran.",
+   "whyRating": "Reuters reports the first day directly; the meetings come from Prime Minister’s Office statements, cross-checked through OSINT613; the protest and arrests come from Army Radio as reported by Anadolu. Held at 4 because the arrest details rest on a single police account relayed by one broadcaster.",
+   "assessment": "The early emphasis is on manpower, which leads straight to the coalition’s hardest question, ultra-Orthodox conscription, with United Torah Judaism inside the government. Street protest from the right signals that the legitimacy dispute will be fought outside the Knesset as well as in it.",
+   "sources": [
+    {
+     "label": "Reuters: first day, Netanyahu meeting",
+     "url": "https://www.reuters.com/5f374b32b07b/world/israels-eisenkot-vows-boost-military-meets-netanyahu-first-day-power-2026-12-11/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: PMO on the Eisenkot–Liberman meeting (X)",
+     "url": "https://x.com/OSINT613/status/2131848320821895581",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Anadolu: Ayalon Highway protest and arrests",
+     "url": "https://aa.com.tr/en/world/morning-briefing-13-december-2026-/4157159",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "us-stopgap-signed",
+   "category": "US",
+   "headline": "Trump signs stopgap funding most federal agencies through March 19",
+   "short": "Stopgap signed; next deadline March 19",
+   "oneLiner": "The Senate passed the House bill 82–14 on Friday night, hours before funding lapsed, and the President signed it on Saturday.",
+   "veracity": 5,
+   "whatHappened": "The Senate voted 82–14 on Friday night, Dec 11, to pass the House-approved continuing resolution, hours before a midnight deadline, and President Trump signed it on Saturday, Dec 12. The measure funds most federal agencies through March 19. The next deadline will fall in the new Congress, in which Democrats will control both the House and the Senate after their gains in this year’s elections.",
+   "whyRating": "The vote is on the Senate record and the signing was announced by the President and reported by every major outlet.",
+   "assessment": "This removes the year-end shutdown risk but only defers the spending fight to a Congress with different majorities, which will strengthen Democrats’ hand on full-year appropriations. Year-end bills that rode on this vehicle, such as aviation safety legislation, may now slip (see the aviation item).",
+   "sources": [
+    {
+     "label": "AP: signed; funds agencies through March 19",
+     "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03",
+     "kind": "Legacy"
+    },
+    {
+     "label": "ABC News: Senate passes it 82–14",
+     "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Politico: Congress approves three-month patch",
+     "url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Confirmed"
+  },
+  {
+   "id": "milwaukee-islamic-center-attack",
+   "category": "US",
+   "headline": "Gunman kills one at a Milwaukee Islamic centre in what police call a targeted attack",
+   "short": "Milwaukee Islamic centre attack kills one",
+   "oneLiner": "A 19-year-old livestreamed the attack during Friday prayers; he was shot by an armed man at the entrance and died in hospital.",
+   "veracity": 4,
+   "whatHappened": "Shortly after 1:15 p.m. local time on Friday, Dec 11, a gunman opened fire outside the Islamic Dawah Center in Milwaukee, which has a predominantly Black congregation, as worshippers gathered for Friday prayers. One man, identified as David Alston, 21, was killed and another person was wounded. The 19-year-old suspect wore a body camera and livestreamed the attack; footage reviewed by BBC Verify shows a person crouching behind a pillar near the entrance firing at close range at the advancing gunman, who fell. The suspect died in hospital. Police Chief Jeffrey Norman called it a targeted attack on the Muslim community, and authorities said the suspect was motivated by anti-Muslim ideology. President Trump called it “a terrible thing” and praised the person who stopped the gunman.",
+   "whyRating": "Police statements and footage verified by BBC Verify establish the sequence of events. Held at 4 because the motive is the authorities’ preliminary finding, attributed as such, and the investigation is continuing.",
+   "assessment": "An armed congregant ended the attack within seconds, and a community leader said a massacre would likely have followed had the gunman entered. Investigators will now trace the suspect’s online activity and how the livestream spread; watch for any finding of accomplices or prior warnings.",
+   "sources": [
+    {
+     "label": "BBC: what is known; BBC Verify on the footage",
+     "url": "https://www.bbc.com/news/articles/cjy5xd7173v7o",
+     "kind": "Legacy"
+    },
+    {
+     "label": "WISN 12 (Milwaukee): local updates",
+     "url": "https://www.wisn.com/article/milwaukee-shooting-mosque-islamic-dawah-center-updates/74683994",
+     "kind": "Independent"
+    },
+    {
+     "label": "Washington Post: victim identified",
+     "url": "https://www.washingtonpost.com/nation/2026/12/12/day-after-deadly-attack-milwaukee-islamic-center-gathers-prayer/",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "markets-weekly-loss",
+   "category": "Markets",
+   "headline": "U.S. stocks end the week down about 3% after an AI-led sell-off; bank shares enter a bear market",
+   "short": "Stocks lose about 3% on the week",
+   "oneLiner": "Friday’s rebound left the S&P 500 down about 3.2% for the week; Brent fell 6% on the day and markets price a likely January rate rise.",
+   "veracity": 5,
+   "whatHappened": "On Friday, Dec 11, the S&P 500 rose 0.28% to 7,066.17 and the Nasdaq Composite 1.09% to 23,587.96, while the Dow fell 0.31% to 48,993.88. For the week, the S&P 500 lost about 3.2%, the Nasdaq 2.5% and the Dow 3.5%; Morningstar’s U.S. Total Market Index fell 3.27%. A semiconductor index rose 4.2% on Friday after losing 4.7% on Thursday; Nvidia gained 1.4% on the day but fell more than 8% for the week. The S&P 500 bank index closed 20.6% below its mid-August record, a bear market. Brent crude futures settled 6% lower. After the Federal Reserve raised rates by 25 basis points this week, CME FedWatch put the chance of at least another 25-basis-point rise in January at 80.4%, as Governors Lisa Cook and Christopher Waller spoke of further increases in 2027.",
+   "whyRating": "Index closes are exchange data, reported identically by Reuters and Morningstar; the rate pricing is CME’s published gauge.",
+   "assessment": "Markets are contending at once with doubts about the financing of AI build-outs, a Fed that is still tightening, and stress in bank shares. Friday’s rebound came with falling oil, which eases the inflation picture; watch whether chip stocks hold their gains and whether January hike pricing moves with this week’s data.",
+   "sources": [
+    {
+     "label": "Reuters (via Euronext): closes, weekly losses, Fed pricing",
+     "url": "https://live.euronext.com/en/financial-news/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Morningstar: weekly markets wrap",
+     "url": "https://www.morningstar.com/markets/weekly-markets-wrap-stocks-lose-327-energy-utilities-fall",
+     "kind": "Independent"
+    }
+   ],
+   "label": "Confirmed"
+  },
+  {
+   "id": "belgium-de-wever-resigns",
+   "category": "World",
+   "headline": "Belgian Prime Minister Bart De Wever resigns after budget talks collapse",
+   "short": "Belgian PM De Wever resigns over budget",
+   "oneLiner": "King Philippe accepted the resignation on Saturday and asked the government to remain in a caretaker capacity.",
+   "veracity": 5,
+   "whatHappened": "Prime Minister Bart De Wever submitted his government’s resignation after coalition partners failed to agree a framework budget deal; on Friday he had asked the coalition party leaders whether they could support a draft agreement. The Royal Palace said on Saturday, Dec 12, that King Philippe had accepted the resignation and asked the government to handle current affairs.",
+   "whyRating": "The resignation and its acceptance are confirmed by the Royal Palace’s own statement and reported consistently by Belgian and international outlets.",
+   "assessment": "A caretaker government cannot adopt a new budget framework, which leaves Belgium’s fiscal position unresolved. Watch whom the King asks to explore a new coalition, and whether early elections come into view.",
+   "sources": [
+    {
+     "label": "The Brussels Times: King accepts resignation",
+     "url": "https://www.brusselstimes.com/2447161/de-wever-offers-resignation-to-king-in-the-afternoon",
+     "kind": "Independent"
+    },
+    {
+     "label": "Politico Europe: budget stalemate fractures coalition",
+     "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Confirmed"
+  },
+  {
+   "id": "japan-defence-budget",
+   "category": "Defense",
+   "headline": "Japan sets a record ¥66.3 trillion five-year defence budget, about 50% above the current plan",
+   "short": "Japan sets record five-year defence budget",
+   "oneLiner": "Prime Minister Takaichi announced the plan for fiscal 2027–31 on Dec 11, up from ¥43 trillion for the current five-year period.",
+   "veracity": 5,
+   "whatHappened": "Prime Minister Sanae Takaichi announced on Friday, Dec 11, that Japan will spend ¥66.3 trillion (about $411 billion) on core defence over fiscal 2027 to 2031, up from ¥43 trillion for the five-year period that began in 2023, an increase of roughly 50%.",
+   "whyRating": "Announced by the prime minister on the record and reported identically by Kyodo, Jiji Press, Nikkei Asia and the Japan Times.",
+   "assessment": "The figure confirms a sustained build-up rather than a one-off. Watch how it is financed, through taxes or borrowing, how it is split between long-range strike, air defence and munitions stocks, and how Beijing responds.",
+   "sources": [
+    {
+     "label": "Kyodo: 66.3 trillion yen plan",
+     "url": "https://english.kyodonews.net/articles/-/94320",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Jiji Press: Takaichi announces five-year spending",
+     "url": "https://jen.jiji.com/japan/politics/2026121101355/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Nikkei Asia: up from 43 trillion yen",
+     "url": "https://asia.nikkei.com/politics/defense/japan-s-takaichi-announces-413bn-defense-budget-for-next-five-years",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Confirmed"
+  },
+  {
+   "id": "openai-gpt-6-3-astra",
+   "category": "Tech",
+   "headline": "OpenAI releases GPT-6.3 Astra, rated “Critical” for cybersecurity under its own framework",
+   "short": "OpenAI releases GPT-6.3 Astra",
+   "oneLiner": "The model rolled out on Dec 11 in ChatGPT, Codex and the API at unchanged prices; OpenAI rates it Critical for cyber and High for AI self-improvement.",
+   "veracity": 5,
+   "whatHappened": "OpenAI released GPT-6.3 Astra on Thursday, Dec 11, rolling it out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in its application programming interface (API) at unchanged prices of $8 per million input tokens and $40 per million output tokens. The model adds audio and video understanding. OpenAI says it meets the same thresholds as GPT-6.2 Astra under its Preparedness Framework: Critical for cybersecurity, and High for biological and chemical capabilities and for AI self-improvement. Chief executive Sam Altman told reporters the release addresses feedback on the previous model.",
+   "whyRating": "The release, pricing and risk ratings come from OpenAI’s own announcement, confirmed by reporting from Fortune and CNBC. The risk thresholds are OpenAI’s self-assessment and are attributed to it.",
+   "assessment": "A frontier model rated at the top of its developer’s own cyber-risk scale, now in wide release, puts weight on how its safeguards perform in practice. Watch for independent evaluations and for any change in government reviews of frontier releases.",
+   "sources": [
+    {
+     "label": "OpenAI: Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "kind": "Primary"
+    },
+    {
+     "label": "Fortune: Altman on the release",
+     "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Confirmed"
+  },
+  {
+   "id": "senate-supersonic-ban",
+   "category": "Aviation",
+   "headline": "Senate unanimously passes a bill to end the 53-year ban on overland supersonic flight",
+   "short": "Senate votes to lift overland supersonic ban",
+   "oneLiner": "The Supersonic Aviation Modernization Act would have the FAA replace the ban with noise-based standards within two years; it now goes to the House.",
+   "veracity": 5,
+   "whatHappened": "The Senate on Thursday, Dec 10, unanimously approved the Supersonic Aviation Modernization Act, sponsored by Sen. Ted Budd, which directs the Federal Aviation Administration (FAA) to replace its ban on civil supersonic flight over U.S. land with noise-based certification standards within two years. The House passed its own version in March. The FAA said in June that the ban is no longer appropriate, and community groups, including the Aviation-Impacted Communities Alliance, oppose the proposed noise limits. Separately, Politico reports that the ROTOR Act, the aviation safety bill that passed the Senate as a standalone measure on Thursday, risks stalling in the year-end rush, and the House voted to require digital traffic displays at FAA contract towers within two years.",
+   "whyRating": "The vote is on the Senate record and reported in detail by the specialist press; the status of the ROTOR Act is attributed to Politico.",
+   "assessment": "Differences between the House and Senate texts still have to be reconciled, and the FAA would then need to write the standard, so commercial overland supersonic service remains years away. The ROTOR Act’s fate in the final days of the session is the nearer-term question.",
+   "sources": [
+    {
+     "label": "FLYING: Senate passes supersonic bill",
+     "url": "https://www.flyingmag.com/supersonic-flight-ban-legislation-passes-senate/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Politico: ROTOR Act at risk",
+     "url": "https://www.politico.com/live-updates/2026/12/12/inside-congress-live/long-delayed-aviation-safety-bill-at-risk-of-getting-stranded-01208405",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Flightdeck Report: contract tower display bill",
+     "url": "https://flightdeckreport.com/articles/house-orders-faa-to-equip-contract-towers-with-digital-traffic-displays-in-two-y",
+     "kind": "Independent"
+    }
+   ],
+   "label": "Confirmed"
+  }
+ ],
+ "unverified": [
+  "Claims by Iran’s Revolutionary Guard that three tankers struck naval mines in the Strait of Hormuz since Saturday night, and another on the southern route on Dec 12. No vessel has been named and ISW-CTP could not verify them. (1/5)",
+  "Claims by the Houthi spokesman Yahya Saree of hits on Jeddah Port, East-West pipeline pumping station No. 9, Riyadh’s financial district and a Border Guard post on Ramin Island. Saudi Arabia has not commented. (1/5)",
+  "Reports that the IRGC rejected a U.S. offer of medicine and gasoline in exchange for a pause in attacks on Hormuz shipping. Neither government has confirmed it.",
+  "Suggestions that sabotage caused the Barič explosions. Serbia’s caretaker defence minister says it cannot be ruled out; the military security chief says there is no evidence of it.",
+  "A Syrian state broadcaster’s report that Israeli troops detained five young men in Jubata al-Khashab, Quneitra province. Not confirmed by the Israel Defense Forces.",
+  "The Moscow mayor’s count of 133 Ukrainian drones downed near the capital, a Russian official figure that has not been independently checked."
+ ],
+ "splits": [
+  {
+   "topic": "Ukraine’s toll on Dec 11",
+   "detail": "The BBC, citing Ukrainian officials, reports 29 killed in Russian attacks on Friday. The Kyiv Independent reports 31 killed and 92 injured over the past day, and Reuters reports 25 killed in strikes on buses, a count that appears to include Wednesday’s minibus strike."
+  },
+  {
+   "topic": "Holiday ceasefire windows",
+   "detail": "Trump and the Kremlin describe two pauses, Dec 31–Jan 2 and Jan 6–8. Zelensky says a third, Dec 24–26, is also under discussion; Moscow has not mentioned it."
+  },
+  {
+   "topic": "Aden coastguard attack",
+   "detail": "ISW-CTP reports at least three killed and seven injured in the drone attack on the Coast Guard headquarters; Al Jazeera reports four killed."
+  },
+  {
+   "topic": "Cause of the Barič explosions",
+   "detail": "Caretaker Defence Minister Gašić says sabotage cannot be ruled out; the Military Security Agency director says there is no intelligence pointing to it; the acting president has asked the media not to speculate."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "BBC: 29 killed on Dec 11",
+   "url": "https://www.bbc.com/news/articles/cm782y0v445do",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Kyiv Independent: 31 killed, 92 injured",
+   "url": "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/",
+   "kind": "Independent"
+  },
+  {
+   "label": "ISW-CTP: Aden toll",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026",
+   "kind": "Independent"
+  },
+  {
+   "label": "DW: sabotage cannot be ruled out",
+   "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Srna: no evidence of sabotage",
+   "url": "https://srna.rs/novost/1456415/nesovic%3A-no-evidence-that-sabotage-caused-accident-at-prva-iskra-factory",
+   "kind": "Independent"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ],
+ "articleUrl": "https://x.com/pleasegeaux/status/2132099473266352617"
+}
