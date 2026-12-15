@@ -1,0 +1,403 @@
+{
+ "date": "Tue Dec 15, 2026",
+ "tagline": "A daily summary of the most significant world, defense, U.S., market, and technology developments, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "",
+ "items": [
+  {
+   "id": "hormuz-lng-carrier",
+   "category": "Defense",
+   "headline": "A Qatari LNG carrier is damaged in the Strait of Hormuz as Iran threatens U.S. warships",
+   "short": "Qatari LNG carrier damaged in Strait of Hormuz",
+   "oneLiner": "Nakilat says its carrier Al Kharsaah was hit by an unidentified object on Monday, with no crew injured; Iran’s security chief warned that U.S. warships approaching Iran would be targeted.",
+   "veracity": 4,
+   "whatHappened": "Qatar Gas Transport Company (Nakilat) said its jointly owned liquefied natural gas (LNG) carrier Al Kharsaah was hit by an unidentified object while transiting the Strait of Hormuz on Monday, Dec 14. The company said none of the crew was injured, that the vessel sustained damage whose extent is still being assessed, and that any pollution impact is under review. Separately, the United Kingdom Maritime Trade Operations centre (UKMTO) reported that an outbound LNG tanker was struck by an unknown projectile 11 nautical miles west of Khasab, Oman, causing an engine-room fire, with all crew safe; it did not name the vessel. Mohsen Rezaei, secretary of Iran’s Supreme National Security Council, told state television that Iranian forces would target U.S. warships that come closer to Iran than a specified distance and would strike any base used to launch an attack on Iran. U.S. Central Command (CENTCOM) said U.S. forces have redirected 170 commercial vessels since the naval blockade of Iranian ports resumed on July 14.",
+   "hostileClaims": [
+    {
+     "source": "Iran’s armed forces and the Islamic Revolutionary Guard Corps (IRGC) Navy, via Iranian state media",
+     "claim": "That eight tankers struck naval mines in the Strait of Hormuz over the past day, two of which caught fire overnight; and, per Mr Rezaei, that the armed forces have been ordered to begin “breaking” the U.S. blockade and that Iran can now take control of U.S. drones in flight and seize them.",
+     "note": "No vessel has been named in the mine claims, and Nakilat describes an unidentified object, not a mine. CENTCOM called a similar IRGC claim of five mined tankers on Sunday false, and Washington has not confirmed most of Iran’s drone-seizure claims. These sources have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "The damage to Al Kharsaah rests on Nakilat’s own statement and the projectile strike on UKMTO’s report, both primary. The rating is held at 4 because neither has said who or what struck the vessels, and it is not confirmed that the two reports describe the same ship. Iranian claims of eight mined tankers, of a blockade-breaking order and of drone hijacking are singled out as unverified (1/5).",
+   "assessment": "This is the first confirmed damage to a Qatari gas carrier in the current round of Hormuz attacks, and it touches LNG supply rather than crude alone. A U.S. official, speaking anonymously to Fox News and CNN, said all Iranian drones aimed at U.S. forces in Kuwait on Monday were intercepted. Watch for attribution of the strike, war-risk insurance rates, and any CENTCOM response to Iran’s threats against U.S. warships.",
+   "sources": [
+    {
+     "label": "Nakilat: Al Kharsaah vessel incident statement",
+     "url": "https://nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/",
+     "kind": "Primary"
+    },
+    {
+     "label": "Baird Maritime: projectile hits outbound LNG tanker (UKMTO)",
+     "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/projectile-hits-outbound-lng-tanker-in-strait-of-hormuz-sparks-fire",
+     "kind": "Independent"
+    },
+    {
+     "label": "Euronews: Rezaei threatens U.S. warships; CENTCOM blockade figures",
+     "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "g20-putin-video",
+   "category": "World",
+   "headline": "Putin tells the G20 Moscow is open to a settlement; European leaders hold him responsible for the war",
+   "short": "Putin addresses G20 by video; Europeans push back",
+   "oneLiner": "Speaking by video to the Miami summit, Putin said Russia is open to a peaceful settlement and denied an “invasion”; European leaders said he alone could end the war. Trump hosts Xi at dinner on Tuesday.",
+   "veracity": 5,
+   "whatHappened": "Russian President Vladimir Putin addressed the Group of 20 (G20) summit at Trump National Doral Miami by video link on Monday, saying Moscow is open to a peaceful settlement with Ukraine, criticising Western sanctions, and saying of the war that “it’s not an invasion of Russian troops”; European leaders responded that he is solely responsible for the nearly five-year conflict and could end it quickly. President Trump had asked leaders to “be respectful” of Mr Putin. At a G20 reception at Mar-a-Lago, Russian Foreign Minister Sergei Lavrov spoke with Vice President JD Vance, Secretary of State Marco Rubio, envoy Steve Witkoff and Elon Musk, according to photographs posted by Russia’s foreign ministry spokeswoman. Mr Trump is due to host China’s Xi Jinping for a bilateral dinner on Tuesday, their fourth meeting this year.",
+   "whyRating": "Mr Putin’s remarks were delivered on a public video feed and reported consistently by AP, Reuters and NPR; the European responses were made on the record; the Lavrov meeting is documented in photographs released by the Russian side and confirmed by several outlets.",
+   "assessment": "The summit displays a sharp divide between Washington’s outreach to Moscow and European positions. The Trump–Xi dinner, held amid congressional pressure for tighter chip export controls and with the U.S.–China trade truce due to expire on Jan 10, is the event to watch on the summit’s final day.",
+   "sources": [
+    {
+     "label": "AP: Putin tells G20 Russia is open to settlement; Europeans push back",
+     "url": "https://apnews.com/article/russia-ukraine-putin-trump-burnham-meloni-7887afdd446ab3b3e822771690e91e5d",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Ukrainska Pravda: Lavrov speaks with Vance and Rubio at Mar-a-Lago",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067825/",
+     "kind": "Independent"
+    },
+    {
+     "label": "NPR: Putin tells the G20 Russia is open to peace",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Confirmed"
+  },
+  {
+   "id": "ukraine-holiday-truce-swap",
+   "category": "World",
+   "headline": "Kyiv and Washington agree terms for holiday ceasefires as the war’s largest prisoner exchange begins",
+   "short": "Holiday truce terms agreed; largest POW swap begins",
+   "oneLiner": "Zelensky says U.S. and Ukrainian negotiators agreed the political parameters of a full ceasefire over three holiday periods; the Kremlin has not yet confirmed. A two-day prisoner exchange began in Belarus.",
+   "veracity": 4,
+   "whatHappened": "Ukrainian President Volodymyr Zelensky said on Monday evening that Ukrainian and U.S. negotiators had agreed “at the political level” on the parameters of a complete ceasefire, including front-line fighting and drone and missile strikes, for three periods: Western Christmas (Dec 24–26), New Year (Dec 31–Jan 2) and Orthodox Christmas (Jan 6–8), with military parameters still to be settled. He said the American side confirms that Russia is ready; President Trump said Mr Putin had agreed. The Kremlin said on Monday it would comment on the Dec 25 proposal when ready, having earlier proposed the New Year and Orthodox Christmas pauses itself. Separately, Belarus’s state news agency BelTA reported that the largest prisoner exchange of the war would take place on Dec 15 and 16 in the Homel (Gomel) region; a Russian delegation led by ombudswoman Yana Lantratova arrived on Tuesday. Mr Trump has said each side will release 1,702 prisoners.",
+   "whyRating": "Mr Zelensky’s statement and the Kremlin’s response are on the record. The rating is held at 4 because Moscow has not itself confirmed the three-period truce, and the size of the exchange rests on Mr Trump’s statement and BelTA reporting; Ukraine does not normally comment until an exchange is complete.",
+   "assessment": "Earlier holiday truces in this war were marred by repeated violations. A Kremlin statement on the Dec 24–26 window, agreement on military monitoring terms, and confirmation of the numbers actually exchanged are the markers to watch this week.",
+   "sources": [
+    {
+     "label": "Interfax-Ukraine: Zelensky on agreed holiday ceasefire parameters",
+     "url": "https://en.interfax.com.ua/news/general/1252235.html",
+     "kind": "Independent"
+    },
+    {
+     "label": "Ukrainska Pravda: Kremlin yet to decide on Christmas truce",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067666/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Euronews: largest prisoner swap set for Dec 15–16",
+     "url": "https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says",
+     "kind": "Legacy"
+    },
+    {
+     "label": "AP: Russian delegation arrives in Belarus for exchange",
+     "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "ndaa-iran-language",
+   "category": "US",
+   "headline": "Kaine says negotiators have agreed Iran restrictions for the defence bill despite Trump’s veto threat",
+   "short": "Kaine: deal on Iran limits in defence bill",
+   "oneLiner": "The senator said lawmakers and the White House agree on language limiting Iran operations and are finalising supplemental defence funding; a lapse of the National Defense Authorization Act would be the first in 66 years.",
+   "veracity": 4,
+   "whatHappened": "Senator Tim Kaine (D-Va.) told reporters on Monday that lawmakers and the White House had reached agreement on language restricting operations against Iran, and that a supplemental defence funding level was still being finalised, with Republicans agreeing to match each defence dollar with one in non-defence spending. He said the administration told negotiators to continue after President Trump said on Sunday that he would “have to” veto a bill restricting Iran operations. Congressional leaders expressed cautious optimism about passing the roughly $1.15 trillion annual defence bill before year’s end; a lapse would be the first in 66 years.",
+   "whyRating": "Mr Kaine’s remarks and Mr Trump’s veto statement are on the record and reported by several outlets. The rating is held at 4 because the White House has not publicly confirmed the agreement and no text has been released.",
+   "assessment": "If the language and funding hold, the dispute narrows to whether Mr Trump accepts the restrictions he threatened to veto. Release of bill text and any White House statement of administration policy will show whether the deal is real.",
+   "sources": [
+    {
+     "label": "Jewish Insider: Kaine says deal reached on Iran language",
+     "url": "https://jewishinsider.com/2026/12/tim-kaine-lawmakers-white-house-funding-deal-iran-war/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Washington Examiner: Congress inches toward NDAA deal",
+     "url": "https://www.washingtonexaminer.com/news/senate/4834293/congress-ndaa-deal-trump-veto/",
+     "kind": "Independent"
+    },
+    {
+     "label": "The Hill: Trump threatens veto over Iran limits",
+     "url": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "nvidia-china-halt",
+   "category": "Tech",
+   "headline": "Nvidia is reported to have halted China shipments of AI chips that meet U.S. export rules",
+   "short": "Report: Nvidia halts compliant AI chips to China",
+   "oneLiner": "Reuters, citing two unnamed people, reports Nvidia told Chinese customers it is suspending four permitted products, including the L20, RTX Pro 5000 and RTX Pro 6000D; Nvidia has not commented.",
+   "veracity": 2,
+   "whatHappened": "Reuters reported early on Tuesday, citing two people familiar with the matter, that Nvidia has told Chinese customers it is suspending shipments of four AI chips it is permitted to sell in China under U.S. export controls, including the L20, RTX Pro 5000 and RTX Pro 6000D, and has cancelled planned December shipments of the RTX Pro 5500. Nvidia did not immediately comment. The report comes a week after the Justice Department charged defendants with conspiring to divert U.S. technology, including servers with Nvidia chips, to China through the Singapore cloud firm Megaspeed. Asian semiconductor shares fell on Tuesday.",
+   "whyRating": "The suspension rests on a single report sourced to two anonymous people, with no confirmation from Nvidia or its customers, so it is capped at 2/5. The Justice Department case is a matter of public record.",
+   "assessment": "If confirmed, this would be a marked retreat from Nvidia’s strategy of maximising permitted sales to China, coinciding with bipartisan scrutiny of chip diversion and a Trump–Xi meeting. A company statement or a customer confirmation would settle it.",
+   "sources": [
+    {
+     "label": "CNBC (Reuters): Nvidia halts China shipments, sources say",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "TechSpot: Nvidia suspends shipments of several AI chips to China",
+     "url": "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html",
+     "kind": "Independent"
+    },
+    {
+     "label": "U.S. Justice Department: superseding indictment on diversion to China",
+     "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+     "kind": "Primary"
+    }
+   ],
+   "label": "Single-source"
+  },
+  {
+   "id": "markets-ai-saudi",
+   "category": "Markets",
+   "headline": "U.S. stocks fall about 1% as AI worries return; Saudi crude output fell over 10% in November",
+   "short": "Stocks slip on AI worries; Saudi output falls",
+   "oneLiner": "The S&P 500 lost 1.15% on Monday after erasing an early gain, and Asian shares hit a three-week low; OPEC data show Saudi output fell to 9.30 million barrels a day in November.",
+   "veracity": 5,
+   "whatHappened": "The S&P 500 fell 1.15% to 6,984.58 on Monday after erasing a morning gain of nearly 1%; the Dow Jones Industrial Average lost 494 points, or 1.01%, to 48,499.55, and the Nasdaq Composite fell 1.18%. Concern over artificial-intelligence spending and the Federal Reserve’s signal, at its Dec 9 rate increase, of further hikes in 2027 weighed on shares. Asian markets fell to a three-week low on Tuesday, led by chipmakers. Saudi Arabia reported to the Organization of the Petroleum Exporting Countries (OPEC) that it pumped 9.30 million barrels per day in November, down from 10.56 million in October; OPEC did not give a reason. Oil prices were little changed on Tuesday as expectations of a 2027 supply surplus offset Hormuz shipping risks.",
+   "whyRating": "Index closes are exchange data reported consistently by AP, MarketWatch and Investing.com; the Saudi figure comes from OPEC’s published report.",
+   "assessment": "Equities are now pricing tighter monetary policy alongside doubts about AI returns. The Saudi cut, without a stated reason, comes as Hormuz attacks continue; watch whether it reflects export disruption or deliberate supply management.",
+   "sources": [
+    {
+     "label": "Investing.com: U.S. stocks lower at close; Dow down 1.01%",
+     "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935",
+     "kind": "Independent"
+    },
+    {
+     "label": "AP: how major U.S. indexes fared Monday",
+     "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e",
+     "kind": "Legacy"
+    },
+    {
+     "label": "CNA (Reuters): Saudi Arabia cuts oil output sharply in November",
+     "url": "https://www.channelnewsasia.com/world/saudi-arabia-oil-production-cuts-november-russia-6715661",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Confirmed"
+  },
+  {
+   "id": "turkey-f35-s400",
+   "category": "Defense",
+   "headline": "Trump says Turkey has agreed to give up its S-400s, opening the way to F-35 sales",
+   "short": "Trump: Turkey to give up S-400s for F-35s",
+   "oneLiner": "After meeting Erdoğan at the G20, Trump said Ankara had “made a deal” on its Russian-built S-400 air defences; Erdoğan’s office cited “positive progress” on returning to the F-35 programme.",
+   "veracity": 4,
+   "whatHappened": "President Trump told reporters in Doral on Monday, after meeting Turkish President Recep Tayyip Erdoğan, that Turkey had made a deal to get rid of the Russian S-400 air-defence systems it acquired in 2019, clearing the way for a possible sale of F-35 fighters. He declined to say where the systems would go. Mr Erdoğan’s office said he told Mr Trump he was pleased with “positive progress” in talks on Turkey’s return to the F-35 programme. Turkey’s acquisition of the S-400 led to U.S. sanctions and Turkey’s removal from the programme.",
+   "whyRating": "Both leaders’ statements are on the record. The rating is held at 4 because Ankara has not confirmed any S-400 transfer and no terms have been published.",
+   "assessment": "Disposal of the S-400 has been the central obstacle to Turkey’s F-35 return. Watch for Turkish confirmation, the destination of the systems, and the sanctions relief and congressional approval any sale would need.",
+   "sources": [
+    {
+     "label": "Defense News (Reuters): Trump says Turkey made a deal on S-400s",
+     "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Turkish Directorate of Communications: Erdoğan meets Trump",
+     "url": "https://www.iletisim.gov.tr/English/Haberler/detay/president-erdogan-meets-with-president-trump-of-the-u.s-15-12-26",
+     "kind": "Primary"
+    },
+    {
+     "label": "Anadolu: Erdoğan welcomes progress on F-35 return",
+     "url": "https://aa.com.tr/en/turkiye/erdogan-welcomes-positive-progress-in-dialogue-with-us-on-turkiyes-return-to-f-35-program/4159211",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "gansu-earthquake",
+   "category": "World",
+   "headline": "An earthquake in north-west China kills at least 62 in Gansu and Ningxia",
+   "short": "Gansu earthquake kills at least 62",
+   "oneLiner": "The quake struck rural Huining County before dawn on Monday; Chinese authorities report 62 dead and about 148 injured, with rescuers working in freezing conditions.",
+   "veracity": 4,
+   "whatHappened": "An earthquake struck Huining County in Gansu Province at 5:13 a.m. local time on Monday at a depth of about 10 km, toppling stone houses. Chinese authorities reported 62 dead, 60 in Gansu and two in neighbouring Ningxia, and 148 injured, including 12 in critical condition. China’s earthquake agency put the magnitude at 5.8; the U.S. Geological Survey (USGS) measured 5.4. President Xi Jinping, in the United States for the G20, ordered all-out rescue efforts.",
+   "whyRating": "The event and its location are confirmed by both Chinese and U.S. seismic agencies. The rating is held at 4 because the casualty figures come solely from Chinese official sources and cannot be independently checked.",
+   "assessment": "A moderate-magnitude quake with a high toll reflects vulnerable rural construction. Watch for revisions to the toll and for aftershocks during sub-freezing weather.",
+   "sources": [
+    {
+     "label": "Xinhua: relief efforts as quake kills 62, injures 148",
+     "url": "https://english.news.cn/20261215/b1c1d1400019450987a83e31572493f7/c.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "AP: earthquake in rural north-west China kills at least 62",
+     "url": "https://apnews.com/article/china-earthquake-gansu-huining-21c63b7b68ca0f2603ff6ba3c92d1c45",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "riyadh-houthi-missile",
+   "category": "Defense",
+   "headline": "Saudi air defences intercept a Houthi ballistic missile and drones aimed at Riyadh",
+   "short": "Saudis intercept Houthi missile aimed at Riyadh",
+   "oneLiner": "The Saudi-led coalition said early Tuesday it destroyed a ballistic missile fired toward the capital; a loud boom was heard in the city, and Saudi Arabia said three drones were also downed.",
+   "veracity": 4,
+   "whatHappened": "Major General Turki Al-Malki, spokesman for the Saudi-led coalition in Yemen, said through the Saudi Press Agency early on Tuesday that air defences had intercepted and destroyed a ballistic missile launched by the Houthis toward Riyadh. A Reuters witness reported a loud boom in the city. Saudi Arabia later said three drones fired toward the capital were also destroyed. No casualties or damage were reported.",
+   "whyRating": "The interception rests on an official Saudi statement, corroborated by an independent witness account of the blast. The rating is held at 4 because there is no independent account of debris or damage.",
+   "assessment": "Strikes on the Saudi capital mark a widening of the Yemen front alongside the Hormuz attacks. Watch for any Houthi claim, coalition retaliation, and effects on Saudi energy infrastructure.",
+   "sources": [
+    {
+     "label": "Saudi Press Agency: coalition intercepts ballistic missile toward Riyadh",
+     "url": "https://www.spa.gov.sa/en/N2754710",
+     "kind": "Primary"
+    },
+    {
+     "label": "The Straits Times (Reuters): boom heard in Riyadh",
+     "url": "https://www.straitstimes.com/world/middle-east/boom-heard-in-riyadh-as-saudi-coalition-says-it-intercepted-houthi-ballistic-missile",
+     "kind": "Legacy"
+    },
+    {
+     "label": "AP: Saudi Arabia downs missile and three drones",
+     "url": "https://apnews.com/article/saudi-arabia-yemen-houthis-strait-hormuz-december-15-2026-eb82c77adf0e1bda46ce251a1779ed60",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Strong"
+  },
+  {
+   "id": "kallas-israel-visit",
+   "category": "World",
+   "headline": "The EU’s foreign-policy chief visits Israel, offering relations “on a new footing” under Eisenkot",
+   "short": "EU’s Kallas offers Israel a reset",
+   "oneLiner": "Kaja Kallas is the first senior foreign diplomat to visit since the new government took office; she welcomed the change but called recent West Bank policies worrying. Morocco named its first ambassador to Israel.",
+   "veracity": 5,
+   "whatHappened": "Kaja Kallas, the European Union’s High Representative for foreign affairs, said in Jerusalem on Tuesday that Israel and the EU have an opportunity to put relations “on a new footing” under Prime Minister Gadi Eisenkot’s government, in the first visit by a senior foreign diplomat since it was sworn in. Meeting Foreign Minister Yair Lapid, she called Israel “a vibrant democracy” but said some recent West Bank policies were worrying and must be addressed, and that Hamas is weakened but still a threat. Her trip includes a stop in the West Bank. Separately, Morocco appointed its first ambassador to Israel.",
+   "whyRating": "The remarks were made publicly at a joint appearance and reported by AP, The Times of Israel and Al-Monitor.",
+   "assessment": "Brussels is testing whether the change of government allows a thaw after years of strain. Concrete steps, such as action on settler violence or Gaza aid access, will indicate whether the reset goes beyond tone.",
+   "sources": [
+    {
+     "label": "AP: Kallas says EU–Israel ties can be put on a new footing",
+     "url": "https://apnews.com/article/israel-european-union-kallas-eisenkot-west-bank-12f16b274dc96bcc6a69efefaad69bd3",
+     "kind": "Legacy"
+    },
+    {
+     "label": "The Times of Israel: Kallas welcomes a new start",
+     "url": "https://www.timesofisrael.com/liveblog_entry/kallas-says-eu-and-israel-can-have-a-new-start-welcomes-shift-from-extremist-policies/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Al-Monitor: Israel seeks reset as EU vows action on settlers",
+     "url": "https://www.al-monitor.com/originals/2026/12/israel-seeks-reset-eu-top-diplomat-vows-action-settlers",
+     "kind": "Independent"
+    }
+   ],
+   "label": "Confirmed"
+  },
+  {
+   "id": "jfk-tail-strike",
+   "category": "Aviation",
+   "headline": "An El Al 787 and an Endeavor Air regional jet touch tails at JFK, injuring three",
+   "short": "El Al and Endeavor jets touch tails at JFK",
+   "oneLiner": "The Port Authority says the tails made contact on the terminal ramp at 12:11 a.m. Tuesday, with three non-life-threatening injuries; El Al cancelled flight LY008 to Tel Aviv.",
+   "veracity": 5,
+   "whatHappened": "The Port Authority Police Department said that at about 12:11 a.m. on Tuesday, Dec 15, the tails of two aircraft made contact on the terminal ramp at New York’s John F. Kennedy International Airport, causing three non-life-threatening injuries; passengers on both aircraft were bused back to the terminal. El Al said its Boeing 787, operating flight LY008 to Tel Aviv, contacted another airline’s aircraft while being pushed back for departure, and cancelled the flight. Air traffic control audio records the crew of Endeavor Air flight 5264, a CRJ900, reporting that the aircraft behind it had collided with it.",
+   "whyRating": "Confirmed by the Port Authority’s statement, El Al’s own statement and recorded air traffic control audio.",
+   "assessment": "Ground collisions during pushback at congested terminals are a recurring safety issue. Watch for whether the National Transportation Safety Board (NTSB) opens an investigation and for findings on tug and wing-walker procedures.",
+   "sources": [
+    {
+     "label": "CBS News: Port Authority statement and ATC audio",
+     "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "NBC News: two planes collide on JFK tarmac",
+     "url": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Confirmed"
+  },
+  {
+   "id": "eu-22nd-sanctions",
+   "category": "World",
+   "headline": "EU ministers endorse a 22nd Russia sanctions package, without the proposed tourist-visa curbs",
+   "short": "EU endorses 22nd Russia sanctions package",
+   "oneLiner": "The package targets Russian sport, ex-combatants’ visas and cryptocurrency; formal adoption goes to a written vote due Dec 17, and Denmark criticised the dropped tourist-visa measures.",
+   "veracity": 5,
+   "whatHappened": "European Union foreign ministers politically endorsed a 22nd package of sanctions against Russia in Brussels on Monday, covering Russian participation in sport, visa bans for former combatants, and cryptocurrency. Proposed restrictions on Russian tourist visas were watered down, drawing criticism from Denmark. Formal adoption has been moved to a written procedure with a Dec 17 deadline. Kaja Kallas called it a “clear signal” that the bloc is keeping up economic pressure.",
+   "whyRating": "Confirmed by on-the-record ministers and EU officials and reported consistently by the Kyiv Independent, Reuters and Agence Europe.",
+   "assessment": "The dropped tourist-visa measure shows the limits of consensus among member states. Watch for formal adoption by Dec 17 and the EU leaders’ summit the same day.",
+   "sources": [
+    {
+     "label": "Kyiv Independent: EU ministers endorse 22nd package",
+     "url": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters: EU countries politically agree 22nd package",
+     "url": "https://www.reuters.com/3fec1b0a85a0/world/eu-countries-politically-agree-22nd-package-russia-sanctions-diplomats-say-2026-12-14/",
+     "kind": "Legacy"
+    }
+   ],
+   "label": "Confirmed"
+  }
+ ],
+ "unverified": [
+  "Claims by Iran’s armed forces and IRGC Navy that eight tankers struck naval mines in the Strait of Hormuz over the past day. No vessel has been named. (1/5)",
+  "Claims by Iran’s Revolutionary Guard of damage at Ali Al Salem Air Base in Kuwait. A U.S. official, speaking anonymously, says all drones were intercepted. (1/5)",
+  "Claims by Mohsen Rezaei that Iran can take control of U.S. drones in flight and that a blockade-breaking order has been given. (1/5)",
+  "Reuters’ report, from two unnamed people, that Nvidia has halted China shipments of export-compliant AI chips. Not confirmed by Nvidia. (2/5)",
+  "Statements by President Trump and Ukrainian officials that Russia is ready to observe all three holiday ceasefires. The Kremlin has not confirmed.",
+  "A report by Israeli commentator Amit Segal that a separate 15-point Gaza document was drafted with Hamas. Not confirmed by any government."
+ ],
+ "splits": [
+  {
+   "topic": "Magnitude of the Gansu earthquake",
+   "detail": "China’s earthquake agency and Xinhua report magnitude 5.8; the U.S. Geological Survey measured 5.4."
+  },
+  {
+   "topic": "Russia’s position on the holiday ceasefires",
+   "detail": "President Trump and President Zelensky say Russia is ready to observe all three truces; the Kremlin says it will comment on the Dec 24–26 window when ready."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "Xinhua: 5.8-magnitude quake, toll 62",
+   "url": "https://english.news.cn/20261214/33524bd88dd44a5f938473a300b5b401/c.html",
+   "kind": "Legacy"
+  },
+  {
+   "label": "NBC News: state media 5.8, USGS 5.4",
+   "url": "https://www.nbcnews.com/news/us-news/trump-urges-respect-putin-g20-powerful-earthquake-kills-60-rural-china-rcna614290",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Interfax-Ukraine: Zelensky says Russia is ready",
+   "url": "https://en.interfax.com.ua/news/general/1252235.html",
+   "kind": "Independent"
+  },
+  {
+   "label": "TASS: Kremlin to respond on Catholic Christmas truce",
+   "url": "https://tass.com/politics/2234535",
+   "kind": "Legacy"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ],
+ "articleUrl": "https://x.com/pleasegeaux/article/2132833374850986299"
+}
