@@ -1,0 +1,409 @@
+{
+ "date": "Thu Dec 17, 2026",
+ "tagline": "A daily summary of the most significant world, defense, U.S., market, and technology developments, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "",
+ "items": [
+  {
+   "id": "un-peacekeepers-golan",
+   "category": "World",
+   "headline": "An errant Israeli artillery shell kills four Nepalese UN peacekeepers on Mount Hermon",
+   "short": "Israeli shell kills four UN peacekeepers in Golan",
+   "oneLiner": "An Israeli shell struck a United Nations observer post in the Syrian buffer zone, killing four Nepalese soldiers; the IDF has suspended all artillery fire in the north and opened an inquiry.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "An artillery shell fired by an Israeli reserve battery on Wednesday, Dec 16, struck a post of the United Nations Disengagement Observer Force (UNDOF) in the Mount Hermon area of the buffer zone between Israel and Syria, killing four Nepalese peacekeepers. The Israel Defense Forces (IDF) said the shell was fired as part of routine activity in the buffer zone and “inadvertently” struck the site; an initial probe found it deviated about 1.3 kilometres from its intended target for reasons not yet established. UN Secretary-General António Guterres announced the first two deaths at his final press conference; two more peacekeepers died on the way to hospital. Prime Minister Gadi Eisenkot expressed deep regret and ordered a thorough investigation. Northern Command chief Maj. Gen. Rafi Milo has suspended all IDF artillery and mortar fire pending the inquiry, which Brig. Gen. Gadi Dror of Central Command will lead. Saudi Arabia and several other Arab states condemned the strike.",
+   "whyRating": "The deaths are confirmed by the United Nations itself, and the Israeli military has acknowledged firing the shell. The wounded count is stated as reported by each party because it differs (at least six per the IDF, ten per the UN). Early reports of two dead, including from breaking-news accounts, were superseded.",
+   "assessment": "The strike comes as the new Israeli government seeks to reset relations abroad, and it has already drawn condemnation from several Arab states. The inquiry’s findings on why the shell strayed, and whether the practice of “presence” shelling in the buffer zone is curtailed, will determine how lasting the diplomatic cost proves.",
+   "sources": [
+    {
+     "label": "UN Peacekeeping: four Nepalese peacekeepers killed",
+     "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan",
+     "kind": "Primary"
+    },
+    {
+     "label": "Times of Israel: IDF says errant shell deviated 1.3 km",
+     "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: IDF artillery and mortar fire on hold",
+     "url": "https://x.com/Osint613/status/2133456337602236853",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "lilac-djibouti",
+   "category": "Defense",
+   "headline": "A Saudi-linked tanker is struck and sunk off Djibouti, with seven crew reported missing",
+   "short": "Tanker sunk off Djibouti; seven crew missing",
+   "oneLiner": "The Dominica-flagged tanker Lilac sank after an unidentified projectile struck it 33 nautical miles north-east of Djibouti; Djibouti says 19 of 26 aboard were rescued.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "The United Kingdom Maritime Trade Operations centre (UKMTO) reported that a tanker was struck by an unidentified projectile about 33 nautical miles north-east of Djibouti at 1337 UTC on Wednesday, Dec 16, suffering major damage, multiple casualties, and sinking. The maritime security firm Vanguard identified the vessel as the Dominica-flagged oil and chemical tanker Lilac, which Lloyd’s List describes as linked to Saudi shipping interests. Djibouti’s presidency said a passing sailing yacht, the Emma, rescued survivors, and Finance Minister Ilyas Moussa Dawaleh wrote that 19 of the 26 people aboard had been saved, leaving seven missing. No group has claimed the attack.",
+   "whyRating": "The strike and sinking rest on UKMTO, a primary maritime authority, and the rescue figures on Djibouti’s government. The rating is held at 4 because the missing count has varied between reports (four in early accounts, seven per Djibouti’s presidency, which is attributed) and because no party has established who fired. Suspicion of Houthi involvement is reported as suspicion, not fact.",
+   "assessment": "A sinking in the Gulf of Aden extends the shipping war well beyond the Gulf, and it coincides with the collapse of the Saudi–Houthi truce. If responsibility is established as Houthi, Saudi-linked tonnage in the Bab el-Mandeb approaches faces a materially higher risk, and war-risk premiums for the Red Sea route will reflect it.",
+   "sources": [
+    {
+     "label": "gCaptain: tanker sinks after attack off Djibouti",
+     "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Lloyd’s List: Saudi-linked tanker sunk in Gulf of Aden",
+     "url": "https://www.lloydslist.com/LL1159633/Saudilinked-tanker-sunk-in-Gulf-of-Aden-attack-four-crew-missing",
+     "kind": "Independent"
+    },
+    {
+     "label": "AP: Lilac sinks off Djibouti, seven missing",
+     "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "gulf-tanker-strikes",
+   "category": "Defense",
+   "headline": "Drone strikes on tankers spread from Basra to Fujairah in the heaviest day of attacks this year",
+   "short": "Tanker strikes spread from Basra to Fujairah",
+   "oneLiner": "Iraq reported two more tankers struck west of Basra, including the state-owned Sumer, and UKMTO reported debris falling on ships at Fujairah; at least three seafarers are missing.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Iraqi authorities reported two further drone strikes on Wednesday, Dec 16, in the ship-to-ship transfer area west of Basra, one of them on the Iraqi state-owned product tanker Sumer, a day after the tanker Pure Point was hit near the Basra Oil Terminal. UKMTO said ships at anchor off Fujairah, the UAE’s principal oil-bunkering port outside the Strait of Hormuz, reported debris from “unknown projectiles” landing on their decks and causing minor damage, and separately that an outbound tanker in the Strait was hit by an unknown projectile with its crew safe. Maritime Executive reports at least three seafarers missing and one injured across the day’s strikes. The open-source account OSINT613 counts seven merchant ships hit on Dec 16, the most on any single day this year, and 14 since Dec 13, and attributes the campaign to Iran.",
+   "hostileClaims": [
+    {
+     "source": "Iran’s Army Navy, via Iranian state media",
+     "claim": "That a tanker struck a naval mine east of the Strait of Hormuz on Thursday morning.",
+     "note": "The vessel has not been named, and no maritime authority has confirmed a mine strike; OSINT613 labels the report unverified and notes that earlier Iranian “mine” claims described drone or missile strikes. These sources have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "Individual strikes rest on Iraqi government statements and UKMTO notices, both primary. The seven-ship daily tally and the attribution to Iran are OSINT613’s own count and assessment, so they are attributed rather than stated as fact; no attacker has claimed responsibility. Iran’s mine claim is singled out as unverified (1/5).",
+   "assessment": "The geographic spread, from Iraq’s export anchorages to Fujairah, the outlet built to bypass Hormuz, tests the official view that Gulf oil flows are near normal. Watch whether Fujairah loading slows and whether insurers widen exclusions to cover it.",
+   "sources": [
+    {
+     "label": "Maritime Executive: tankers struck off Iraq and near Hormuz",
+     "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
+     "kind": "Independent"
+    },
+    {
+     "label": "Arab News: Fujairah anchorage hit by debris, UKMTO says",
+     "url": "https://www.arabnews.com/middle-east/vessels-at-uaes-fujairah-anchorage-hit-by-falling-debris-uk-military-reports-3016743",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: seven ships hit on Dec 16",
+     "url": "https://x.com/Osint613/status/2133478189124956266",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "epstein-veto",
+   "category": "US",
+   "headline": "President Trump vetoes a second Epstein files bill; the House schedules an override vote",
+   "short": "Trump vetoes Epstein files bill; override vote set",
+   "oneLiner": "Mr Trump returned the Epstein Files Transparency Act II unsigned, saying every permissible document is already public; the bill passed the House 419-4 and the Senate by unanimous consent.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "President Trump vetoed H.R. 185, the Epstein Files Transparency Act II, on Wednesday, Dec 16, shortly before the deadline for action. In his veto message he wrote that the Justice Department has already published more than 3.5 million pages under last year’s Epstein Files Transparency Act, that its professionals advise every permissible document has been released without violating victims’ privacy, and that the new bill would cripple the Department. The bill had passed the House 419-4 and the Senate by unanimous consent. Rep. Thomas Massie, its lead sponsor, said the House would take up an override at 9 a.m. Eastern on Thursday; overriding requires two-thirds of both chambers.",
+   "whyRating": "The veto rests on the White House’s published message and the congressional record. The timing of the override vote is attributed to Rep. Massie and reported by UPI.",
+   "assessment": "The original margins far exceed the two-thirds needed, so the question is whether members who voted for the bill hold their position against the President’s objection. An override would return the dispute over what remains unreleased to the Justice Department and the courts.",
+   "sources": [
+    {
+     "label": "White House: H.R. 185 veto message",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+     "kind": "Primary"
+    },
+    {
+     "label": "Congress.gov: H.R. 185",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/185",
+     "kind": "Primary"
+    },
+    {
+     "label": "UPI: House to hold override vote Thursday",
+     "url": "https://www.upi.com/Top_News/US/2026/12/17/Trump-vetos-Jeffrey-Epstein-bill/3151797485893/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "sara-duterte-convicted",
+   "category": "World",
+   "headline": "The Philippine Senate convicts Vice President Sara Duterte, removing her and barring her from office",
+   "short": "Philippine Senate convicts VP Sara Duterte",
+   "oneLiner": "Voting 15-4-1, one vote above the threshold, the Senate impeachment court convicted Ms Duterte on the article concerning unexplained wealth and asset disclosures.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The Philippine Senate, sitting as an impeachment court, voted 15-4-1 on Thursday, Dec 17, to convict Vice President Sara Duterte under Article II of the Articles of Impeachment, which concerns alleged unexplained wealth, incomplete Statements of Assets, Liabilities and Net Worth, and failure to divest from business interests. The vote cleared the required 14 by one. The judgment removes her from office and disqualifies her from holding any public office. It concludes more than five months of proceedings, the country’s first impeachment trial of a sitting vice president; Ms Duterte had announced plans to run for president in 2028.",
+   "whyRating": "The verdict and vote are drawn from the Senate’s published record and the state news agency, and are reported consistently by independent Philippine outlets.",
+   "assessment": "The ruling removes the leading opposition figure from the 2028 presidential field and will deepen the rift between the Marcos and Duterte camps. Watch for a Supreme Court challenge and for the succession to the vice presidency.",
+   "sources": [
+    {
+     "label": "Philippine News Agency: Senate court convicts VP Sara",
+     "url": "https://pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office",
+     "kind": "Primary"
+    },
+    {
+     "label": "Philstar: Duterte convicted, barred from office",
+     "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: Duterte convicted",
+     "url": "https://x.com/Osint613/status/2133496494053310697",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "chinese-car-ban",
+   "category": "US",
+   "headline": "The Senate unanimously passes a ban on Chinese cars in the U.S. through at least 2042",
+   "short": "Senate passes Chinese car ban through 2042",
+   "oneLiner": "The bill would bar the import, production and sale of Chinese cars for 15 years on national-security grounds; an amendment sends it back to the House, and Beijing has objected.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "The U.S. Senate on Wednesday, Dec 16, unanimously passed the Connected Vehicle Security Act, which would prohibit the import, production and sale of Chinese cars in the United States until at least 2042, with the Commerce Department able to extend the ban on national-security grounds. The Senate eased the bill’s provisions on Chinese ownership so they would not reach Mercedes-Benz, which means the amended text must return to the House, which passed its version unanimously on Dec 9. China’s Foreign Ministry urged the United States to abide by market-economy principles; Reuters reported last week that Chinese officials had summoned General Motors and other U.S. automakers over the bill.",
+   "whyRating": "Passage and the bill’s provisions are reported consistently by Reuters, CNBC and the specialist outlet CnEVPost, and House passage by the sponsors’ own release. The rating is held at 4 pending the final House vote and published Senate text.",
+   "assessment": "Codifying the ban in statute would put it beyond reversal by a future administration’s rulemaking. Watch the final House vote and whether Beijing retaliates against U.S. automakers operating in China.",
+   "sources": [
+    {
+     "label": "CnEVPost: Senate passes Chinese car ban",
+     "url": "https://cnevpost.com/2026/12/17/us-senate-passes-chinese-car-ban/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Rep. Dingell: House passes connected-vehicle bill",
+     "url": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7669",
+     "kind": "Primary"
+    },
+    {
+     "label": "Reuters: Senate passes car ban through 2042",
+     "url": "https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "saudi-houthi-strikes",
+   "category": "World",
+   "headline": "The Saudi-led coalition promises a response after a Houthi strike on a Jazan power plant",
+   "short": "Saudi coalition hits back after Houthi Jazan strike",
+   "oneLiner": "A Houthi attack disrupted electricity in Saudi Arabia’s Jazan region and two ballistic missiles were intercepted; air strikes were then reported on Sanaa, Hodeidah and Taiz.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "Saudi authorities said a Houthi attack on a power plant in the southern Jazan region disrupted electricity supplies without causing casualties, and that most customers have been reconnected. Saudi air defences intercepted two Houthi ballistic missiles launched towards eastern Saudi Arabia. Coalition spokesman Maj. Gen. Turki al-Maliki said the Houthis’ “systematic attacks” on civilians would be met with a response. Air strikes were subsequently reported on Sanaa, an oil port at Hodeidah, and a gas facility in Taiz province. The coalition and the Houthis have been exchanging fire since a four-year truce collapsed earlier this year.",
+   "hostileClaims": [
+    {
+     "source": "Houthi-run media",
+     "claim": "That Saudi air strikes north of Sanaa caused fires and damage to multiple homes, and that one strike hit the home of a senior Houthi member.",
+     "note": "The coalition has not detailed its targets, and no independent party has assessed the damage. These sources have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "The Jazan attack and missile interceptions rest on Saudi official statements. The retaliatory strikes are rated 3 because their locations come chiefly from Houthi-affiliated media; the coalition has signalled a response but not confirmed specific targets. Houthi damage claims are singled out (1/5).",
+   "assessment": "Coupled with the sinking off Djibouti, this marks a renewed Saudi–Houthi war running alongside the Iran conflict. Strikes on Saudi power infrastructure would raise the stakes for Riyadh, which has so far kept its role in the wider war limited.",
+   "sources": [
+    {
+     "label": "The National: Houthi attack disrupts Jazan power",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region/",
+     "kind": "Independent"
+    },
+    {
+     "label": "The Hindu/AFP: two Houthi missiles shot down",
+     "url": "https://www.thehindu.com/news/international/two-houthi-missiles-targeting-kingdom-shot-down-says-saudi-coalition/article71825617.ece",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: reported strike on senior Houthi’s home",
+     "url": "https://x.com/Osint613/status/2133451345180938437",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "stocks-rebound",
+   "category": "Markets",
+   "headline": "U.S. stocks rebound as chipmakers lead and retail sales hold flat",
+   "short": "Stocks rebound on chip strength",
+   "oneLiner": "The S&P 500 rose 1.17% to 6,974.08 and the Nasdaq Composite 1.48%, a day after the index’s lowest close since April; it remains about 10.8% below its October record.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "The S&P 500 rose 1.17% on Wednesday, Dec 16, to close at 6,974.08, about 10.8% below its record of 7,818.93 set on Oct 6. The Nasdaq Composite gained 1.48% to 23,448.50 and the Dow Jones Industrial Average 0.43%. Technology was the strongest sector. Reuters reported that Micron rose after announcing an $8.5 billion agreement with Apple, and that retail sales were unchanged while flash purchasing managers’ index (PMI) readings came in lower.",
+   "whyRating": "Index closes are exchange data. The Micron agreement and the retail-sales and PMI details are attributed to Reuters, as primary releases were not reviewed, which holds the rating at 4.",
+   "assessment": "One strong session does not undo a 10% drawdown. Reports of a softer U.S. stance on chip exports after the Trump–Xi dinner helped semiconductors; whether that is confirmed in policy will matter more than the bounce itself.",
+   "sources": [
+    {
+     "label": "Portfolio Terminal: Dec 16 market close",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters: U.S. stocks rally, powered by tech",
+     "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-swap-ceasefires",
+   "category": "World",
+   "headline": "The largest prisoner exchange of the war continues as Kyiv urges support for holiday ceasefires",
+   "short": "Record swap continues; Kyiv backs holiday truces",
+   "oneLiner": "Russia and Ukraine exchanged hundreds more prisoners in Belarus under U.S. supervision, toward more than 3,400 in total, as President Zelenskiy called for support for agreed holiday ceasefires.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Russia and Ukraine exchanged hundreds of prisoners in Belarus for a second consecutive day on Wednesday, Dec 16, with U.S. envoys Steve Witkoff and Jared Kushner present; if completed, the exchange will return more than 3,400 people, the largest since the full-scale invasion in February 2022. President Volodymyr Zelenskiy called for efforts to support holiday ceasefires agreed by both sides as a step toward peace. Russian strikes continued: regional authorities reported at least two people killed in the Kirovohrad region overnight, following the Dec 15 missile strike on Kyiv that killed at least seven.",
+   "whyRating": "The exchange and casualty figures rest on Ukrainian official statements reported by RFE/RL and Foreign Policy; the scale of the swap is the parties’ stated total. The rating is held at 4 because the terms and dates of the holiday ceasefires have not been published by both governments.",
+   "assessment": "The exchange is the clearest tangible result of the U.S. mediation so far. Whether the holiday ceasefires are observed, and for how long, will be the first real test of whether that goodwill extends to the battlefield.",
+   "sources": [
+    {
+     "label": "RFE/RL: strikes continue amid major POW swap",
+     "url": "https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html",
+     "kind": "Independent"
+    },
+    {
+     "label": "Foreign Policy: Russia–Ukraine prisoner swap",
+     "url": "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters: Zelenskiy on holiday ceasefires",
+     "url": "https://www.reuters.com/world/ukraines-zelenskiy-calls-efforts-support-holiday-ceasefires-step-peace-2026-12-16/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "eisenkot-trump",
+   "category": "World",
+   "headline": "Israel’s new prime minister will meet President Trump in Florida on Tuesday",
+   "short": "Eisenkot to meet Trump in Florida Tuesday",
+   "oneLiner": "Prime Minister Gadi Eisenkot will hold his first meeting with Mr Trump on Tuesday at 4 p.m. Eastern and return to Israel the same night, his office said.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Israel’s Prime Minister’s Office said Gadi Eisenkot will meet President Trump in Florida on Tuesday, Dec 22, at 4 p.m. Eastern, and will not stay overnight in the United States. It will be his first meeting with Mr Trump since taking office. Mr Eisenkot discussed the visit with U.S. Ambassador Mike Huckabee in Jerusalem on Wednesday and, in a call with French President Emmanuel Macron, stressed the need to disarm Hezbollah. At home he faces pressure over draft exemptions for Haredi men, and former Prime Minister Benjamin Netanyahu has called on supporters to protest against the government on Saturday night.",
+   "whyRating": "The meeting time comes from the Prime Minister’s Office, relayed by OSINT613 and reported by Bloomberg and Ynet; the venue has been reported as Mar-a-Lago but is stated here only as Florida. The rating is held at 4 pending a White House announcement.",
+   "assessment": "Gaza’s ceasefire plans, Lebanon and the Iran war will dominate the agenda. The meeting will show whether Washington and the new Israeli government are aligned, particularly on the competing 20-point and 15-point Gaza frameworks.",
+   "sources": [
+    {
+     "label": "OSINT613: PMO announces Tuesday meeting",
+     "url": "https://x.com/Osint613/status/2133504558844477804",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Ynet: Eisenkot to meet Trump on Tuesday",
+     "url": "https://www.ynetnews.com/article/sk91gv11z7e",
+     "kind": "Independent"
+    },
+    {
+     "label": "Bloomberg: Eisenkot to meet Trump in Florida",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/israel-s-eisenkot-to-hold-first-meeting-with-trump-next-tuesday",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-grid",
+   "category": "World",
+   "headline": "Nigeria’s national grid collapses after simultaneous transmission-line trips",
+   "short": "Nigeria’s national grid collapses",
+   "oneLiner": "The system operator says the loss of about 839 megawatts from two generation hubs cut grid output from roughly 2,830 MW to 61.5 MW within an hour on Wednesday.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "The Nigerian Independent System Operator (NISO) said the national grid suffered a major disturbance at 13:05 on Wednesday, Dec 16, when the Ughelli–Benin and Ughelli–Sapele 330-kilovolt lines tripped, removing 408.9 MW from the Delta complex, and simultaneous trips on the Okpai–Onitsha lines removed a further 429 MW. Generation fell from 2,830.75 MW at 1 p.m. to 61.5 MW at 2 p.m. By 8:53 p.m., NISO said, 520 MW was being distributed to 11 distribution companies.",
+   "whyRating": "Figures are quoted from NISO’s own statement by two independent Nigerian outlets, The Nation and BusinessDay. The rating is held at 4 because the extent of restoration on Thursday has not been confirmed.",
+   "assessment": "Grid collapses are recurrent in Nigeria, but a near-total loss underscores how thin its transmission margins are. Watch the restoration timeline and whether the regulator orders an independent review.",
+   "sources": [
+    {
+     "label": "The Nation: simultaneous line trips caused collapse",
+     "url": "https://thenationonlineng.net/simultaneous-lines-tripping-caused-grid-collapse-says-niso/",
+     "kind": "Independent"
+    },
+    {
+     "label": "BusinessDay: NISO traces collapse to loss of 839 MW",
+     "url": "https://businessday.ng/energy/article/niso-traces-grid-collapse-to-loss-of-839mw-from-delta-okpai-plants/",
+     "kind": "Independent"
+    },
+    {
+     "label": "BBC: Nigeria hit by nationwide blackout",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "cyber-preparedness",
+   "category": "Tech",
+   "headline": "Canada and New Zealand advise households to prepare for major cyberattacks",
+   "short": "Canada, New Zealand issue cyber-readiness advice",
+   "oneLiner": "New Zealand’s first-ever cyber advisory urges three days of food and cash; Ottawa’s new checklist asks Canadians to keep emergency cash and offline phone numbers.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "New Zealand’s government issued its first advisory on cyber threats to households, encouraging people to keep three days’ worth of food, toilet paper and cash in case a significant cyberattack disrupts services, after a surge in attacks on businesses and services. In Canada, the federal government released a new cyber action plan to protect government networks and critical infrastructure, together with a digital-disruption checklist urging Canadians to keep emergency cash, write down important phone numbers, use strong passwords and keep offline backups. The Canadian Press reported that the plan cites the growing frequency of AI-driven cyberattacks.",
+   "whyRating": "Both advisories are government publications reported by CBC, The Canadian Press, the National Post and The Guardian. The rating is held at 4 because the primary documents were not reviewed directly.",
+   "assessment": "Two Five Eyes governments now frame cyber disruption as a household-preparedness matter, akin to natural disasters. That suggests their agencies judge large-scale outages of payments and communications to be a realistic planning case.",
+   "sources": [
+    {
+     "label": "CBC: Ottawa publishes cyber checklist",
+     "url": "https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735",
+     "kind": "Legacy"
+    },
+    {
+     "label": "National Post: the digital-disruption checklist",
+     "url": "https://nationalpost.com/news/canada/digital-disruptions-checklist-for-canadians/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "The Guardian: New Zealanders advised to stockpile",
+     "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+     "kind": "Legacy"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "Iran’s navy says a tanker struck a naval mine east of the Strait of Hormuz on Thursday morning; no vessel named, no independent confirmation (1/5).",
+  "Houthi-run media claim Saudi strikes damaged homes north of Sanaa and hit a senior Houthi member’s home (1/5).",
+  "Early reports that two peacekeepers died in the Golan strike were superseded; the UN and the IDF both confirm four dead.",
+  "Al Arabiya, citing unnamed American sources, reports U.S. assessments that Hezbollah is preparing a major operation in the coming days; anonymous sourcing only (2/5).",
+  "Reports of a drone incursion near Doral, Florida, are under review by the U.S. Secret Service; nothing has been confirmed."
+ ],
+ "splits": [
+  {
+   "topic": "Tanker Lilac crew",
+   "detail": "Early accounts, including Lloyd’s List and AFP, reported four crew missing; Djibouti’s presidency and finance minister put the figure at seven of 26 aboard."
+  },
+  {
+   "topic": "Golan peacekeeper casualties",
+   "detail": "The IDF reported at least six wounded; UN reporting puts the number at ten. Both agree four were killed."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "Lloyd’s List: four crew missing",
+   "url": "https://www.lloydslist.com/LL1159633/Saudilinked-tanker-sunk-in-Gulf-of-Aden-attack-four-crew-missing",
+   "kind": "Independent"
+  },
+  {
+   "label": "AP: seven missing, per Djibouti",
+   "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc",
+   "kind": "Legacy"
+  },
+  {
+   "label": "UN Peacekeeping: four killed, ten wounded",
+   "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan",
+   "kind": "Primary"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ],
+ "articleUrl": "https://x.com/pleasegeaux/article/2133540345417736486"
+}
