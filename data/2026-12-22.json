@@ -1,0 +1,351 @@
+{
+ "date": "Tue Dec 22, 2026",
+ "tagline": "A daily summary of the most significant world, defense, U.S., market, and technology developments, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "",
+ "items": [
+  {
+   "id": "fp7-ballistic-strike",
+   "category": "Defense",
+   "headline": "Ukraine's domestic FP-7 ballistic missile scores first confirmed hit on Russian military site",
+   "short": "Ukraine's FP-7 ballistic missile hits Russian site",
+   "oneLiner": "President Volodymyr Zelenskyy announced the first fully effective strike by Ukraine's domestically produced Fire Point FP-7 tactical ballistic missile, with video geolocated to Russian positions near Lazurne.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Ukrainian President Volodymyr Zelenskyy stated on Tuesday, December 22, that Ukraine used its domestically built Fire Point FP-7 tactical ballistic missile against a Russian military target in what he called its first 100 percent effective strike. Released impact footage was analyzed by the Ukrainian open-source intelligence (OSINT) and geospatial intelligence (GEOINT) group CyberBoroshno, which geolocated the strike to Russian troop positions at the Poseidon and Tavriia holiday resorts between the villages of Lazurne and Prymorske, roughly 50 kilometers from the line of contact. Zelenskyy had first disclosed combat employment of the FP-7 on October 1.",
+   "whyRating": "Rated 4/5 (Strong) because the strike is backed by President Zelenskyy's primary statement, released video footage, and independent geolocation by CyberBoroshno corroborated by Ukrainska Pravda and Kyiv Post. It stops short of 5/5 because casualty totals and battle-damage assessments inside Russian-held territory remain unverified independently.",
+   "assessment": "Fielding an indigenous tactical ballistic missile gives Kyiv a strike capability free of Western targeting restrictions and resupply bottlenecks. The key question now is production rate: whether Fire Point can scale FP-7 output quickly enough to threaten Russian logistics and staging sites across occupied southern Ukraine at sustained tempo.",
+   "sources": [
+    {
+     "label": "Ukrainska Pravda (citing Zelenskyy & CyberBoroshno)",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068858/",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613 (footage & Zelenskyy statement)",
+     "url": "https://x.com/Osint613/status/2135305864382996744",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93644",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "ndaa-65-year-streak-ends",
+   "category": "US",
+   "headline": "U.S. Congress fails to pass annual Pentagon policy bill, ending 65-year streak",
+   "short": "Congress fails to pass NDAA, ending 65-year streak",
+   "oneLiner": "The 119th Congress adjourned without enacting the $1.15 trillion Fiscal Year 2027 National Defense Authorization Act (NDAA), leaving certain military special pays and authorities to lapse.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The U.S. Senate adjourned without adopting the Fiscal Year 2027 National Defense Authorization Act (NDAA, H.R. 11244), a $1.15 trillion defense policy bill, after a procedural vote failed 56–42 on Sunday, December 20, and the House moved to adjourn Monday evening without advancing the measure ahead of the new Democratic-led Congress convening January 3. The impasse ends a 65-year streak of annual defense authorization bills. Without enactment, the Pentagon faces lapses in authorities for new enlistment and reenlistment bonuses and more than 30 special pay categories, including imminent danger, hostile fire, aviation, special warfare, and submarine duty pay, while troops default to a 3.6 percent pay raise on January 1.",
+   "whyRating": "Rated 5/5 (Confirmed) on the basis of the primary Congressional legislative record on Congress.gov and roll-call vote totals, corroborated by specialist military reporting from Stars and Stripes and Senate Armed Services Committee Chairman Roger Wicker's official statement.",
+   "assessment": "Allowing the NDAA to lapse removes the predictable legal scaffolding for recruitment incentives and hazardous-duty pay at a moment of active maritime and regional deployments. Expect an early emergency authorization package when the 120th Congress convenes on January 3, though partisan control shifting in the House complicates rapid passage.",
+   "sources": [
+    {
+     "label": "Congress.gov (H.R. 11244)",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
+     "kind": "Primary"
+    },
+    {
+     "label": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/us/2026-12-21/defense-policy-bill-not-yet-adopted-23825154.html",
+     "kind": "Independent"
+    },
+    {
+     "label": "Sen. Roger Wicker (SASC Chairman statement)",
+     "url": "https://www.wicker.senate.gov/2026/12/18/chairman-wicker-warns-of-expiring-authorities-significant-bipartisan-legislation/",
+     "kind": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "gulf-tankers-iraq-drone-strike",
+   "category": "Defense",
+   "headline": "LNG tanker struck off UAE and four killed in southern Iraq drone strike amid Gulf escalation",
+   "short": "LNG tanker hit off UAE; 4 killed in Iraq strike",
+   "oneLiner": "UKMTO reported an LNG tanker hit by an unknown projectile off Khor Fakkan and another tanker struck off Iraq's Al-Faw, as a Monday drone strike in Dhi Qar killed three Iranians and an Iraqi militia figure.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "The United Kingdom Maritime Trade Operations (UKMTO) reported on Tuesday, December 22, that a liquefied natural gas (LNG) tanker was struck on its port side by an unknown projectile seven nautical miles southeast of Khor Fakkan, United Arab Emirates, igniting a fire that was extinguished with all crew accounted for. UKMTO separately reported that a tanker 32 nautical miles off Iraq's Al-Faw was struck by two unknown projectiles the previous day with no casualties. On land in southern Iraq, Iraq's Security Media Cell confirmed that a drone strike hit a vehicle Monday evening on the Baghdad–Basra highway in Dhi Qar province, killing four people and wounding the driver. Associated Press and Agence France-Presse (AFP) reported the dead included three Iranians—described by AFP as Islamic Revolutionary Guard Corps (IRGC) members—and an Iraqi commander in the militia Kataib Hezbollah; U.S. Central Command declined comment.",
+   "hostileClaims": [
+    {
+     "source": "Iran's Foreign Ministry and Kataib Hezbollah",
+     "claim": "Blamed the United States and what Kataib Hezbollah called the 'Zionist-American enemy' for a 'terrorist attack' in Dhi Qar, vowing retaliation.",
+     "note": "U.S. Central Command has not claimed responsibility and declined comment; Iraqi authorities announced an investigation. Iranian state and proxy sources have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "Rated 4/5 (Strong) on UKMTO's primary maritime incident logs, Iraq's Security Media Cell confirmation of four dead in Dhi Qar, and wire reporting from AP and AFP. Attribution for both the vessel strikes and the Dhi Qar drone strike remains officially unclaimed; Iranian and Kataib Hezbollah attributions are isolated at 1/5 under the hostile-source rule.",
+   "assessment": "Strikes reaching both sides of the Persian Gulf—from Iraq's southern export terminals to the Gulf of Oman off Khor Fakkan—signal widening maritime risk beyond the Strait of Hormuz chokepoint. War-risk insurance premiums and LNG routing through the Gulf of Oman warrant close monitoring.",
+   "sources": [
+    {
+     "label": "Arab News (citing UKMTO, Reuters & AFP)",
+     "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360",
+     "kind": "Independent"
+    },
+    {
+     "label": "Associated Press (Dhi Qar strike)",
+     "url": "https://apnews.com/article/iran-iraq-us-drone-strike-hezbollah-militia-058cf9a85800b18c3d2d453c118da459",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Kurdistan 24 (citing Iraq Security Media Cell)",
+     "url": "https://www.kurdistan24.net/en/story/961874",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613 (UKMTO summary)",
+     "url": "https://x.com/Osint613/status/2135301862563963358",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "house-passes-ai-chip-curbs",
+   "category": "US",
+   "headline": "U.S. House passes Export Controls Modernization Act 331–0, sending AI chip curbs to Trump",
+   "short": "U.S. House passes AI chip export curbs 331–0",
+   "oneLiner": "The House voted unanimously on Monday to approve Senate-passed legislation tightening export controls on advanced artificial intelligence (AI) semiconductors, sending S. 6088 to President Trump.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The U.S. House of Representatives voted 331–0 on Monday, December 21 (Roll Call No. 382), under suspension of the rules to pass the Export Controls Modernization Act of 2026 (S. 6088), sponsored by Senator Tom Cotton. The measure cleared the Senate by unanimous consent on December 20 and now goes to President Donald Trump for signature. Passage follows congressional scrutiny of advanced semiconductor diversion and tightens statutory export-control authorities governing high-end artificial intelligence (AI) chips.",
+   "whyRating": "Rated 5/5 (Confirmed) directly from the primary Congress.gov roll-call record (S. 6088, Roll No. 382, 331–0), corroborated by CNBC and Reuters.",
+   "assessment": "Unanimous passage in both chambers demonstrates rare bipartisan consensus on treating frontier compute as a national-security choke point. Asian semiconductor equities sold off within hours of the vote, reflecting concern over tighter licensing compliance and restricted China-adjacent demand.",
+   "sources": [
+    {
+     "label": "Congress.gov (S. 6088 actions & Roll No. 382)",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-info",
+     "kind": "Primary"
+    },
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "serbia-baric-blast-toll-20",
+   "category": "World",
+   "headline": "Death toll in Serbia's Barič munitions plant blasts climbs to 20 as Eurojust joins probe",
+   "short": "Serbia munitions plant blast toll rises to 20",
+   "oneLiner": "Serbian Interior Minister Ivica Dačić raised the confirmed death toll from the December 12 Prva Iskra factory blasts to 20 as European Union prosecutors joined the inquiry and Moscow denied involvement.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Serbian Interior Minister Ivica Dačić announced on Tuesday, December 22, that the confirmed death toll from the December 12 explosions at the Prva Iskra explosives factory in Barič, southwest of Belgrade, has risen from 16 to 20 after one hospitalized victim died and three additional victims were confirmed. More than 1,700 people were injured in the blasts. A team from the European Union Agency for Criminal Justice Cooperation (Eurojust) arrived in Serbia this week to assist Serbian prosecutors in comparing forensic evidence with suspected sabotage incidents elsewhere in Europe. The Kremlin on Tuesday rejected media reports citing anonymous U.S. intelligence claims of Russian military intelligence involvement as 'absolutely baseless.'",
+   "whyRating": "Rated 4/5 (Strong) on official statements from Serbia's Interior Minister, Eurojust's confirmed deployment, and the Kremlin's public denial, corroborated by Euronews and BBC News. The allegation of Russian sabotage rests solely on anonymous U.S. intelligence reporting and is strictly attributed rather than stated as fact.",
+   "assessment": "Serbia's decision to invite Eurojust investigators into a sensitive defense-industrial inquiry is notable given Belgrade's historic balancing act between Brussels and Moscow. Forensic findings from Barič will test whether European governments treat the blast as an industrial catastrophe or part of a broader covert sabotage campaign.",
+   "sources": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
+     "kind": "Independent"
+    },
+    {
+     "label": "BBC News (Eurojust inquiry)",
+     "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613 (Kremlin denial)",
+     "url": "https://x.com/Osint613/status/2135315400464179589",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "israel-canceled-iran-strike-clash",
+   "category": "World",
+   "headline": "Netanyahu and Katz accuse Prime Minister Eisenkot of canceling Iran strike ahead of Trump talks",
+   "short": "Netanyahu accuses Eisenkot of canceling Iran strike",
+   "oneLiner": "Opposition leader Benjamin Netanyahu and former Defense Minister Israel Katz alleged that Prime Minister Gadi Eisenkot halted a planned strike on Iran; Eisenkot's party denied the claim.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Israeli opposition leader Benjamin Netanyahu stated on Monday, December 21, and in a timeline released Tuesday that he and then-Defense Minister Israel Katz had ordered preparations for a major strike on Iran on December 9, the day before Prime Minister Gadi Eisenkot's government took office, accusing Eisenkot and Defense Minister Avigdor Liberman of canceling it. Katz echoed the charge Tuesday, alleging Eisenkot blocked a joint Israeli-American strike for political reasons, while also issuing a clarification denying he had leaked operational details to unauthorized parties. Eisenkot and his Yashar party flatly denied canceling any strike or preparations, with Eisenkot stating Netanyahu had not informed him of a last-minute order, as the new prime minister prepared for his first meeting with President Trump at Mar-a-Lago.",
+   "whyRating": "Rated 4/5 (Strong) as a verified record of the public statements and denials by Netanyahu, Katz, and Eisenkot's Yashar party, reported by the Jewish Telegraphic Agency, Haaretz, and Ynet. What operational orders were actually issued or rescinded on December 9–10 remains contested and is attributed strictly to each camp.",
+   "assessment": "Airborne operational planning becoming a public Knesset dispute on the eve of Eisenkot's first face-to-face meeting with President Trump narrows the new government's diplomatic room to maneuver. Watch whether Washington publicly clarifies its own posture on joint military options after the Mar-a-Lago meeting.",
+   "sources": [
+    {
+     "label": "Jewish Telegraphic Agency",
+     "url": "https://www.jta.org/2026/12/21/israel/netanyahu-accuses-eisenkot-and-liberman-of-nixing-iran-strike",
+     "kind": "Independent"
+    },
+    {
+     "label": "Ynetnews",
+     "url": "https://www.ynetnews.com/article/hjc6fudbqe",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613 (Katz & Netanyahu statements)",
+     "url": "https://x.com/Osint613/status/2135323512273256937",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "kushner-europe-russia-ukraine-deal",
+   "category": "World",
+   "headline": "U.S. envoy Kushner ties postwar Ukraine guarantees to a new Europe–Russia security deal",
+   "short": "Kushner ties Ukraine guarantees to Europe–Russia deal",
+   "oneLiner": "Reporting indicates U.S. peace envoy Jared Kushner told European counterparts that Washington will weigh postwar guarantees for Ukraine only after Europe and Russia agree on a broader security framework.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "According to reporting by Politico Europe, the Wall Street Journal, and Kyiv Post on December 21–22, U.S. envoy Jared Kushner informed European officials that the United States will decide whether to extend postwar security guarantees to Ukraine only after Europe and Russia negotiate a new security arrangement designed to prevent future conflict. European capitals have been discussing an Article 5-style commitment with Washington. Officials from Lithuania and Sweden rejected opening talks on a new European security order while Russia remains at war, and the European Commission stated that any such discussions could take place only after a ceasefire.",
+   "whyRating": "Rated 3/5 (Likely) because multiple independent and legacy outlets (Politico Europe, Kyiv Post, Wall Street Journal) corroborate the core diplomatic message and European pushback, but no formal written U.S. policy text has been released and key details rely on diplomatic briefings.",
+   "assessment": "Conditioning U.S. security commitments on a prior Europe–Russia settlement shifts leverage toward Moscow and exposes divisions inside the European Union between frontline Baltic and Nordic states and larger Western European capitals. Without a ceasefire first, European consensus for such talks appears remote.",
+   "sources": [
+    {
+     "label": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93637",
+     "kind": "Independent"
+    },
+    {
+     "label": "Politico Europe",
+     "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Wall Street Journal",
+     "url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "spacex-starship-flight-16",
+   "category": "Tech",
+   "headline": "SpaceX catches first V3 Super Heavy booster on Starship Flight 16 ahead of Ship 43 catch attempt",
+   "short": "SpaceX catches V3 Starship booster; Ship catch today",
+   "oneLiner": "Super Heavy Booster 23 returned to the Starbase Pad 2 tower arms Monday after launching Ship 43 and 24 Starlink V3 satellites; an upper-stage tower catch is targeted for 2:45 p.m. ET today.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "SpaceX launched Starship Flight 16 from Starbase Pad 2 in South Texas on Monday, December 21, at 4:13 p.m. ET (3:13 p.m. CST), following a Sunday scrub for a ground-side propellant leak. Approximately six and a half minutes after liftoff, Super Heavy Booster 23—the first Version 3 (V3) booster to fly—returned and was caught by the launch tower's mechanical arms. Upper-stage Ship 43 reached orbit and deployed 24 Starlink V3 satellites. SpaceX is targeting an unprecedented full double-recovery milestone today, Tuesday, December 22, with Ship 43 scheduled to attempt its own tower catch around 2:45 p.m. ET.",
+   "whyRating": "Rated 5/5 (Confirmed) from SpaceX's primary launch webcast, official confirmation on X, and mission page, corroborated by independent aerospace outlets Space.com and Teslarati.",
+   "assessment": "A successful upper-stage tower catch on the same mission as a V3 booster recovery would mark the first complete, rapid-turnaround recovery of a two-stage orbital launch vehicle. Even a partial test validates V3 booster architecture and orbital Starlink V3 deployment capacity.",
+   "sources": [
+    {
+     "label": "SpaceX (official X confirmation)",
+     "url": "https://x.com/SpaceX/status/2135169835537469642",
+     "kind": "Primary"
+    },
+    {
+     "label": "SpaceX Starship Flight 16 mission page",
+     "url": "https://www.spacex.com/launches/starship-flight-16",
+     "kind": "Primary"
+    },
+    {
+     "label": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+     "kind": "Independent"
+    },
+    {
+     "label": "Teslarati",
+     "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "pacific-northwest-storm-holiday-travel",
+   "category": "Aviation",
+   "headline": "Surprise Seattle snowstorm cancels hundreds of flights as FAA projects busiest holiday week in 20 years",
+   "short": "Seattle snowstorm snarls record holiday air travel",
+   "oneLiner": "Roughly five inches of unexpected snow disrupted Seattle-Tacoma International Airport and knocked out power to about 350,000 customers as the FAA forecasts over 305,000 flights this week.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "A surprise Pacific Northwest snowstorm dropped roughly five inches (13 centimeters) of snow across the Seattle metropolitan area after forecasters initially expected rain with minimal accumulation, triggering hundreds of flight cancellations and an FAA ground stop and delay program at Seattle-Tacoma International Airport (SEA) on Monday, December 21, while leaving about 350,000 utility customers without power. The disruption coincides with what the Federal Aviation Administration (FAA) projects will be the busiest holiday travel period in 20 years, with more than 305,000 scheduled flights this week and peak volume of 49,297 flights expected Wednesday, December 23.",
+   "whyRating": "Rated 5/5 (Confirmed) on primary FAA traffic projections and SEA ground-stop advisories, corroborated by AirlineGeeks, Associated Press, and Al Jazeera.",
+   "assessment": "With U.S. airline networks operating near maximum holiday utilization ahead of Wednesday's 49,297-flight peak, hub disruptions in the Pacific Northwest risk cascading crew and aircraft positioning delays across transcontinental schedules.",
+   "sources": [
+    {
+     "label": "AirlineGeeks (citing FAA holiday forecast)",
+     "url": "https://airlinegeeks.com/2026/12/21/faa-projects-busiest-holiday-travel-period-in-20-years/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Al Jazeera (citing AP & DPA)",
+     "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us",
+     "kind": "Legacy"
+    },
+    {
+     "label": "SeaTac Delay Tracker (FAA ground stop log)",
+     "url": "https://seatac.co/seatac-airport-delays/2026-12-21-sea-ground-stop-2",
+     "kind": "Primary"
+    }
+   ]
+  },
+  {
+   "id": "markets-ai-curbs-treasury-yields",
+   "category": "Markets",
+   "headline": "Asian chipmakers drop and Nasdaq futures slip after U.S. AI export vote as 10-year yield tops 5%",
+   "short": "Asian chip stocks drop as 10-year yield tops 5%",
+   "oneLiner": "South Korea's Kospi fell 2.21% and Nasdaq-100 futures slipped 1% Tuesday after U.S. House passage of AI chip curbs, while the 10-year U.S. Treasury yield reached 5.018% ahead of Wednesday's PCE report.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "Wall Street closed higher for a fourth consecutive session on Monday, December 21, with the S&P 500 up 0.66% to 7,349.16, the Nasdaq Composite up 0.52% to 25,017.28, and the Dow Jones Industrial Average up 0.45% to 49,799.83. Sentiment turned cautious in Asian and early Tuesday trading after the U.S. House unanimously passed AI chip export-control legislation: South Korea's Kospi dropped 2.21% (SK Hynix -5.17%, Samsung Electronics -3.34%), Taiwan's TSMC fell 2.28%, Japan's Nikkei 225 dipped 0.69%, and Nasdaq-100 futures declined about 1% early Tuesday even as Europe's Stoxx 600 opened roughly 0.65% higher. Meanwhile, the 10-year U.S. Treasury yield climbed to 5.018% following the Federal Reserve's December 9 quarter-point rate hike to 4.00%–4.25%, with investors focused on Wednesday's Personal Consumption Expenditures (PCE) inflation release.",
+   "whyRating": "Rated 5/5 (Confirmed) directly from official exchange closing figures, bond-yield feeds, and market data corroborated by Norr Macro Research, the Financial Times, and CNBC.",
+   "assessment": "Equity markets are absorbing two simultaneous headwinds: statutory tightening of U.S. semiconductor export rules and a 5 percent 10-year Treasury yield after the Federal Reserve resumed hiking. Wednesday's PCE print will likely set rate expectations heading into the January policy meeting.",
+   "sources": [
+    {
+     "label": "Norr Macro Research (exchange & yield data)",
+     "url": "https://norrmacro.com/articles/macro/2026-12-22-macro",
+     "kind": "Independent"
+    },
+    {
+     "label": "Financial Times Markets Data",
+     "url": "https://on.ft.com/1NIUl9S",
+     "kind": "Primary"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "Iran's Foreign Ministry and Kataib Hezbollah blamed the United States and Israel for Monday's Dhi Qar drone strike; U.S. Central Command has not claimed responsibility and Iraqi authorities are investigating (1/5).",
+  "Iranian state-linked claims that two additional oil tankers struck naval mines in the Strait of Hormuz remain unconfirmed by UKMTO or independent maritime tracking (1/5).",
+  "Media reports citing anonymous U.S. intelligence officials attributing the December 12 Barič, Serbia munitions factory blasts to Russian military intelligence remain unverified; Eurojust and Serbian prosecutors have not issued findings, and Moscow denies involvement.",
+  "Competing claims by Benjamin Netanyahu, Israel Katz, and Prime Minister Gadi Eisenkot over whether a joint U.S.–Israel strike on Iran was ordered on December 9 and subsequently canceled remain unverified by independent primary records."
+ ],
+ "splits": [
+  {
+   "topic": "Serbia's Barič munitions plant explosions",
+   "detail": "U.S. and European media citing anonymous intelligence officials highlight suspected Russian covert sabotage, while Serbian prosecutors and Eurojust emphasize an open forensic inquiry and the Kremlin calls sabotage claims 'absolutely baseless.'"
+  },
+  {
+   "topic": "Israel's alleged canceled Iran strike",
+   "detail": "Netanyahu and former Defense Minister Katz portray Prime Minister Eisenkot as having halted a prepared joint U.S.–Israel strike for domestic political reasons, whereas Eisenkot's Yashar party calls the charge a partisan fabrication on the eve of Mar-a-Lago talks."
+  },
+  {
+   "topic": "U.S. conditions on Ukraine security guarantees",
+   "detail": "Washington's reported push for a Europe–Russia security arrangement first is framed by supporters as pragmatic burden-sharing, while Baltic, Nordic, and European Commission officials warn it rewards Russian aggression before a ceasefire."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "BBC News (Serbia Eurojust probe)",
+   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Jewish Telegraphic Agency (Israel Iran strike row)",
+   "url": "https://www.jta.org/2026/12/21/israel/netanyahu-accuses-eisenkot-and-liberman-of-nixing-iran-strike",
+   "kind": "Independent"
+  },
+  {
+   "label": "Politico Europe (Kushner & EU response)",
+   "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/",
+   "kind": "Independent"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ]
+}
