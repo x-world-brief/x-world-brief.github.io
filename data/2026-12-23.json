@@ -1,0 +1,388 @@
+{
+ "date": "Wed Dec 23, 2026",
+ "tagline": "A daily summary of the most significant world, defense, U.S., market, and technology developments, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "",
+ "items": [
+  {
+   "id": "spacex-starship-flight-16-double-catch",
+   "category": "Tech",
+   "headline": "SpaceX catches Starship Ship 43 on Flight 16, achieving first full orbital rocket recovery",
+   "short": "SpaceX catches Ship 43 for first full orbital recovery",
+   "oneLiner": "SpaceX's Starbase launch tower caught the Starship upper stage Tuesday afternoon roughly 22 hours after catching its Super Heavy booster, completing the first full recovery of an orbital rocket.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "SpaceX recovered the Starship Flight 16 upper stage, Ship 43, on Tuesday afternoon at Starbase, Texas, guiding the vehicle into the mechanical catch arms on Tower 2 after roughly 21 hours in orbit at an altitude of about 171 miles (275 kilometers). The return followed Monday's catch of Super Heavy Booster 23—the first flight and recovery of a Version 3 booster—making Flight 16 the first mission in spaceflight history to recover both stages of an orbital launch system. Chief Executive Officer Elon Musk stated that both stages are in good condition and will be reflown; National Aeronautics and Space Administration (NASA) Administrator Jared Isaacman attended the launch at Starbase.",
+   "whyRating": "Confirmed by live primary telemetry and video from SpaceX, SpaceX's official mission record, and independent specialist aerospace coverage on site.",
+   "assessment": "Full stage recovery removes the single largest structural cost barrier to high-cadence heavy lift, though SpaceX has yet to demonstrate rapid refurbishment and reflight of a recovered Version 3 booster or upper stage.",
+   "sources": [
+    {
+     "label": "SpaceX Mission Page (Flight 16)",
+     "url": "https://www.spacex.com/launches/starship-flight-16",
+     "kind": "Primary"
+    },
+    {
+     "label": "SpaceX on X (Mechazilla catch)",
+     "url": "https://x.com/SpaceX/status/2135462114399494413",
+     "kind": "Primary"
+    },
+    {
+     "label": "Spaceflight Now",
+     "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "russia-ukraine-pre-ceasefire-barrages",
+   "category": "Defense",
+   "headline": "Russia and Ukraine trade heavy missile and drone barrages hours before 48-hour Christmas ceasefire",
+   "short": "Heavy Russia-Ukraine barrages precede Christmas truce",
+   "oneLiner": "Russian strikes on Kyiv, Zaporizhzhia, and Dnipro killed at least 10 people ahead of Wednesday night's agreed 48-hour Christmas truce, as Russia reported a major overnight Ukrainian drone wave.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Hours before the first of three agreed 48-hour holiday ceasefires (covering Western Christmas on December 24–25) was set to take effect Wednesday night, Russian forces launched nearly 30 missiles and more than 140 drones and aerial bombs across Ukraine, according to President Volodymyr Zelenskyy. Ukrainian authorities and on-the-ground reporting confirmed at least 10 fatalities—including seven in Zaporizhzhia—and roughly two dozen injuries across Kyiv, Zaporizhzhia, and Dnipro, with energy and logistics sites also targeted in Poltava and Cherkasy oblasts. Overnight inside Russia, regional authorities reported one man killed in Kursk and 19 injured in Belgorod and Bryansk; Russia's Defense Ministry claimed air defenses intercepted 852 Ukrainian drones across 18 regions and Crimea, while Moscow Mayor Sergei Sobyanin said 94 drones were downed approaching the capital.",
+   "whyRating": "The Russian strikes, damage, and minimum Ukrainian death toll of 10 are corroborated by Ukrainian authorities and independent correspondents in Kyiv; Russian casualty reports are attributed to regional officials, and Moscow's unverified claim of 852 intercepted drones is explicitly attributed rather than stated as confirmed fact, holding the rating at 4/5.",
+   "assessment": "Both belligerents appear to have front-loaded long-range strikes before the truce window opens, raising immediate doubts about whether the 48-hour pause will hold or simply reset fire cycles ahead of New Year.",
+   "sources": [
+    {
+     "label": "The New Voice of Ukraine",
+     "url": "https://english.nv.ua/nation/russia-fires-nearly-30-missiles-at-ukraine-before-truce-50670391.html",
+     "kind": "Independent"
+    },
+    {
+     "label": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
+     "kind": "Independent"
+    },
+    {
+     "label": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "trump-eisenkot-mar-a-lago-iran",
+   "category": "World",
+   "headline": "Trump says U.S. has 'no immediate plan' for new Iran action after Mar-a-Lago talks with Israeli PM Eisenkot",
+   "short": "Trump says no immediate Iran plan after Eisenkot talks",
+   "oneLiner": "Hosting Israeli Prime Minister Gadi Eisenkot for their first meeting at Mar-a-Lago, President Donald Trump ruled out immediate new military action against Iran and said a Saudi–Israel deal is close.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "President Donald Trump hosted Israel's new Prime Minister, Gadi Eisenkot, at Mar-a-Lago on Tuesday for their first bilateral meeting since Eisenkot took office. Speaking to reporters beside Eisenkot, Trump stated that the United States has 'no immediate plan at all' for new military action against Iran, arguing that Tehran's economy, navy, and air force have been severely degraded. Trump also said a Saudi–Israel normalization agreement is close and suggested Israel does not require U.S. aid; Eisenkot delivered brief opening remarks and did not take questions. Separately on Wednesday, open-source intelligence (OSINT) reporting noted Saudi Arabia signaled readiness to host talks between Eisenkot and Palestinian Authority Chairman Mahmoud Abbas on a two-state framework.",
+   "whyRating": "Confirmed directly by verbatim on-camera press transcripts and multiple independent news organizations present at Mar-a-Lago.",
+   "assessment": "Trump's public restraint immediately eased war-risk pricing in crude oil markets, while leaving unanswered whether Washington and Eisenkot's new government share the same red lines if Iranian proxy attacks on Gulf shipping persist.",
+   "sources": [
+    {
+     "label": "The Times of Israel (full transcript)",
+     "url": "https://www.timesofisrael.com/trump-answers-questions-on-iran-syria-us-aid-and-netanyahus-street-protests-eisenkot-silent-after-brief-statement/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/live/live-trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613 (Saudi talks note)",
+     "url": "https://x.com/Osint613/status/2135620942759940477",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "gulf-tanker-ukmto-warning-irgc-claims",
+   "category": "Defense",
+   "headline": "UKMTO logs new Northern Arabian Gulf tanker attack as Gulf shipping threat persists",
+   "short": "UKMTO logs new Gulf tanker attack; IRGC claims mine hits",
+   "oneLiner": "UK Maritime Trade Operations issued a new attack warning for a tanker in the Northern Arabian Gulf; separately, Iran's IRGC Navy claimed two U.S.-escorted tankers hit sea mines (unverified, 1/5).",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "The United Kingdom Maritime Trade Operations (UKMTO) issued Warning 264-26 late Tuesday reporting an attack on a tanker in the Northern Arabian Gulf, following Advisory 263-26 earlier that evening and a week of record commercial vessel strikes across Gulf waters and off the United Arab Emirates' Khor Fakkan. Separately, the Saudi-led coalition reported intercepting and destroying a Houthi drone bound for the Riyadh region Wednesday morning, and Iraq dispatched officials to Tehran to investigate recent attacks on tankers in Gulf waters. Open-source satellite imagery from December 19 and overnight Flightradar24 tracking also showed elevated U.S. Air Force aerial-refueling tanker activity at Al Udeid Air Base in Qatar.",
+   "hostileClaims": [
+    {
+     "source": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy",
+     "claim": "Claimed two oil tankers escorted by U.S. combat aircraft struck naval mines on 'unauthorised routes' in the Strait of Hormuz (north of Khasab and east of Musandam), causing explosions and severe fires, and separately claimed Iran shot down a 13th U.S. MQM-170 drone.",
+     "note": "No UKMTO alert, U.S. Central Command confirmation, or independent maritime tracking corroborates the IRGC's account of two U.S.-escorted tankers striking mines or a 13th downed MQM-170. Iran and the IRGC have a consistent record of false or inaccurate reporting, so these claims are reported for context only and are unverified."
+    }
+   ],
+   "whyRating": "The Northern Arabian Gulf tanker warning is confirmed by UKMTO's primary alert log, corroborated by specialist maritime coverage, while the Riyadh-bound drone interception is attributed to the Saudi-led coalition. Unverified IRGC Navy mine and drone claims are isolated as 1/5 hostile-source claims and do not enter the verified account.",
+   "assessment": "Even with Washington signaling no immediate strike on Iran, persistent asymmetric harassment of commercial tankers keeps war-risk insurance elevated and sustains the risk of a miscalculation in the Strait of Hormuz.",
+   "sources": [
+    {
+     "label": "UKMTO Warning 264-26 (Primary)",
+     "url": "https://x.com/UK_MTO/status/2135492331469930516",
+     "kind": "Primary"
+    },
+    {
+     "label": "SAFETY4SEA",
+     "url": "https://safety4sea.com/record-week-of-ship-attacks-raises-concerns-over-gulf-maritime-security/",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613 (Al Udeid & Riyadh intercept)",
+     "url": "https://x.com/Osint613/status/2135664183723077949",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "lebanon-hezbollah-roadblocks-qleiat-opens",
+   "category": "World",
+   "headline": "Hezbollah supporters block Beirut roads and airport access as northern Lebanon's Qlei'at airport opens",
+   "short": "Hezbollah roadblocks paralyze Beirut as Qlei'at opens",
+   "oneLiner": "Coordinated Hezbollah protests blocked at least 28 Lebanese roads and forced Beirut airport travelers onto foot, even as northern Lebanon's Qlei'at airport launched its first commercial flight.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Hezbollah supporters blocked at least 28 main roads across Beirut, Mount Lebanon, and the eastern Bekaa Valley on Wednesday morning—including the highway to Beirut's international airport, forcing passengers to walk in with luggage—to protest the government's decision to refer a Hezbollah explosives-smuggling case to the Judicial Council, Lebanon's highest security court. The Lebanese Army began reopening blocked routes as Prime Minister Nawaf Salam condemned the roadblocks and the burning of trees and central Beirut's Christmas tree. Despite Hezbollah's opposition, northern Lebanon's newly certified René Mouawad (Qlei'at) Airport launched its first commercial flight on Wednesday, departing for Egypt.",
+   "hostileClaims": [
+    {
+     "source": "Hezbollah (via Al-Manar TV)",
+     "claim": "Dismissed reports that its supporters set fire to central Beirut's Christmas tree, declaring 'Hezbollah would never' and offering to supervise the tree's restoration.",
+     "note": "Prime Minister Nawaf Salam directly condemned the burning of central Beirut's Christmas tree during the Hezbollah-led roadblocks, and geolocated footage showed fires along blocked Beirut streets. Hezbollah and its affiliated media have a consistent record of false or inaccurate reporting, so this denial is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "Roadblocks, airport disruption, Salam's condemnation, and Qlei'at's inaugural commercial departure are corroborated by regional Lebanese press, on-the-ground photography, and geolocated OSINT footage; Hezbollah's Al-Manar denial is isolated at 1/5.",
+   "assessment": "Opening Qlei'at gives Lebanon a commercial aviation alternative outside Hezbollah's Beirut stronghold, underscoring a sharpening institutional contest between Prime Minister Salam's cabinet and the militia.",
+   "sources": [
+    {
+     "label": "L'Orient Today (Qlei'at launch)",
+     "url": "https://today.lorientlejour.com/article/1558345/qleiaat-airport-is-ready-rasamny-says-pledges-lower-ticket-prices-for-lebanese-passengers.html",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613 (Beirut footage & Salam quote)",
+     "url": "https://x.com/Osint613/status/2135663705098539357",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Al Jazeera (on-the-ground Beirut)",
+     "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-chips-iranian-drones-report",
+   "category": "Defense",
+   "headline": "Report: U.S. intelligence found Nvidia semiconductors inside Iranian drones used against U.S. forces",
+   "short": "Report: Nvidia chips found in Iranian attack drones",
+   "oneLiner": "Unnamed U.S. and allied defense officials told The New York Times that Nvidia chips—obtained via Southeast Asian smuggling networks—were recovered from Iranian drones targeting U.S. sites.",
+   "veracity": 2,
+   "label": "Single-source",
+   "whatHappened": "According to a New York Times report citing unnamed U.S. and allied defense officials, intelligence agencies recovered Nvidia semiconductors—and in other cases Advanced Micro Devices (AMD) chips—from Iranian drones used in attacks against American military sites in the Middle East. The officials alleged Tehran evaded a U.S. chip export ban in place since 1995 by procuring components through intermediary smuggling networks operating across Malaysia, China, and Southeast Asia. No primary Pentagon forensic report or independent wreckage documentation has been released publicly.",
+   "whyRating": "Held at 2/5 Single-source under our sourcing standard: the report originates with a single legacy outlet relying on anonymous officials, with downstream outlets aggregating the same article and no primary forensic record or official Pentagon confirmation yet published.",
+   "assessment": "If corroborated, the findings will reinforce bipartisan momentum behind the House's newly passed Export Controls Modernization Act and intensify scrutiny of semiconductor transshipment through Southeast Asia.",
+   "sources": [
+    {
+     "label": "ANI News (citing NYT)",
+     "url": "https://www.aninews.in/news/world/us/us-intelligence-finds-nvidia-chips-in-iranian-drones-used-against-american-forces-report20261223091150/",
+     "kind": "Independent"
+    },
+    {
+     "label": "The Jerusalem Post",
+     "url": "https://www.jpost.com/international/article-919065",
+     "kind": "Independent"
+    },
+    {
+     "label": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-chips-iran-drone-attack-us-soldiers-b3107344.html",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "markets-nasdaq-chip-selloff-oil-retreats",
+   "category": "Markets",
+   "headline": "Nasdaq falls 1.08% on chip export selloff while oil retreats from $93+ Brent after Trump's Iran remarks",
+   "short": "Chips drag Nasdaq down 1.1%; oil slips on Iran remarks",
+   "oneLiner": "U.S. equities closed lower Tuesday as chipmakers dropped on House export curbs, while crude oil pulled back early Wednesday after President Trump ruled out an immediate Iran strike.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "U.S. stock indexes ended Tuesday lower after the House's 331–0 passage of the Export Controls Modernization Act triggered selling across semiconductor shares: the Nasdaq Composite fell 1.08% to 24,745.98, snapping a four-day rally, the S&P 500 declined 0.42% to 7,318.07, and the Dow Jones Industrial Average edged down 0.04% (18.6 points) to 49,781.23. Crude oil, which surged Tuesday on Gulf tanker attacks—pushing Brent crude near $93 and West Texas Intermediate (WTI) above $84—retreated early Wednesday after President Trump said the United States has no immediate plan to strike Iran, with Brent easing to $93.42 in Asian trading and drifting lower in early European hours.",
+   "whyRating": "Verified directly against official U.S. equity closing levels and live futures pricing reported across multiple financial wire and market-data sources.",
+   "assessment": "Markets are pricing two competing policy shocks at once: tighter U.S. semiconductor export rules weighing on technology multiples, and headline-driven geopolitical volatility in energy.",
+   "sources": [
+    {
+     "label": "STL News (Dec 22 Market Close)",
+     "url": "https://www.stl.news/stock-market-closing-report-december-22-2026/",
+     "kind": "Independent"
+    },
+    {
+     "label": "CNBC (Oil pullback Dec 23)",
+     "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Reuters (Global Markets)",
+     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "faa-san-diego-flight-cuts-congestion",
+   "category": "Aviation",
+   "headline": "FAA summons airlines to January meeting to cut flights at congested San Diego International Airport",
+   "short": "FAA calls airlines to cut flights at San Diego airport",
+   "oneLiner": "The FAA will convene carriers during the week of January 4 to reduce schedules at San Diego International Airport, the busiest single-runway commercial airport in the United States.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The Federal Aviation Administration (FAA) announced it will summon airlines to a scheduling-reduction meeting during the week of January 4, 2027, to trim flights at San Diego International Airport (SAN), citing persistent congestion and chronic delays. SAN, the busiest single-runway commercial airport in the United States—where Southwest Airlines is the largest carrier—recorded 9% traffic growth in 2026 without a second runway, while cross-border traffic at nearby Tijuana International Airport declined 6%.",
+   "whyRating": "Confirmed directly by the FAA's official scheduling-meeting announcement and corroborated by specialist aviation trade reporting and local San Diego news coverage.",
+   "assessment": "Voluntary or mandated schedule caps at SAN will likely tighten West Coast seat supply and raise fares on short-haul California corridors unless airlines shift frequencies to off-peak hours.",
+   "sources": [
+    {
+     "label": "Aviacionline (Specialist Aviation)",
+     "url": "https://www.aviacionline.com/english/airports/us-airports/the-faa-will-cut-flights-at-san-diego-the-busiest-single-runway-airport-in-the-united-states_a6b2b5580b45510c43efaf7d1",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/business/aerospace-defense/faa-convene-meeting-cut-flights-san-diego-airport-citing-congestion-2026-12-22/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "NBC 7 San Diego",
+     "url": "https://www.nbcsandiego.com/news/local/faa-considers-flight-restrictions-at-delay-prone-san-diego-international-airport/4116969/",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "portugal-cyber-crisis-office-bank-attacks",
+   "category": "Tech",
+   "headline": "Portugal activates national cyber crisis office after AI-driven attacks hit largest bank",
+   "short": "Portugal activates cyber crisis office amid bank attacks",
+   "oneLiner": "Portuguese authorities placed their cyber crisis office on alert after AI-driven attacks targeted state-owned Caixa Geral de Depósitos and at least 20 banks in a single month.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Portugal's High Council for Cyberspace Security activated its national Cyber Crisis Office following what officials described as a significant worsening of threats driven by artificial intelligence (AI)-assisted cyberattacks. The alert followed an attack on Portugal's largest bank, state-owned Caixa Geral de Depósitos (CGD), amid Portuguese media reports that at least 20 banking institutions were targeted over the past month. CGD reiterated that customer assets were not affected, while the Bank of Portugal renewed public guidance advising households to keep modest amounts of physical cash on hand for payment contingencies.",
+   "whyRating": "Confirmed by Portuguese national cybersecurity council statements, CGD's public reassurance, and corroborating Portuguese and international financial press.",
+   "assessment": "The rapid activation of a sovereign cyber crisis office—paired with central-bank cash advisories—signals that European regulators increasingly view AI-accelerated banking intrusions as a systemic operational risk rather than isolated IT incidents.",
+   "sources": [
+    {
+     "label": "RTP Notícias (Portugal)",
+     "url": "https://www.rtp.pt/noticias/pais/apos-ciberataque-a-cgd-conselho-superior-de-seguranca-do-ciberespaco-aborda-momento-muito-perigoso_n1787249",
+     "kind": "Independent"
+    },
+    {
+     "label": "Público (CGD statement)",
+     "url": "https://www.publico.pt/2026/12/22/economia/noticia/caixa-geral-depositos-reitera-patrimonio-clientes-nao-afectado-2199175",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "119th-congress-adjourns-childcare-plan",
+   "category": "US",
+   "headline": "119th Congress adjourns final session as White House pitches childcare funds for stay-at-home parents",
+   "short": "119th Congress closes as Trump pitches childcare plan",
+   "oneLiner": "House Republicans cast the final votes of the 119th Congress on Tuesday as the Trump administration outlined a proposal to extend federal childcare subsidies to stay-at-home parents.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "The 119th Congress concluded its lame-duck session Tuesday as House Republicans cast the final votes of the current Republican (GOP) majority, closing a two-year term marked by narrow floor margins and the unresolved lapse of the annual National Defense Authorization Act (NDAA). As lawmakers departed Washington, the White House touted lame-duck accomplishments while unveiling a proposal to expand a federal childcare subsidy program so that stay-at-home parents could qualify for benefits alongside families using outside care.",
+   "whyRating": "Congressional adjournment and final roll-call votes are primary public records, and the administration's childcare subsidy proposal is corroborated by multiple independent Washington outlets; specific statutory details for the incoming 120th Congress remain preliminary.",
+   "assessment": "Extending childcare subsidies to stay-at-home parents would test fiscal hawks and bipartisan committee dynamics early in the 120th Congress, which also inherits the unfinished defense policy bill.",
+   "sources": [
+    {
+     "label": "White House Release",
+     "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/",
+     "kind": "Primary"
+    },
+    {
+     "label": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6296116-119th-congress-lame-duck-winners/",
+     "kind": "Independent"
+    },
+    {
+     "label": "NPR",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "clint-eastwood-dies-at-96",
+   "category": "US",
+   "headline": "Actor and four-time Oscar-winning director Clint Eastwood dies at 96",
+   "short": "Actor and director Clint Eastwood dies at 96",
+   "oneLiner": "Clint Eastwood, whose eight-decade career defined American Westerns, crime dramas, and modern filmmaking, died peacefully at his Carmel, California ranch at age 96.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "American actor and four-time Academy Award-winning director Clint Eastwood died peacefully at his ranch in Carmel, California, at age 96, according to a family statement. Rising to international prominence in Sergio Leone's Spaghetti Westerns and the 'Dirty Harry' series, Eastwood went on to direct and produce acclaimed films including 'Unforgiven' and 'Million Dollar Baby,' leaving one of the longest and most influential bodies of work in American cinema.",
+   "whyRating": "Confirmed directly by the Eastwood family's statement and verified across major international wire services and trade publications.",
+   "assessment": "Eastwood's death closes one of the last direct links to classical Hollywood studio filmmaking, marking the end of an eight-decade cultural career.",
+   "sources": [
+    {
+     "label": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-unforgiven-dirty-harry-1236782665/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/business/media-telecom/clint-eastwood-famed-tough-guy-actor-oscar-winning-director-dies-96-2026-12-23/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "BBC News",
+     "url": "https://www.bbc.com/news/live/cm1749e9jypwt",
+     "kind": "Legacy"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "IRGC Navy claim that two U.S.-escorted oil tankers struck naval mines and caught fire in the Strait of Hormuz, plus claim of shooting down a 13th U.S. MQM-170 drone (1/5).",
+  "Hezbollah's denial via Al-Manar TV that its supporters torched central Beirut's Christmas tree during Wednesday's roadblocks (1/5).",
+  "Russia's Defense Ministry claim that air defenses intercepted 852 Ukrainian drones overnight across 18 regions and annexed Crimea — no independent verification of the total.",
+  "Anonymous U.S. officials' claim (via The New York Times) that Nvidia semiconductors were recovered from Iranian drones used against U.S. forces — no primary forensic report released."
+ ],
+ "splits": [
+  {
+   "topic": "Trump–Eisenkot talks and Iran",
+   "detail": "U.S. and energy-market coverage emphasized President Trump's statement that Washington has 'no immediate plan' to strike Iran—triggering a crude oil pullback—whereas Israeli press focused on Trump's remark that Israel does not need U.S. aid and Prime Minister Eisenkot's silence during reporters' questions."
+  },
+  {
+   "topic": "119th Congress legacy",
+   "detail": "The White House described the outgoing 119th Congress as delivering 'historic results' and lame-duck victories, while independent legislative trackers emphasized historically low statutory output and the failure to enact the annual defense authorization bill."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/trump-answers-questions-on-iran-syria-us-aid-and-netanyahus-street-protests-eisenkot-silent-after-brief-statement/",
+   "kind": "Independent"
+  },
+  {
+   "label": "CNBC (Oil pullback)",
+   "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
+   "kind": "Legacy"
+  },
+  {
+   "label": "White House Release",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/",
+   "kind": "Primary"
+  },
+  {
+   "label": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6296116-119th-congress-lame-duck-winners/",
+   "kind": "Independent"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ]
+}
