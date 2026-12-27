@@ -1,0 +1,473 @@
+{
+ "date": "Sun Dec 27, 2026",
+ "tagline": "The Weekend Edition: a fuller summary of the most significant world, defense, U.S., market, and technology developments since Friday's edition, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "Weekend Edition",
+ "items": [
+  {
+   "id": "kyiv-strikes-after-truce",
+   "category": "World",
+   "headline": "Russia strikes Kyiv within an hour of Christmas truce expiring",
+   "short": "Russia strikes Kyiv as Christmas truce ends",
+   "oneLiner": "Russian missiles and drones struck Kyiv's energy infrastructure soon after the U.S.-backed 48-hour Christmas ceasefire expired at 21:01 GMT Friday. Ukrainian authorities reported one person killed and 13 injured.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "The first of three planned holiday truces ended at 21:01 GMT on Friday, and Kyiv came under ballistic-missile attack shortly afterwards. Ukrainian emergency services reported one person killed and 13 hospitalized. Mayor Vitali Klitschko said water supply was cut on the left bank of the Dnipro. Ukraine's Air Force reported ballistic missiles and 73 drones, 57 of them jet-powered Shaheds, and said 56 drones were downed. Russia's Defense Ministry said it struck a Kyiv combined heat and power plant, which it claimed served the military, and said that overall the truce had been observed. Further pauses are planned for Dec. 31 to Jan. 2 and Jan. 6 to 8.",
+   "whyRating": "Rated 4/5 (Strong): Casualty figures and drone counts come on the record from named Ukrainian officials and the Air Force. Moscow confirmed the strike from its side. The claim that the power plant served the military is Russia's alone and is attributed to it.",
+   "assessment": "Strikes resumed at once, and President Volodymyr Zelenskyy has warned of a large year-end barrage. That makes the Dec. 31 pause the next test of whether the U.S.-brokered truces carry weight.",
+   "sources": [
+    {
+     "label": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Ukrainska Pravda (Ukrainian Air Force figures)",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069483/",
+     "kind": "Independent"
+    },
+    {
+     "label": "AP News",
+     "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "israel-kills-hezbollah-commander",
+   "category": "Defense",
+   "headline": "Israel kills Hezbollah military chief in strike south of Beirut",
+   "short": "Israel kills Hezbollah military chief near Beirut",
+   "oneLiner": "An Israeli airstrike in Dohat al-Hoss, Mount Lebanon, on Saturday killed Bilal Abu Issa, Hezbollah's military chief of staff. Both the Israel Defense Forces (IDF) and Hezbollah have confirmed his death.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The Israeli Air Force struck an apartment in Dohat al-Hoss, just south of Beirut. It was the closest Israeli strike to the capital in months and the most significant military action since Prime Minister Gadi Eisenkot's government took office. Hezbollah confirmed early Sunday the death of its commander, whom it named as Mohammad Ali Sharaf (\"Hajj Abu Issa\"). The IDF said the strike was coordinated with U.S. counterparts. Hezbollah has suspended its blockade of the Beirut airport road so that his funeral can take place.",
+   "whyRating": "Rated 5/5 (Confirmed): The strike is claimed on the record by the IDF, the death is confirmed by the opposing party, and Israeli and Lebanese outlets report consistently. Casualties beyond the commander are not stated.",
+   "assessment": "This is the first strike on a top Hezbollah figure under the new Israeli government. It strains the Lebanon ceasefire. Watch for Hezbollah's response, which @OSINT613 notes its statement did not promise, and for the strikes the IDF has signalled in the Bekaa Valley.",
+   "sources": [
+    {
+     "label": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
+     "kind": "Independent"
+    },
+    {
+     "label": "L'Orient Today (Beirut)",
+     "url": "https://today.lorientlejour.com/article/1558909/hezbollah-suspends-beirut-airport-blockade-to-allow-military-chiefs-funeral.html",
+     "kind": "Independent"
+    },
+    {
+     "label": "@OSINT613 (Hezbollah confirmation)",
+     "url": "https://www.osint613.com/post/hezbollah-says-military-chief-killed-31337",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "cuba-military-action-warnings",
+   "category": "US",
+   "headline": "Navy ship off Cuba sharpens congressional warnings against unauthorized strike",
+   "short": "Navy ship off Cuba; Congress warns on war powers",
+   "oneLiner": "The expeditionary mobile base USS Hershel \"Woody\" Williams was filmed off Cuba over Christmas, and lawmakers of both parties warned that military action without congressional approval would be unconstitutional.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Video taken Thursday by a cruise-ship passenger and posted Friday shows the USS Hershel \"Woody\" Williams near Cuba's coast. U.S. Southern Command had announced training events in the area, including maritime interdiction and casualty evacuation. On Christmas Eve, President Trump called Cuba \"a failed nation\" that he would not allow to pose \"even a small threat.\" House Minority Leader Hakeem Jeffries and lawmakers from both parties said any strike requires congressional authorization. The administration has argued the War Powers Resolution is unconstitutional.",
+   "whyRating": "Rated 4/5 (Strong): The ship's presence rests on dated video and Southern Command's on-record description of training, and the statements are public. No source establishes that a strike is planned.",
+   "assessment": "Naval activity combined with presidential rhetoric reopens the war-powers dispute left over from the Iran campaign. Watch for votes on war-powers resolutions when Congress returns in January.",
+   "sources": [
+    {
+     "label": "Navy Times",
+     "url": "https://www.navytimes.com/news/your-navy/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+     "kind": "Independent"
+    },
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "finland-poland-airspace",
+   "category": "Defense",
+   "headline": "Finland names likely Russian Kh-101 missile and Poland reports Russian drone crash",
+   "short": "Finland, Poland report Russian airspace breaches",
+   "oneLiner": "Finland's president said the object downed on Dec. 23 was very likely an explosive-armed Russian Kh-101 cruise missile, and Poland said a Russian drone crashed near Hrubieszów on Saturday.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "President Alexander Stubb said the object shot down near Pyhäjärvi was very likely a Kh-101 carrying explosives. He added there was so far no reason to think it was aimed at Finland. Helsinki summoned Russia's ambassador and is investigating a suspected violation of Finnish airspace by a Russian military aircraft near Porvoo. Poland's Operational Command said a Russian unmanned aerial vehicle (UAV) breached Polish airspace at 19:24 Saturday. It crashed near Mietkie-Kolonia, far from buildings and without casualties, after about two and a half minutes. The command said Ukrainian electronic warfare had likely pushed the drone off course.",
+   "whyRating": "Rated 5/5 (Confirmed): All facts come from on-record statements by Finnish and Polish leaders and military commands, and specialist defense press corroborates them.",
+   "assessment": "Two NATO states reported incursions in one week, one involving an armed missile. That increases pressure for alliance-level air defense along the eastern flank, even though neither government has called the events deliberate.",
+   "sources": [
+    {
+     "label": "UK Defence Journal",
+     "url": "https://ukdefencejournal.org.uk/finnish-jets-shot-down-likely-russian-cruise-missile/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Poland.us",
+     "url": "https://poland.us/en/drone-hrubieszow-poland-ukraine-truce-ends/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "riyadh-missile-debris",
+   "category": "World",
+   "headline": "Debris from intercepted missile kills two women in Riyadh",
+   "short": "Missile debris kills two women in Riyadh",
+   "oneLiner": "Saudi Civil Defense said debris from an intercepted cruise missile, which it attributed to the Houthis, killed two women and injured 24 people in Riyadh.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Saudi Civil Defense said the women killed were an Egyptian and a Syrian national, and that civilian buildings were damaged. The Saudi-led coalition said it intercepted and destroyed a cruise missile over Riyadh. These were the first deaths reported in Riyadh from such attacks since October.",
+   "hostileClaims": [
+    {
+     "source": "Houthis (Ansar Allah)",
+     "claim": "The Houthis said they struck two Riyadh power stations, damaging one and starting a fire at the other.",
+     "note": "Saudi authorities reported an interception and debris damage, not hits on power plants, and no independent party has confirmed damage to power stations. The Houthis have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "Rated 4/5 (Strong): The casualty figures come on the record from Saudi Civil Defense and are reported consistently. Attribution to the Houthis is Saudi Arabia's, an interested party, and is stated as such.",
+   "assessment": "Fatalities in the capital point to a widening Yemen front. Watch whether the coalition expands its air operations.",
+   "sources": [
+    {
+     "label": "Arab News (Saudi Civil Defense)",
+     "url": "https://www.arabnews.com/saudi-arabia/two-women-killed-by-falling-shrapnel-from-intercepted-houthi-missile-in-riyadh-civil-defense-3017856",
+     "kind": "Independent"
+    },
+    {
+     "label": "AP News",
+     "url": "https://apnews.com/article/saudi-riyadh-attack-houthis-yemen-missile-dc0c56ad2f4e5d4f32a0f20ad4e88818",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "tel-aviv-protests",
+   "category": "World",
+   "headline": "Pro-Netanyahu rally against Eisenkot government turns violent for third week",
+   "short": "Tel Aviv rally turns violent for third week",
+   "oneLiner": "Israel Police said 31 officers were injured at a Tel Aviv rally called by former Prime Minister Benjamin Netanyahu, where demonstrators chanted anti-Arab slogans and blocked the Ayalon Highway. Arrests rose to about 100 overnight.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Protesters against Prime Minister Gadi Eisenkot's government clashed with police and attacked reporters. They broke through barricades onto the Ayalon Highway for the third consecutive week. Police used water cannons and stun grenades, and a police horse was stabbed. Police initially reported 29 arrests, and later reporting put the total at roughly 100. Eisenkot warned of \"dangerous incitement\" and said suspects had been arrested for threatening officials and \"plotting murder.\"",
+   "whyRating": "Rated 4/5 (Strong): The injury and arrest figures come from Israel Police on the record, and the scenes are documented on video. The arrest total changed overnight, so both figures are given. The murder-plot allegations are Eisenkot's and are attributed to him.",
+   "assessment": "Street opposition led by a former prime minister is an early stress test for the new coalition. How police and courts handle the alleged plots will shape the protests to come.",
+   "sources": [
+    {
+     "label": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Times of Israel liveblog (Israel Police figures)",
+     "url": "https://www.timesofisrael.com/liveblog_entry/police-say-31-cops-injured-at-right-wing-riots-in-tel-aviv-29-arrested/",
+     "kind": "Independent"
+    },
+    {
+     "label": "AP News",
+     "url": "https://apnews.com/article/israel-protest-eisenkot-netanyahu-arabs-800ad886efb36794abfc27de93e7c364",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "kuwait-drones-from-iraq",
+   "category": "Defense",
+   "headline": "Kuwait condemns drone attacks launched from Iraqi territory",
+   "short": "Kuwait: drone attacks came from Iraq",
+   "oneLiner": "Kuwait's foreign ministry condemned Thursday's drone attacks by armed groups operating from Iraqi territory as a violation of its sovereignty and of U.N. Security Council Resolution 2817.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Kuwait's foreign ministry said factions, militias and armed groups launched drones from Iraq against Kuwait on Thursday evening and called the attacks a dangerous escalation. A strike in Iraq the same day hit vehicles belonging to Kataib Hezbollah southwest of Baghdad. An independent daily war tracker found no identified base or damage tied to the militia's claim of a hit on U.S. forces.",
+   "hostileClaims": [
+    {
+     "source": "Kataib Hezbollah",
+     "claim": "The group said on Telegram that it targeted a U.S. base in Kuwait and \"achieved its objectives,\" in retaliation for U.S. strikes on Iraq.",
+     "note": "Neither U.S. nor Kuwaiti authorities have confirmed a hit on a U.S. facility, and GlobalSecurity found the claim unverified. Iran-backed militias have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    },
+    {
+     "source": "IRGC Navy",
+     "claim": "The IRGC Navy said two more tankers exploded after hitting naval mines in the western Strait of Hormuz while under U.S. air cover.",
+     "note": "No vessels have been named and no maritime monitor or U.S. confirmation exists. Iran and its armed branches have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "Rated 4/5 (Strong): Kuwait's statement is official and on the record. The hostile claims of a U.S.-base strike and tanker mine hits are excluded from the facts.",
+   "assessment": "Gulf pressure on Baghdad to curb attacks from its soil is rising alongside Iraq's own tanker losses. Watch for any U.S. statement about forces based in Kuwait.",
+   "sources": [
+    {
+     "label": "Kuwait Times (Foreign Ministry statement)",
+     "url": "https://beta.kuwaittimes.com/article/56231/kuwait/kuwait-slams-iraqi-militia-attacks/",
+     "kind": "Independent"
+    },
+    {
+     "label": "GlobalSecurity.org Day 302 update",
+     "url": "https://www.globalsecurity.org/military/ops/iran-war-20261226.htm",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "coinbase-christmas-exploit",
+   "category": "Markets",
+   "headline": "Coinbase confirms Christmas Day exploit as on-chain analysts trace about $86 million",
+   "short": "Coinbase confirms Christmas Day exploit",
+   "oneLiner": "Coinbase said a deposit-processing bug was exploited on Christmas Day to take \"a small amount\" of corporate cash, while blockchain analysts traced roughly $86 million in withdrawals to about 40 wallets.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Coinbase Chief Security Officer Jeff Lunglhofer said on X that the deposit-processing bug had been patched and that customer funds were unaffected. The company has not disclosed the amount lost. On-chain analysts traced more than 80 million USDC and 115.5 cbBTC (Coinbase Wrapped Bitcoin) withdrawn to about 40 to 44 wallets and largely swapped into ETH and DAI. Bitcoin traded near $49,300 late Friday Eastern time, down about 1.2 percent on the day.",
+   "whyRating": "Rated 4/5 (Strong): The exploit is confirmed on the record by Coinbase. The roughly $86 million figure is an on-chain estimate from several independent analysts that the company has not confirmed, so it is attributed to them.",
+   "assessment": "Watch Coinbase shares when U.S. markets reopen Monday, and watch for any recovery or disclosure of the exact loss. The traced funds have not moved, which aids recovery efforts.",
+   "sources": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+     "kind": "Independent"
+    },
+    {
+     "label": "Bitquery on-chain investigation",
+     "url": "https://bitquery.io/investigations/coinbase-hack",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "holiday-cyberattacks-nz",
+   "category": "Tech",
+   "headline": "Christmas Eve cyberattacks hit New Zealand supermarkets, police system and West African bank",
+   "short": "Holiday cyberattacks hit NZ firms, BOAD",
+   "oneLiner": "Foodstuffs took its New World and PAK'nSAVE websites offline after Christmas Eve intrusion attempts, New Zealand Police said attackers retrieved some data from a vendor system, and the West African Development Bank (BOAD) confirmed a ransomware attack.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Foodstuffs said it disabled its websites after \"a set of malicious activities\" on Dec. 24 and that no customer data was lost. Woolworths New Zealand's online shopping has been offline since Dec. 8. New Zealand Police's Chief Information Officer told Radio New Zealand (RNZ) that an externally provided intelligence system was attacked on Christmas Eve and that some information was retrieved before containment. Coastguard New Zealand and KiwiSaver provider Kernel disclosed separate breaches. BOAD confirmed on Dec. 26 a ransomware attack with unauthorized data disclosure.",
+   "whyRating": "Rated 4/5 (Strong): Each incident is confirmed on the record by the affected organization. No attribution has been made, and no link between the incidents is established.",
+   "assessment": "The incidents cluster in a holiday period that attackers favour, while the National Cyber Security Centre reports its busiest quarter in two years. Watch for attribution and for whether customer data was taken.",
+   "sources": [
+    {
+     "label": "press.nz",
+     "url": "https://www.press.nz/christmas-eve-cyber-attacks-foodstuffs-coastguard-kernel",
+     "kind": "Independent"
+    },
+    {
+     "label": "RNZ breach tracker",
+     "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
+     "kind": "Legacy"
+    },
+    {
+     "label": "NewsBoulevard (BOAD statement)",
+     "url": "https://newsboulevard.com/en/news/boad-confirms-ransomware-cyberattack-0n0NuhayDDafFVVdWg5d",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "chad-boko-haram-attack",
+   "category": "Defense",
+   "headline": "Boko Haram attack kills 56 Chadian soldiers near the Niger border",
+   "short": "Boko Haram kills 56 Chadian soldiers",
+   "oneLiner": "Chad's army said a Boko Haram assault on a patrol in the Lake Chad region on Thursday killed 56 soldiers and wounded 145.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "Army spokesperson Gen. Chanane Issakha Acheikh read the toll on national television late Friday. He said three of the wounded were in serious condition. The army also said it killed 200 insurgents, including four senior figures, a figure no other source has confirmed.",
+   "whyRating": "Rated 3/5 (Likely): The figures come from the Chadian army on the record but have no independent count. No independent or non-legacy outlet with on-the-ground reporting was found, and the army's insurgent toll is attributed to it only.",
+   "assessment": "Losses of this scale test Chad's commitment to multinational counter-insurgency operations in the Lake Chad basin.",
+   "sources": [
+    {
+     "label": "BBC News Afrique",
+     "url": "https://www.bbc.com/afrique/articles/cqy77km6djr7o",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/africa/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says-2026-12-26/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "serbia-presidential-vote",
+   "category": "World",
+   "headline": "Serbia votes for president with student-backed Saicic favored",
+   "short": "Serbia votes; student-backed Saicic favored",
+   "oneLiner": "Serbians are voting Sunday in a presidential election in which Radomir Saicic, a chemistry professor backed by the Student List, is the clear favorite while Aleksandar Vucic's party boycotts.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "Saicic, 65, faces outgoing Interior Minister Ivica Dacic and businessman Bogoljub Karic. The Serbian Progressive Party (SNS) is boycotting the vote. The campaign was overshadowed by the Dec. 12 munitions-plant explosions, which killed 20 people and have prompted speculation about sabotage that Moscow denies. Polls close at 8 p.m. local time.",
+   "whyRating": "Rated 5/5 (Confirmed): The candidates, the boycott, the polling hours and the blast toll are matters of public record reported consistently by regional and wire outlets. The sabotage theory is reported only as speculation.",
+   "assessment": "A Saicic win would complete the Student List's hold on state institutions. Turnout and the factory-blast investigation are the points to watch.",
+   "sources": [
+    {
+     "label": "Balkan Insight (BIRN)",
+     "url": "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "hasina-return-plan",
+   "category": "World",
+   "headline": "Dhaka tells Delhi it will accept Hasina only through extradition ahead of planned return",
+   "short": "Dhaka: Hasina return only via extradition",
+   "oneLiner": "Bangladesh has told India it will take back ousted Prime Minister Sheikh Hasina only through extradition, according to foreign ministry officials, as her party plans a Monday crossing at Benapole.",
+   "veracity": 3,
+   "label": "Likely",
+   "whatHappened": "Hasina's Awami League said on X that she will return through the Benapole land port on Dec. 28 and asked supporters to gather in Jashore. She faces a death sentence at home. The Daily Star, citing foreign ministry officials, reports that Dhaka will not accept a \"push-in\" bid. Benapole is under heavy security, with buses and trains suspended.",
+   "whyRating": "Rated 3/5 (Likely): The return plan is on the record from her party. Dhaka's extradition-only position rests on unnamed foreign ministry officials reported by a leading Bangladeshi outlet, so it is attributed. Security measures at Benapole are reported directly.",
+   "assessment": "With the border town effectively sealed, the crossing may not happen as planned. Watch for official statements from Dhaka and New Delhi on Monday.",
+   "sources": [
+    {
+     "label": "The Daily Star (Dhaka)",
+     "url": "https://www.thedailystar.net/news/bangladesh/news/extradition-or-no-entry-hasina-4370556",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "nigeria-christmas-stampedes",
+   "category": "World",
+   "headline": "Second Christmas food stampede in Nigeria kills at least 20 in Bauchi",
+   "short": "Bauchi stampede kills at least 20",
+   "oneLiner": "At least 20 women died in a crush at the Bauchi State Government House during a Christmas handout, a day after 19 people died in Calabar.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Gov. Bala Mohammed said the crowd was too large and the gate broke. Police said people forced their way through and were trampled. The governor declared three days of mourning and pledged to cover burial costs. In Calabar on Friday, 19 people died after false information circulated about a rice distribution.",
+   "whyRating": "Rated 4/5 (Strong): The tolls come on the record from the governor and police and are reported by Nigerian outlets. Some tallies put the Bauchi toll at 21, hence \"at least 20.\"",
+   "assessment": "Repeated deadly crushes at food handouts point to acute hardship. Several state police commands have issued restrictions on public giveaways.",
+   "sources": [
+    {
+     "label": "Premium Times (Nigeria)",
+     "url": "https://www.premiumtimesng.com/news/top-news/935019-bauchi-stampede-governor-declares-three-day-mourning-to-cover-burial-costs.html",
+     "kind": "Independent"
+    },
+    {
+     "label": "Africanews",
+     "url": "https://www.africanews.com/2026/12/27/at-least-20-women-killed-in-second-nigeria-holiday-stampede/",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "delta-pilot-wrong-plane",
+   "category": "Aviation",
+   "headline": "Delta pilot boards wrong aircraft at Boston Logan, delaying Atlanta flight",
+   "short": "Delta pilot boards wrong plane at Logan",
+   "oneLiner": "Delta said a uniformed, badged pilot boarded the aircraft at the gate next to his own on Christmas morning, and the resulting review delayed flight DL923 to Atlanta by more than two and a half hours.",
+   "veracity": 4,
+   "label": "Strong",
+   "whatHappened": "Delta said the pilot believed DL923 was his assigned aircraft, realized the error, and moved to the correct plane at the adjacent gate. The airline said it reviewed the matter \"out of an abundance of caution\" and called it \"an innocent mistake.\" FlightAware times show pushback at 10:29 a.m. against a 7:50 a.m. schedule. No one was hurt.",
+   "whyRating": "Rated 4/5 (Strong): The account is Delta's on-record statement, and the timings come from public flight-tracking data.",
+   "assessment": "The incident was minor but adds to scrutiny of Delta's crew and gate verification after its two Minneapolis incidents on Christmas Eve.",
+   "sources": [
+    {
+     "label": "Secret Boston (FlightAware data)",
+     "url": "https://secretboston.co/delta-pilot-wrong-plane-logan/",
+     "kind": "Independent"
+    },
+    {
+     "label": "WCVB (Delta statement)",
+     "url": "https://www.wcvb.com/article/pilot-boards-wrong-plane-logan-delta-delay/74796597",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "tennessee-new-madrid-quake",
+   "category": "US",
+   "headline": "Magnitude 3.7 earthquake shakes northwest Tennessee in New Madrid zone",
+   "short": "M3.7 quake shakes northwest Tennessee",
+   "oneLiner": "The U.S. Geological Survey (USGS) recorded a magnitude 3.7 earthquake 2 km south-southeast of Ridgely, Tennessee, at 10:10 UTC Saturday, felt in four neighboring states.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "whatHappened": "The reviewed USGS solution puts the quake at about 9.9 km depth within the New Madrid Seismic Zone. Shaking was reported in Dyersburg and Newbern and in parts of Missouri, Arkansas and Kentucky. No injuries or damage were reported.",
+   "whyRating": "Rated 5/5 (Confirmed): The magnitude, time, location and depth are reviewed USGS instrument data.",
+   "assessment": "A quake of this size is routine for the zone but serves as a reminder of the region's seismic exposure.",
+   "sources": [
+    {
+     "label": "USGS event page",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736",
+     "kind": "Primary"
+    },
+    {
+     "label": "Fox 17 Nashville",
+     "url": "https://fox17.com/news/local/magnitude-37-earthquake-shakes-west-tennessee-felt-in-neighboring-states",
+     "kind": "Legacy"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "IRGC Navy claim that two tankers struck naval mines in the Strait of Hormuz under U.S. air cover (1/5)",
+  "Kataib Hezbollah claim that it hit a U.S. base in Kuwait (1/5)",
+  "Houthi claim of strikes on two Riyadh power stations (1/5)",
+  "Gaza Health Ministry tallies, including at least 81 killed since Dec. 10 and 1,820 since the October 2025 ceasefire (1/5)",
+  "Single-account report via @OSINT613 that the IDF rushed reinforcements to southern Syria after suspected gunfire at an outpost; no second source",
+  "A photo circulating as Bilal Abu Issa was identified by @OSINT613, citing Hezbollah-affiliated media, as a different man",
+  "Speculation that the Dec. 12 Serbian munitions-plant blasts were Russian sabotage; Moscow denies it and no evidence has been made public",
+  "Chadian army claim of 200 Boko Haram fighters killed; no independent confirmation"
+ ],
+ "splits": [
+  {
+   "topic": "Israeli protests",
+   "detail": "Israeli centrist and international outlets stress the rioting and the anti-Arab chants, while right-leaning coverage frames the rallies as legitimate opposition to the new government and questions Eisenkot's incitement warnings."
+  },
+  {
+   "topic": "Cuba",
+   "detail": "Some coverage reads the ship's movement as preparation for imminent action, while others note Southern Command's announced training schedule and focus on the constitutional objections."
+  },
+  {
+   "topic": "Gaza casualties",
+   "detail": "Wire reports relay Gaza Health Ministry tallies, while Israeli sources describe those targeted as militants crossing the 'yellow line' or as senior Hamas operatives."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "The Times of Israel (Tel Aviv riot)",
+   "url": "https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/",
+   "kind": "Independent"
+  },
+  {
+   "label": "Navy Times (Cuba ship)",
+   "url": "https://www.navytimes.com/news/your-navy/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+   "kind": "Independent"
+  },
+  {
+   "label": "CBS News (Cuba war powers)",
+   "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Chicago Tribune (Gaza)",
+   "url": "https://www.chicagotribune.com/2026/12/26/december-26-mideast-news/",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Intel Mapper (relaying @OSINT613)",
+   "url": "https://intelmapper.com/e/x_2136959158222004379.html",
+   "kind": "OSINT"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ],
+ "articleUrl": "https://x.com/pleasegeaux/article/2137164206034309391"
+}
