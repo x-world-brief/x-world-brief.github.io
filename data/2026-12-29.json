@@ -1,0 +1,367 @@
+{
+ "date": "Tue Dec 29, 2026",
+ "tagline": "A daily summary of the most significant world, defense, U.S., market, and technology developments, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "",
+ "items": [
+  {
+   "id": "cuba-suspends-relations",
+   "category": "World",
+   "headline": "Cuba suspends diplomatic relations with the U.S., expels its diplomats and halts deportation flights",
+   "short": "Cuba suspends ties with the U.S. after Havana strike",
+   "oneLiner": "Foreign Minister Bruno Rodríguez Parrilla said Monday that Cuba is suspending diplomatic relations with Washington, will expel U.S. diplomats and will stop accepting deportation flights, following the U.S. strike on a Havana shipyard.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "B",
+   "sourceGradeNote": "On-record press conference by Cuba's foreign minister, reported by multiple outlets.",
+   "whatHappened": "At a press conference in Havana on Monday, Dec. 28, Foreign Minister Bruno Rodríguez Parrilla, in military dress, announced that Cuba is suspending diplomatic relations with the United States, expelling U.S. diplomats and halting all cooperation on deportations, including accepting deportation flights of Cuban nationals. He denied that Cuba was developing weapons to attack the United States while asserting a right to defensive weapons. President Miguel Díaz-Canel, also in uniform, addressed the country on state television and joined a march in Havana protesting the strikes, saying Cuba \"will never attack the United States\" but will not renounce its right to self-defense. No Cuban military retaliation had been reported as of Tuesday morning. Fox News, citing U.S. officials, reported that American diplomats may have 72 to 96 hours to close the embassy and depart; that timeline has not been publicly confirmed by the State Department.",
+   "whyRating": "The suspension of relations, expulsion of diplomats and halt to deportation cooperation were announced on the record by Cuba's foreign minister and reported by several independent outlets. The 72-to-96-hour departure window rests on anonymous officials via one outlet, so it is attributed rather than stated as fact.",
+   "assessment": "The break removes the main diplomatic channel at a moment of military tension, and the end of deportation cooperation reverses a long-standing arrangement. Watch how and when U.S. personnel leave Havana, whether a protecting power is named to handle each side's interests, and whether Cuba's restraint holds.",
+   "sources": [
+    {
+     "label": "POLITICO: Cuba suspends diplomatic relations with the US",
+     "url": "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: Díaz-Canel address on state television",
+     "url": "https://x.com/Osint613/status/2137628605262024867",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Al Jazeera: Cuba cuts diplomatic ties with US after attack",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "us-cuba-posture",
+   "category": "Defense",
+   "headline": "Trump calls the Havana strike \"Phase One\" as U.S. strike aircraft remain on station near Cuba",
+   "short": "Trump: Cuba strike is \"Phase One\"; jets on standby",
+   "oneLiner": "President Trump said Monday that \"Phase One starts now, but it's not the end,\" while Joint Chiefs Chairman Gen. Dan Caine said A-10 and F-15E aircraft were orbiting near Cuba, ready to strike if ordered, and urged Cuba's military not to escalate.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "A",
+   "sourceGradeNote": "On-camera remarks by the President and the Joint Chiefs chairman.",
+   "whatHappened": "Speaking to reporters on Monday, Dec. 28, President Trump said the U.S. \"military objective has been accomplished\" but that \"Phase One starts now, but it's not the end,\" adding that \"we may go all the way\" and that no deadline had been set. He said any Cuban retaliation would be met with \"a force like they've never seen\" and declined to say which countries supplied the weapons, saying only that the U.S. has intelligence on it. Gen. Dan Caine said the operation's objectives were to reduce the threat to U.S. personnel in Cuba and at Guantánamo Bay and to destroy Cuba's unmanned-systems stockpiles, that A-10 and F-15E strike aircraft and \"other assets\" were orbiting near Cuba and ready to strike if ordered, and urged the Cuban military not to escalate. Caine told CBS News the strike was conducted at night, on a weekend and in poor weather to reduce civilian exposure.",
+   "whyRating": "The quotations come from on-camera remarks, relayed here via OSINT613 posts and consistent with network coverage. Held at 4 rather than 5 because the underlying claims about Cuba's weapons stockpile and foreign suppliers remain unverified by public evidence.",
+   "assessment": "Washington's language leaves open further action while signalling that the immediate objective is met. Key indicators are the posture of U.S. aircraft near Cuba, any evacuation of the Havana embassy, and whether the administration releases evidence on the drone program and its suppliers.",
+   "sources": [
+    {
+     "label": "OSINT613: Gen. Caine on aircraft orbiting near Cuba",
+     "url": "https://x.com/Osint613/status/2137576912981471263",
+     "kind": "OSINT"
+    },
+    {
+     "label": "OSINT613: Trump, \"Phase One starts now\"",
+     "url": "https://x.com/Osint613/status/2137581308167762230",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Security Council Report: background on the strike",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "unsc-cuba-meeting",
+   "category": "World",
+   "headline": "UN Security Council holds an emergency briefing on the U.S. strike in Cuba; allies voice reservations",
+   "short": "UN Security Council meets on the Cuba strike",
+   "oneLiner": "The Security Council meets Tuesday morning at the request of Cuba, China and Russia; the EU's foreign-policy chief and Mexico's president criticised the strike, and Britain's foreign secretary said London had seen no legal justification for it.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Security Council Report tracks the Council's programme closely; the UN letter number is a primary record.",
+   "whatHappened": "According to Security Council Report, the Council will hold an open briefing on the morning of Dec. 29 under \"Threats to international peace and security,\" after Cuba requested an emergency meeting in a Dec. 28 letter (S/2026/1040) and China and Russia made their own requests. Secretary-General António Guterres is expected to open, and Cuba, Brazil, Iran, Mexico and Zimbabwe are expected to take part under rule 37. Cuba's UN envoy said Havana has never planned an attack on the United States. EU High Representative Kaja Kallas said further escalation must be avoided and that the use of force raises serious legal questions; Mexican President Claudia Sheinbaum said Mexico rejects the attack. Britain's Foreign Secretary was quoted as saying London had received no advance notice and had seen no evidence justifying the action under international law.",
+   "whyRating": "The meeting and its requests are documented by Security Council Report and a numbered UN letter. The allied statements are relayed via OSINT613 and wire coverage; the British remarks rest on a single relay so far, which holds the story at 4.",
+   "assessment": "A resolution condemning the strike would face a U.S. veto, so the session's significance lies in which governments speak against Washington and how firmly. The British, EU and Mexican positions indicate the strike has little explicit allied backing.",
+   "sources": [
+    {
+     "label": "Security Council Report: Emergency Meeting on US Military Strike in Cuba",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
+     "kind": "Independent"
+    },
+    {
+     "label": "UN Secretary-General: press encounter on Cuba",
+     "url": "https://www.un.org/sg/en/content/sg/press-events/2026-12-28/secretary-generals-press-encounter-cuba",
+     "kind": "Primary"
+    },
+    {
+     "label": "OSINT613: UK says it saw no legal justification",
+     "url": "https://x.com/Osint613/status/2137840904664908033",
+     "kind": "OSINT"
+    },
+    {
+     "label": "OSINT613: Kallas on Cuba",
+     "url": "https://x.com/Osint613/status/2137590571611099563",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "cuba-war-powers",
+   "category": "US",
+   "headline": "House Democrats move to force a war-powers vote on Cuba as leaders seek briefings",
+   "short": "Democrats push Cuba war-powers resolution",
+   "oneLiner": "House Democratic Leader Hakeem Jeffries said Democrats will advance a war-powers resolution to halt hostilities against Cuba, while Speaker Mike Johnson asked the administration to brief all members and Secretary of State Rubio briefed the \"Gang of Eight.\"",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "The lead claim is Jeffries' own public statement.",
+   "whatHappened": "In a post on Dec. 28, Jeffries wrote that there is \"no evidence that Cuba posed an imminent threat\" and that House Democrats \"will immediately advance a war powers resolution to cease all military hostilities.\" POLITICO reported that the House action is expected next week. Speaker Johnson asked the administration to provide a full briefing for all members, and Rubio held a call with the bipartisan congressional leaders and intelligence committee heads known as the Gang of Eight. Sen. Chris Coons said that if the threat had been imminent he would have expected the embassy in Havana to be evacuated; the AP reported Coons as saying Rubio agreed to testify in January.",
+   "whyRating": "Jeffries' intent is on the record in his own post, and the briefing requests were reported by multiple outlets. Timing of the vote is attributed to POLITICO.",
+   "assessment": "With the new Congress seated Jan. 3, the resolution is a test of how many Republicans will question the strike's legal basis; a veto would likely follow passage. Watch the briefing's content and whether the administration cites self-defense or another authority.",
+   "sources": [
+    {
+     "label": "Rep. Hakeem Jeffries on X",
+     "url": "https://x.com/RepJeffries/status/2137631723227857311",
+     "kind": "Primary"
+    },
+    {
+     "label": "POLITICO: Jeffries announces Cuba war powers action",
+     "url": "https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822",
+     "kind": "Independent"
+    },
+    {
+     "label": "AP via ABC News: Democrats vow to restrain Trump on Cuba",
+     "url": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "finland-missile-putin",
+   "category": "Defense",
+   "headline": "Putin tells Finland's president that a Russian missile entered Finnish airspace by malfunction",
+   "short": "Putin admits Russian missile entered Finland",
+   "oneLiner": "In a call he initiated Monday, Vladimir Putin acknowledged to Alexander Stubb that the cruise missile Finland's Air Force shot down over North Ostrobothnia on Dec. 23 was Russian, attributing the incursion to a technical malfunction.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Official press release of the Office of the President of Finland.",
+   "whatHappened": "The Office of the President of Finland said Stubb spoke by telephone with Putin on Dec. 28, at Putin's initiative, about the Russian cruise missile that crossed Finland's eastern border and was shot down by the Finnish Air Force in North Ostrobothnia on Wednesday, Dec. 23. Putin acknowledged that it was a Russian missile that entered Finnish airspace \"due to a technical malfunction.\" Stubb demanded a full account and cooperation from Russian authorities, said Finland will continue its investigation, and said further measures will be decided nationally and with EU and NATO allies. Finland informed key allies of the call in advance. Putin separately said Russian forces had been ordered to shoot the missile down but did not have time to act.",
+   "whyRating": "Rated on the Finnish presidency's own record of the call. That a missile entered and was downed is confirmed; the malfunction explanation is Putin's claim and is attributed, not stated as fact.",
+   "assessment": "An acknowledged Russian missile over NATO territory is a rare admission and a test of allied procedure. Analysts have questioned the malfunction account; watch Finland's investigation findings and any NATO consultations.",
+   "sources": [
+    {
+     "label": "Office of the President of Finland: Stubb–Putin call",
+     "url": "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/",
+     "kind": "Primary"
+    },
+    {
+     "label": "Yle: Putin tells Stubb missile entered Finland due to technical fault",
+     "url": "https://yle.fi/a/74-20264274",
+     "kind": "Independent"
+    },
+    {
+     "label": "AP: Putin says missile unintentionally crossed into Finland",
+     "url": "https://apnews.com/article/russia-finland-putin-missile-0a3806f570d0c4b0e739ba77d751c082",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-russia-pow-swap",
+   "category": "World",
+   "headline": "Ukraine and Russia agree a 700-prisoner exchange before the New Year",
+   "short": "700 Ukrainian POWs due home in Dec. 30 swap",
+   "oneLiner": "Ukrainian negotiator David Arakhamia said 700 Ukrainian prisoners of war will return on Wednesday, Dec. 30, completing a 1,702-for-1,702 exchange agreed in Abu Dhabi; a Kremlin aide described swaps of 700 each on Dec. 30 and 31.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "Named Ukrainian negotiator, corroborated by a Kremlin aide; Kyiv Post and Ukrinform have solid track records.",
+   "whatHappened": "Arakhamia, head of the Servant of the People faction and a member of Kyiv's negotiating team, announced on Dec. 28 that both sides had agreed lists for an exchange on Dec. 30, bringing 700 Ukrainian service members home. Kyiv Post reported that the swap would complete the 1,702-for-1,702 exchange agreed in principle in Abu Dhabi and finalised on Dec. 11, after 1,002 Ukrainians returned on Dec. 15–16. A Kremlin aide separately said the two sides would exchange 700 prisoners each on Dec. 30 and 31. Separately, officials reported Russian strikes killing four people and cutting power in Kyiv on Dec. 28, and President Zelenskyy said intelligence indicates a new large-scale strike this week.",
+   "whyRating": "Both governments have publicly announced the exchange, but it has not yet taken place and the two sides give slightly different dates, so it is rated Strong rather than Confirmed.",
+   "assessment": "Exchanges have continued alongside heavy strikes and stalled talks over a durable ceasefire. Watch whether the swap proceeds on schedule and whether planned holiday pauses hold.",
+   "sources": [
+    {
+     "label": "Kyiv Post: 700 Ukrainian POWs to return home on Dec. 30",
+     "url": "https://www.kyivpost.com/post/94121",
+     "kind": "Independent"
+    },
+    {
+     "label": "Ukrinform: POW swap set for December 30",
+     "url": "https://www.ukrinform.net/rubric-society/4199667-ukrainerussia-pow-swap-set-for-december-30-700-defenders-to-return-home-arakhamia.html",
+     "kind": "Primary"
+    },
+    {
+     "label": "Ukrainska Pravda: another 700 prisoners home",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069775/",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "mozambique-chapel-attack",
+   "category": "World",
+   "headline": "Gunmen kill at least 34 in an attack on a chapel in northern Mozambique, a Catholic charity says",
+   "short": "Mozambique chapel attack kills at least 34",
+   "oneLiner": "A Catholic charity said at least 34 people were killed when gunmen attacked a chapel community at Manlias in Mozambique's Niassa province; local clergy described a jihadist attack.",
+   "veracity": 3,
+   "label": "Likely",
+   "sourceGrade": "C",
+   "sourceGradeNote": "Church sources with local access; the toll is not independently confirmed.",
+   "whatHappened": "Reuters reported on Dec. 29 that a Catholic charity put the death toll at at least 34 after gunmen attacked a church in Mozambique. Infovaticana, citing the parish priest of Nipepe and the bishop of Lichinga, described a jihadist attack on the chapel at Manlias. Islamist insurgents have operated in northern Mozambique since 2017, chiefly in Cabo Delgado, with attacks spreading into Niassa. No group had claimed responsibility in the sources reviewed, and Mozambican authorities had not published a toll.",
+   "whyRating": "The attack is described by local clergy and a church charity, and reported by a wire service, but the toll rests on church sources without official or independent confirmation, so it is held at Likely.",
+   "assessment": "The location suggests continued insurgent movement beyond Cabo Delgado. Watch for an official toll, any claim by the Islamic State affiliate, and the security response in Niassa.",
+   "sources": [
+    {
+     "label": "Reuters: Gunmen kill at least 34 in Mozambique church attack",
+     "url": "https://www.reuters.com/world/africa/gunmen-kill-least-34-people-mozambique-church-attack-catholic-charity-says-2026-12-29/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Infovaticana: Nipepe priest and Lichinga bishop on the Manlias attack",
+     "url": "https://infovaticana.com/en/2026/12/26/the-parish-priest-of-nipepe-and-the-bishop-of-lichinga-recount-the-jihadist-attack-on-the-chapel-of-manlias-in-mozambique/",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "markets-cuba-asia-rebound",
+   "category": "Markets",
+   "headline": "Asian shares rebound as Cuba refrains from retaliation, after a modest U.S. decline",
+   "short": "Asia rebounds as Cuba holds fire",
+   "oneLiner": "The S&P 500 fell 0.16% to 7,418.97 on Monday; on Tuesday Taiwan's Taiex closed up 2.4%, South Korea's Kospi 1.9% and Japan's Nikkei 1.4% as investors looked past the Cuba strike.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Index closing levels are published market data.",
+   "whatHappened": "On Monday, Dec. 28, the S&P 500 fell 0.16% to 7,418.97, the Dow 0.11% to 50,481.92 and the Nasdaq Composite 0.38% to 25,090.63; the Nasdaq had been down more steeply earlier in the session. On Tuesday, Taiwan's Taiex closed up 2.4%, the Kospi 1.9% and the Nikkei 225 1.4%, and Hong Kong's Hang Seng traded higher; India's Sensex was down 0.7% in early trade. Iran's Foreign Ministry said on Monday it would not negotiate with the United States unless sanctions are lifted and the U.S. naval blockade ends, keeping Gulf supply risk in focus.",
+   "whyRating": "Closing figures are exchange data reported consistently by several market sources.",
+   "assessment": "Markets treated the Cuba strike as contained once Havana did not retaliate. The larger energy risk remains the U.S.–Iran standoff over the Strait of Hormuz; Fed meeting minutes due Wednesday are the next scheduled catalyst.",
+   "sources": [
+    {
+     "label": "Portfolio Terminal: Dec. 28 stock market close",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/december-28-2026",
+     "kind": "Independent"
+    },
+    {
+     "label": "Al Jazeera: Asia's stock markets climb",
+     "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Reuters via Miami Herald: Iran sets conditions for talks",
+     "url": "https://www.miamiherald.com/news/nation-world/world/article318771117.html",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "cuba-flights-halted",
+   "category": "Aviation",
+   "headline": "American Airlines halts Cuba flights through New Year's Day; Miami reports disruption",
+   "short": "American halts Cuba flights through Jan. 1",
+   "oneLiner": "After the FAA closed Cuban airspace to U.S. operators, American Airlines, the largest U.S. carrier on Cuba routes, cancelled flights to and from the island through Jan. 1, and Miami International Airport warned of Caribbean delays.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "CNBC's airline reporting, consistent with airline and airport notices.",
+   "whatHappened": "CNBC reported that American Airlines cancelled its Cuba flights through Jan. 1 after the Federal Aviation Administration (FAA) closed Cuban airspace to U.S. airlines and operators on Dec. 28, and that some flights in the region were rerouted. Miami International Airport reported baggage delays and longer rebooking waits and said Caribbean flights may be delayed, rescheduled or cancelled. Canada advised its citizens to avoid all travel to Cuba, and Germany issued a travel warning.",
+   "whyRating": "Cancellations and the airport's advisory are reported by a reliable aviation correspondent and consistent with official notices; the European regulator's guidance reported elsewhere was not independently checked and is omitted.",
+   "assessment": "Cuban airspace sits astride major routes between North America and the Caribbean and South America, so a prolonged closure lengthens flights and strains Miami operations. Watch for FAA extensions and whether other carriers follow American's timeline.",
+   "sources": [
+    {
+     "label": "CNBC: American Airlines pauses Cuba flights",
+     "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: Canada urges citizens to avoid Cuba",
+     "url": "https://x.com/Osint613/status/2137699520926646506",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "pentagon-delists-cxmt",
+   "category": "Tech",
+   "headline": "Pentagon removes Chinese memory maker CXMT from its list of Chinese military companies",
+   "short": "Pentagon delists Chinese chipmaker CXMT",
+   "oneLiner": "A Federal Register notice filed Dec. 28 removes ChangXin Memory Technologies (CXMT) from the Section 1260H list, citing an August appeals-court ruling, without prejudice to relisting.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Federal Register notice, a primary government record.",
+   "whatHappened": "The Deputy Secretary of Defense determined that CXMT should be removed from the Section 1260H list of \"Chinese military companies\" published June 10, 2026, in compliance with the Aug. 18, 2026, decision of the U.S. Court of Appeals for the D.C. Circuit in Hesai Technology Co. v. Department of Defense. The notice, dated Dec. 23, was filed Dec. 28 for publication Dec. 29 and states that the delisting is without prejudice to relisting on other grounds.",
+   "whyRating": "Primary federal record.",
+   "assessment": "The delisting comes as an AI chip export-control bill is set to become law without the President's signature, showing that courts as well as Congress are shaping China technology policy. Watch whether the department relists CXMT on new grounds.",
+   "sources": [
+    {
+     "label": "Federal Register public inspection: CXMT delisting notice",
+     "url": "https://www.federalregister.gov/public-inspection/raw_text/202/626/493.txt",
+     "kind": "Primary"
+    },
+    {
+     "label": "Reuters: US removes CXMT from Pentagon list",
+     "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "kilauea-episode-59",
+   "category": "Tech",
+   "headline": "Kīlauea's 59th eruptive episode sets a record effusion rate for the current sequence",
+   "short": "Kīlauea episode 59 sets effusion record",
+   "oneLiner": "The U.S. Geological Survey said episode 59 of Kīlauea's summit eruption on Monday produced 650-foot lava fountains and a peak effusion rate near 1,600 cubic meters per second, the highest of the ongoing sequence.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "USGS Hawaiian Volcano Observatory daily update.",
+   "whatHappened": "The Hawaiian Volcano Observatory reported that episode 59 occurred between 6:15 and 8:15 a.m. HST on Dec. 28, with only the southwest vent fountaining, reaching a maximum of 650 feet (200 meters) at about 7:45 a.m. The peak effusion rate was nearly 1,600 cubic meters (2,000 cubic yards) per second, the highest recorded in the sequence. The eruption is paused, the next episode is expected in the coming weeks, and no unusual activity was noted outside the summit region. The alert level is Advisory and the aviation color code Yellow.",
+   "whyRating": "Primary observatory record.",
+   "assessment": "Episodic fountaining has continued for many months while confined to the summit within Hawaiʻi Volcanoes National Park. The record effusion rate is a data point for volcanologists rather than a sign of wider hazard; watch the aviation color code during future episodes.",
+   "sources": [
+    {
+     "label": "USGS: Kīlauea volcano updates",
+     "url": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates",
+     "kind": "Primary"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "Houthi-run Saba and Houthi media claim Saudi strikes on Yemen's Mocha coast killed 15, later 26, including workers and rescuers; Reuters could not verify and Saudi Arabia did not comment (1/5).",
+  "Cuba's Foreign Ministry told The Telegraph that Raúl Castro instructed his family to kill him rather than allow his capture by U.S. forces; not independently verified.",
+  "Residents reported possible drones over Sagua la Grande, Cuba, overnight; origin and purpose unconfirmed.",
+  "An Iraqi source told Asharq Al-Awsat that Prime Minister Ali al-Zaidi ordered the arrest of most of Kataib Hezbollah's Shura Council after the militia claimed attacks on Kuwait; single-source.",
+  "U.S. claims about which countries supplied Cuba's drones and missiles have not been backed by public evidence."
+ ],
+ "splits": [
+  {
+   "topic": "Legal basis for the Cuba strike",
+   "detail": "The administration and supportive outlets frame the strike as pre-emptive self-defense against an offensive drone program; Cuba, Mexico, the EU and Britain's foreign secretary say no public evidence has established an imminent threat or legal justification."
+  },
+  {
+   "topic": "Missile over Finland",
+   "detail": "Russian and some sympathetic coverage accept Putin's malfunction explanation; Finnish officials and several analysts treat it as unproven pending Finland's investigation."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "Security Council Report",
+   "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
+   "kind": "Independent"
+  },
+  {
+   "label": "CNN: analysts less sure of Putin's missile account",
+   "url": "https://www.cnn.com/2026/12/29/europe/putin-finland-missile-response-intl",
+   "kind": "Legacy"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ]
+}
