@@ -1,0 +1,446 @@
+{
+ "date": "Wed Dec 30, 2026",
+ "tagline": "A daily summary of the most significant world, defense, U.S., market, and technology developments, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "",
+ "items": [
+  {
+   "id": "us-cuba-terms",
+   "category": "World",
+   "headline": "Trump says Rubio is delivering U.S. terms to Cuba; Havana denies that any talks are under way",
+   "short": "Trump cites Cuba talks; Havana denies them",
+   "oneLiner": "President Trump said Secretary of State Marco Rubio has been \"dispatched to deliver our terms\" to Cuba and speaks with Cuban officials daily; Cuban officials deny that any talks are taking place, ABC News reported.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "On-record presidential and secretarial remarks; the Cuban denial reaches us through one outlet.",
+   "whatHappened": "Speaking on Tuesday, Dec. 29, at Mar-a-Lago, where he hosted Latin American leaders, President Trump said Rubio \"has been dispatched to deliver our terms\" and has been \"speaking to them on a daily basis, an hourly basis,\" describing \"extremely good talks\" and adding, \"We're going to have a free Cuba.\" Rubio said that \"the people of Cuba deserve ... the ability to determine who leads them,\" and that \"we don't want dominion.\" Trump repeated that the Havana naval shipyard struck on Monday, Dec. 28, held \"very powerful\" weapons and said some of the technology \"could have been Iran.\" Cuban officials have said one person was injured in the strike. The New York Times and CNN, citing unnamed sources, reported that Rubio spoke on Monday with Raúl Guillermo Rodríguez Castro, grandson of Raúl Castro; Bloomberg reported that he warned of further strikes if Havana does not cooperate.",
+   "whyRating": "Trump's and Rubio's remarks are on the record and were reported by AFP, CNN and others. Cuba's denial of talks is attributed to ABC News, relayed by OSINT613, and we could not locate a primary Cuban statement, so the story is held at 4/5. Accounts of Rubio's call with Raúl Castro's grandson and of a warning of further strikes rest on unnamed sources and are attributed rather than stated as fact.",
+   "assessment": "Washington is pairing military pressure with a declared political aim of democratic change, but whether a negotiating channel exists is itself disputed. Watch for any Cuban acknowledgment of contacts, disclosure of the U.S. terms, and whether the further strikes implied by the administration's \"Phase One\" language follow.",
+   "sources": [
+    {
+     "label": "AFP: Trump hails 'extremely good' Cuba talks as world warns against more strikes",
+     "url": "https://www.afp.com/en/trump-hails-extremely-good-cuba-talks-world-warns-against-more-strikes",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: Trump on Rubio delivering terms; Cuba denies talks (citing ABC News)",
+     "url": "https://x.com/OSINT613/status/2138221165034512867",
+     "kind": "OSINT"
+    },
+    {
+     "label": "CNN: Live updates on U.S.-Cuba fallout",
+     "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "shield-americas-cuba",
+   "category": "World",
+   "headline": "Regional leaders sign a Cuba declaration at Mar-a-Lago that stops short of endorsing the U.S. strikes",
+   "short": "Regional leaders sign Cuba declaration at Mar-a-Lago",
+   "oneLiner": "President Trump and Shield of the Americas leaders signed a joint declaration citing reported Cuban drone and missile development that, CNN reported, stops short of backing the strikes; Pope Leo urged \"sincere and constructive dialogue.\"",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "White House announcement and on-record papal remarks; the full declaration text was not available to us.",
+   "whatHappened": "After a summit at Mar-a-Lago on Tuesday, the White House announced on X that President Trump had signed a joint declaration on Cuba with Shield of the Americas leaders, among them Argentina's President Javier Milei, El Salvador's President Nayib Bukele and Trinidad and Tobago's Prime Minister Kamla Persad-Bissessar. The declaration cites reported Cuban drone and missile development and calls on the Cuban government to refrain from violence against its own people. On Wednesday, Pope Leo told an audience at the Vatican that it is \"more urgent than ever\" for U.S. and Cuban authorities \"to engage in sincere and constructive dialogue.\" CNN reported that the United Kingdom, France, Germany and Mexico have condemned the strike or questioned its legality under international law, and UN Secretary-General António Guterres urged \"maximum restraint\" at Monday's Security Council meeting.",
+   "whyRating": "The signing is recorded in a White House post and reported by CNN, ANI and OSINT613, and the Pope's and Secretary-General's remarks were public. We could not read the declaration's full text, so the description that it stops short of endorsing the strikes is CNN's reading and is attributed. Rated 4/5.",
+   "assessment": "The declaration gives Washington regional political support without a military endorsement, and its language on Cuban weapons echoes U.S. claims for which no public evidence has been released. European criticism and the Vatican's appeal raise the diplomatic cost; watch whether other governments sign on or distance themselves.",
+   "sources": [
+    {
+     "label": "ANI: Trump and Shield of the Americas leaders sign joint declaration on Cuba",
+     "url": "https://www.aninews.in/news/world/us/trump-and-shield-of-the-americas-leaders-sign-joint-declaration-on-cuba-citing-drone-and-missile-concerns20261230135014/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: Summary of the joint declaration",
+     "url": "https://x.com/OSINT613/status/2138162264624550364",
+     "kind": "OSINT"
+    },
+    {
+     "label": "CNN: Pope Leo calls for urgent U.S.-Cuba dialogue (live updates)",
+     "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "fujairah-carrier-iran-navy",
+   "category": "Defense",
+   "headline": "Projectile strikes a vehicle carrier off Fujairah as Iran says its navy will widen operations against the U.S. blockade",
+   "short": "Carrier hit off Fujairah; Iran widens naval patrols",
+   "oneLiner": "UKMTO reported that a vehicle carrier caught fire after an unidentified projectile struck it 5 nautical miles east of Fujairah on Wednesday; the same morning, Iran's army said its navy would extend operations to the Gulf of Oman and northern Indian Ocean.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Official maritime security warning; it relays a third-party report.",
+   "whatHappened": "UK Maritime Trade Operations (UKMTO), the Royal Navy's maritime security reporting centre, said in Warning 281 that a vehicle carrier caught fire after being struck by an unknown projectile about 5 nautical miles east of Fujairah, United Arab Emirates, at 0700 UTC on Dec. 30. The report came from a third party, and local authorities are investigating. No one has claimed responsibility. Later that morning, an Iranian army spokesperson said that, \"to counter the United States' illegal naval blockade,\" the navy's surveillance and control operations would expand from the eastern Strait of Hormuz to the Gulf of Oman and the northern Indian Ocean. The U.S. naval blockade of Iranian ports, in place since April, continues; President Trump said on Monday that the United States has \"total control\" of the strait.",
+   "hostileClaims": [
+    {
+     "source": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy, via the Tasnim news agency",
+     "claim": "Three oil tankers struck naval mines in and near the Strait of Hormuz on Dec. 29, causing explosions and intense fires, while under the \"aerial cover of U.S. military fighter jets.\"",
+     "note": "The vessels were not named, and neither UKMTO nor any independent party has confirmed mine strikes or the circumstances described. These sources have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "The incident is a UKMTO warning, carried by Reuters and maritime trackers; UKMTO says it was reported by a third party, and the vessel, damage and source of the projectile have not been independently confirmed, so the story is 4/5. Iran's statement is reported as a record of what its army said, not as evidence of capability, and no link between Iran and the projectile has been established. The IRGC mine claim is singled out at 1/5.",
+   "assessment": "The strike continues a pattern of projectile attacks near Fujairah, including one about 9 nautical miles offshore on Dec. 5 that injured several crew. A declared widening of Iranian naval operations raises the risk to traffic outside the strait itself. Watch for attribution, any U.S. response, and changes to insurance and routing for Gulf of Oman transits.",
+   "sources": [
+    {
+     "label": "Reuters: Projectile hits vehicle carrier in Gulf of Oman, UKMTO says",
+     "url": "https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "DEFCON Level: UKMTO Warning 281 summary",
+     "url": "https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: UKMTO report off Fujairah",
+     "url": "https://x.com/OSINT613/status/2138195760730759196",
+     "kind": "OSINT"
+    },
+    {
+     "label": "OSINT613: Iranian army statement on naval operations",
+     "url": "https://x.com/OSINT613/status/2138208741476434201",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-blackout-truce",
+   "category": "World",
+   "headline": "Russian strikes and a grid failure black out Ukrainian cities and trap 223 miners hours before a New Year truce",
+   "short": "Blackout traps 223 miners before New Year truce",
+   "oneLiner": "Kryvyi Rih's military administration said 223 miners were trapped underground when Russian strikes on the energy system blacked out the city; 146 remained below ground on Wednesday morning, before a 48-hour truce due at 23:01 Kyiv time.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "Named Ukrainian officials and a grid operator, reported by several outlets.",
+   "whatHappened": "Oleksandr Vilkul, head of Kryvyi Rih's military administration, said on Telegram that Russian strikes on Ukraine's energy system had left the city in a complete blackout and trapped 223 miners underground; by Wednesday morning 146 remained and the evacuation was continuing, with no injuries reported. A regional grid operator, Kropyvnytskyi Electric Networks, reported a system-wide failure of Ukraine's unified energy system at 02:55, and outages were reported in Kyiv, Kharkiv and Odesa. The second of three U.S.-brokered 48-hour holiday ceasefires is due to run from 23:01 Kyiv time on Dec. 30 to 23:01 on Jan. 1. Russia's chief negotiator, Vladimir Medinsky, said the sides would exchange 1,400 prisoners of war on Dec. 30 and 31, 700 from each side, completing a larger exchange.",
+   "whyRating": "The miner figures and blackout come from named Ukrainian officials and a grid operator, reported by Euronews, Le Monde and OSINT613. Ukrainian officials attribute the nationwide failure to Russian strikes, but its technical cause has not been detailed, so the story is 4/5. The prisoner figures were announced by Russia and match Ukrainian statements on Dec. 28.",
+   "assessment": "The strikes came in the final hours before a ceasefire window, testing whether the holiday truces hold. Watch the rescue of the remaining miners, the pace of grid restoration, observance of the 48-hour pause, and completion of the exchange.",
+   "sources": [
+    {
+     "label": "Euronews: Ukrainian miners trapped underground by blackout in Kryvyi Rih",
+     "url": "https://www.euronews.com/2026/12/30/ukrainian-miners-trapped-underground-by-blackout-in-kryvyi-rih-rescue-ongoing",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: 146 miners remain trapped in Kryvyi Rih",
+     "url": "https://x.com/OSINT613/status/2138197338111778979",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Kyiv Post: Russian Defense Ministry confirms holiday ceasefires",
+     "url": "https://www.kyivpost.com/post/92962",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters: Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31",
+     "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "jazan-tanker-houthis",
+   "category": "World",
+   "headline": "Tanker struck at Saudi Aramco's Jazan refinery as Houthi and Saudi exchanges intensify",
+   "short": "Tanker struck at Saudi refinery in Jazan",
+   "oneLiner": "UKMTO said an unidentified projectile struck a tanker at Saudi Aramco's Jazan refinery before dawn on Wednesday, with the crew safe and no environmental impact, as Saudi civil defence briefly issued a danger alert for the region.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Official maritime security warning, corroborated by a Saudi civil defence alert.",
+   "whatHappened": "UKMTO reported that a tanker at the Jazan refinery in south-western Saudi Arabia was hit by an unknown projectile early on Dec. 30; the crew were reported safe and no environmental impact was reported. Saudi civil defence issued a danger alert for the Jazan region and lifted it minutes later, Reuters reported. The Houthis and Saudi Arabia, which backs Yemen's internationally recognised government, have been exchanging near-daily strikes, including a strike on the Houthi-held Red Sea port of Mocha on Dec. 28. Oil prices fell more than 1% on Wednesday despite the attacks.",
+   "hostileClaims": [
+    {
+     "source": "Yemen's Houthi movement (military spokesman)",
+     "claim": "The Houthis claim to have attacked energy storage facilities at Jazan and Najran in south-western Saudi Arabia.",
+     "note": "Saudi authorities have not confirmed damage at either site, and the UKMTO report concerns a tanker, not storage facilities. These sources have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    },
+    {
+     "source": "Yemen's Houthi-run health ministry and Saba news agency",
+     "claim": "A Saudi airstrike on Mocha killed 28 people, including workers at the targeted site.",
+     "note": "Saba initially reported at least 15 deaths and some later reports cite 37; no independent party has verified the toll. These sources have a consistent record of false or inaccurate reporting, so the claim is reported for context only and is unverified."
+    }
+   ],
+   "whyRating": "The tanker strike is a UKMTO report carried by Reuters and The National, and the Saudi alert is on the record; the tanker's identity and the projectile's origin are unconfirmed, so the story is 4/5. Houthi claims of strikes on storage sites and of the Mocha death toll are singled out at 1/5.",
+   "assessment": "Strikes on Saudi energy sites and Red Sea ports would widen the Yemen conflict beyond its recent tit-for-tat pattern, yet oil markets are so far discounting the risk. Watch for Saudi confirmation of any damage, coalition responses, and threats to Red Sea shipping lanes.",
+   "sources": [
+    {
+     "label": "Reuters: Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
+     "url": "https://www.reuters.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-jazan-after-houthi-threats-2026-12-30/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "The National: Tanker at Aramco refinery struck by projectile, UKMTO says",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: UKMTO report of tanker struck near Jizan",
+     "url": "https://x.com/OSINT613/status/2138119092670279763",
+     "kind": "OSINT"
+    },
+    {
+     "label": "Al-Monitor: Yemen's Houthis say Saudi airstrike kills 28 in Mocha",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-airstrike-kills-28-mocha",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "turkey-s400-removed",
+   "category": "Defense",
+   "headline": "Turkey says its Russian S-400 air defence systems have left the country, easing a key obstacle to F-35s",
+   "short": "Turkey says its S-400s have left the country",
+   "oneLiner": "Turkey's Defense Ministry announced on Wednesday that its Russian-made S-400 air defence systems have been removed from Turkish territory, a step that could clear a major obstacle to Ankara's return to the F-35 program.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "B",
+   "sourceGradeNote": "On-record ministry announcement, reported by AP, Reuters and dpa.",
+   "whatHappened": "Turkey's Defense Ministry said on Dec. 30 that the S-400 systems have left Turkish territory and that it would provide further information; it did not say where they went. Türkiye Today reported that Ankara notified Washington in writing. Turkey's acquisition of the S-400, delivered in 2019, led the United States to remove it from the F-35 program and to impose sanctions under the Countering America's Adversaries Through Sanctions Act (CAATSA).",
+   "whyRating": "The announcement is an on-record statement by the ministry, reported by AP, Reuters and dpa. The written notification to Washington is attributed to Türkiye Today. The physical removal has not been independently verified; the rating is for the announcement.",
+   "assessment": "If confirmed, the removal addresses the principal U.S. objection to Turkish F-35 participation and to the CAATSA sanctions, though readmission and sanctions relief require U.S. decisions not yet announced. Watch for the systems' destination and Washington's response.",
+   "sources": [
+    {
+     "label": "AP: Turkey says its Russian S-400s have left the country",
+     "url": "https://apnews.com/article/turkey-us-russia-missile-systems-fighter-jets-b685fdc39d6bb59ed51bd9c34d0d2cd6",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Türkiye Today: Türkiye removes S-400 systems, notifies US in writing",
+     "url": "https://www.turkiyetoday.com/nation/turkiye-removes-s-400-systems-notifies-us-in-writing-3235546",
+     "kind": "Independent"
+    },
+    {
+     "label": "OSINT613: S-400 systems no longer on Turkish soil",
+     "url": "https://x.com/OSINT613/status/2138191063106068833",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "leverkusen-collapse",
+   "category": "World",
+   "headline": "German police suspect a deliberate blast after a Leverkusen apartment building collapse kills eight",
+   "short": "Leverkusen building collapse kills eight",
+   "oneLiner": "Eight people have been found dead after an explosion brought down a residential building in Leverkusen, western Germany; police suspect the blast was deliberate, and a 56-year-old suspect is in hospital in critical condition.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "Police statements reported by dpa, AP and Reuters.",
+   "whatHappened": "A multi-storey residential building in Leverkusen collapsed after an explosion late on Dec. 28. The German news agency dpa reported that an eighth body was recovered from the rubble on Wednesday morning. Police said they suspect the blast was deliberate; investigators searched the car of a 56-year-old suspect and recovered mobile phones and a tablet from the rubble. AP reported that the suspect, seriously injured in the collapse, is in critical condition and has not been questioned. No motive has been stated.",
+   "whyRating": "The death toll and investigative steps come from police and were reported by dpa, AP and Reuters. The deliberate cause is a police suspicion, attributed as such, and the toll may still change, so the story is 4/5.",
+   "assessment": "Investigators will need the suspect's account or forensic evidence to establish motive. Watch for a final toll, the findings on the explosive's origin, and any charges.",
+   "sources": [
+    {
+     "label": "dpa: Eighth body found in rubble of collapsed residential block",
+     "url": "https://www.dpa-international.com/general-news/urn:newsml:dpa.com:20090101:261230-930-216475",
+     "kind": "Legacy"
+    },
+    {
+     "label": "AP: Suspect in deadly German building collapse is hospitalized and unresponsive",
+     "url": "https://apnews.com/article/leverkusen-germany-building-collapse-explosion-413353cbe14bf1e4b79fffa45b980388",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Reuters: German police suspect blast that killed eight was deliberate",
+     "url": "https://www.reuters.com/world/death-toll-rises-seven-deadly-building-collapse-germany-2026-12-30/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: Explosion brings down residential building in Leverkusen",
+     "url": "https://x.com/OSINT613/status/2138162632741753316",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "google-gemini-breach",
+   "category": "Tech",
+   "headline": "Google says an attacker copied code from two Gemini 4 models out of a separate testing environment",
+   "short": "Google says attacker copied Gemini model code",
+   "oneLiner": "Google said an attacker broke into a separate cloud environment used to test Gemini models on Dec. 24 and 25, through a vulnerability involving an employee credential, and copied code from two Gemini 4 models; it reported no sign that customer data was reached.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "Company statement relayed by Reuters and technology outlets.",
+   "whatHappened": "Google said on Dec. 29 that an attacker accessed a cloud testing environment that was not connected to its production systems on Dec. 24 and 25, exploiting \"a vulnerability involving an employee credential,\" and copied code from two recently released Gemini 4 models before the intrusion was blocked. The company said it found no indication that customer, user or training data was reached and that it is working with law enforcement; Decrypt reported that the FBI is investigating. Google has not said how much was taken or whether model weights were copied.",
+   "whyRating": "The account comes from Google and was reported by Reuters, Decrypt and PCMag; we could not review Google's own statement directly, and the scope of the theft is not disclosed, so the story is 4/5.",
+   "assessment": "Theft of frontier model code, if it included weights, would be among the most consequential AI security incidents to date. Watch for disclosure of what was copied, attribution of the attacker, and any regulatory response on model security.",
+   "sources": [
+    {
+     "label": "Reuters: Google says hacker stole code of two Gemini AI models",
+     "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Decrypt: FBI investigates hack that stole Google AI model code",
+     "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+     "kind": "Independent"
+    },
+    {
+     "label": "PCMag: Hacker steals copies of code from two recent Gemini models",
+     "url": "https://www.pcmag.com/news/hacker-steals-copies-of-code-from-2-recent-google-gemini-ai-models",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "markets-dec-30",
+   "category": "Markets",
+   "headline": "U.S. stocks slip on weakness in large technology shares; Asia ends mostly higher and oil falls more than 1%",
+   "short": "Wall Street slips; Asia gains; oil falls",
+   "oneLiner": "The S&P 500 fell 0.34% to 7,393.40 on Tuesday and the Nasdaq Composite 0.61% to 24,936.33; on Wednesday the Nikkei 225 rose 0.5% to 61,060.46 and Brent crude fell more than 1%.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Exchange closing data reported by AP and market-data services.",
+   "whatHappened": "On Tuesday, Dec. 29, the S&P 500 fell 0.34% to 7,393.40, 5.44% below its Oct. 6 record of 7,818.93; the Nasdaq Composite fell 0.61% to 24,936.33; and the Dow Jones Industrial Average slipped 25.98 points to 50,455.94. AP reported that roughly 58% of S&P 500 stocks fell, highly valued technology shares weighed most, and Treasury yields rose. On Wednesday, the Nikkei 225 closed 0.5% higher at 61,060.46, the Hang Seng rose 1% to 22,725 and the Shanghai Composite 0.6% to 3,583. Brent crude fell more than 1%, to about $88 a barrel, as traders looked past the Houthi attacks and the Cuba strike and data showed a rise in U.S. crude stockpiles, Reuters reported.",
+   "whyRating": "Index levels are exchange data reported consistently by AP, market-data services and regional outlets; the explanations for the moves are attributed to the reporting outlets.",
+   "assessment": "Markets are treating the Cuba strike and Gulf attacks as contained, with year-end positioning in technology shares the larger driver. Watch the final sessions of the year and whether shipping attacks begin to lift energy risk premiums.",
+   "sources": [
+    {
+     "label": "Portfolio Terminal: Stock market close, Dec. 29, 2026",
+     "url": "https://portfolio-terminal.com/markets/stock-market-close/december-29-2026",
+     "kind": "Independent"
+    },
+    {
+     "label": "AP: How major U.S. stock indexes fared Tuesday",
+     "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-a258be904578b15928e8122c9aebd531",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Kabutan: Nikkei 225 close on the 30th",
+     "url": "https://en.kabutan.com/jp/news/n202612300774",
+     "kind": "Independent"
+    },
+    {
+     "label": "Reuters: Oil falls more than 1% as investors shrug off recent attacks",
+     "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "tucson-f16-collision",
+   "category": "Aviation",
+   "headline": "Two Taiwanese F-16s collide while taxiing at Tucson International Airport; all three pilots escape",
+   "short": "Taiwanese F-16s collide while taxiing at Tucson",
+   "oneLiner": "Two F-16s operated by Taiwan's air force collided on a taxiway at Tucson International Airport on Tuesday, causing a fire; the FAA said the trailing jet struck the lead aircraft after a controller told it to stop, and all three pilots escaped.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Statements by Taiwan's Air Force Command and the FAA.",
+   "whatHappened": "The Federal Aviation Administration (FAA) said an air traffic controller instructed the lead F-16 to stop for another aircraft while taxiing on Dec. 29, and the trailing F-16 struck its tail; a fire followed and was extinguished. Taiwan's Air Force Command said the two jets, one single-seat and one two-seat, are stationed at Morris Air National Guard Base, which shares the airport and is home to the Arizona Air National Guard's 162nd Wing, where Taiwanese F-16 crews train. All three pilots exited safely. The FAA said it will investigate. Early reports, including Reuters, identified the jets as Arizona Air National Guard aircraft.",
+   "whyRating": "The identification and sequence of events rest on primary statements from Taiwan's Air Force Command and the FAA, reported by AP, F-16.net and the Taipei Times. The early misidentification of the jets is noted in Splits.",
+   "assessment": "The incident is a ground mishap rather than an operational loss, but it raises questions over repair costs and the training pipeline for Taiwan's F-16 fleet. Watch the FAA's findings on the taxi instruction and spacing.",
+   "sources": [
+    {
+     "label": "AP: Two Taiwanese military jets collide on the ground at Tucson airport",
+     "url": "https://apnews.com/article/military-jets-collide-tucson-arizona-6a35443f1cb5f7b9892418469c336147",
+     "kind": "Legacy"
+    },
+    {
+     "label": "F-16.net: Two Taiwanese F-16s collide while taxiing at Tucson",
+     "url": "https://www.f-16.net/f-16-news-article5378.html",
+     "kind": "Independent"
+    },
+    {
+     "label": "Taipei Times: Report on the Tucson collision",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870344",
+     "kind": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "owerri-erj145-crash",
+   "category": "Aviation",
+   "headline": "XE Jet Embraer ERJ-145 crashes on approach to Owerri, Nigeria, killing four of its five crew",
+   "short": "Nigerian ERJ-145 crash near Owerri kills four",
+   "oneLiner": "An XE Jet Embraer ERJ-145 flying from Abuja crashed near Owerri's Sam Mbakwe International Cargo Airport on the night of Dec. 28, minutes after being cleared to land; four of the five crew, including a Ukrainian pilot, died and the first officer survived.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "Specialist aviation press, the operator's statement and national media.",
+   "whatHappened": "The aircraft, carrying only its five crew, came down in Afiogu village near Owerri in south-eastern Nigeria on the night of Dec. 28, shortly after receiving landing clearance. Four crew members, among them a Ukrainian pilot, were killed; the first officer was the sole survivor. XE Jet released the names of the victims on Dec. 29 after informing their families, and the Nigerian newspaper Punch reported that the flight recorder has been recovered. The cause has not been determined.",
+   "whyRating": "The core facts are reported consistently by FlightGlobal, the BBC and Nigerian outlets, with the victims named by the operator. The cause and the circumstances of the approach are not yet established, so the story is 4/5.",
+   "assessment": "With the recorder recovered, an early factual account from Nigerian investigators should clarify whether weather, approach procedures or a technical fault played a part. Watch for a preliminary report.",
+   "sources": [
+    {
+     "label": "FlightGlobal: Nigerian ERJ-145 fatally crashes on approach to Owerri airport",
+     "url": "https://www.flightglobal.com/ops-safety/2026/12/nigerian-erj-145-fatally-crashes-on-approach-to-owerri-airport/",
+     "kind": "Independent"
+    },
+    {
+     "label": "BBC: Ukrainian pilot among four killed near Nigerian airport",
+     "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Punch: XE Jet crash kills four, black box recovered",
+     "url": "https://punchng.com/xejet-crash-kills-four-black-box-recovered/",
+     "kind": "Independent"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "Houthi claims of attacks on Saudi energy storage sites at Jazan and Najran (1/5).",
+  "The Houthi-run health ministry's toll of 28 killed in a strike on Mocha, with other reports citing 15 and 37 (1/5).",
+  "The IRGC Navy's claim, via Tasnim, that three tankers struck mines in the Strait of Hormuz under U.S. air cover (1/5).",
+  "That Iran supplied the drones or technology at the Havana shipyard: President Trump said only that it \"could have been Iran\"; a Reuters report describes an unpublished 2025 Israeli intelligence assessment of Iranian drone transfers to Cuba (unverified, 2/5).",
+  "A Sudanese military source's claim that 25 drones shot down over Gedaref were launched from Ethiopia (one anonymous source from a party to the conflict, 2/5).",
+  "An Al Arabiya report, citing unnamed U.S. officials, that Israeli Prime Minister Gadi Eisenkot is open to a partial withdrawal from southern Syria; Eisenkot earlier denied any planned withdrawal (2/5)."
+ ],
+ "splits": [
+  {
+   "topic": "U.S.-Cuba talks",
+   "detail": "President Trump describes daily, even hourly, contacts in which Secretary Rubio delivers U.S. terms; Cuban officials deny any talks, according to ABC News. Reports of a Rubio call with Raúl Castro's grandson rest on unnamed sources."
+  },
+  {
+   "topic": "The Havana shipyard threat",
+   "detail": "The administration and UN Ambassador Mike Waltz describe an offensive drone, missile and explosive-submersible program; Havana rejects the claim, and Zachary Kallenborn, a drone specialist at King's College London, told AFP the drones appeared \"fairly small, somewhat unsophisticated.\" No independent evidence has been published."
+  },
+  {
+   "topic": "The Tucson collision",
+   "detail": "Early reports, including Reuters, identified the F-16s as Arizona Air National Guard jets; AP, the FAA's account and Taiwan's Air Force Command identify them as Taiwanese aircraft based at Tucson."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "AFP: Trump hails 'extremely good' Cuba talks",
+   "url": "https://www.afp.com/en/trump-hails-extremely-good-cuba-talks-world-warns-against-more-strikes",
+   "kind": "Legacy"
+  },
+  {
+   "label": "OSINT613: Cuba denies talks (citing ABC News)",
+   "url": "https://x.com/OSINT613/status/2138221165034512867",
+   "kind": "OSINT"
+  },
+  {
+   "label": "AP: Two Taiwanese military jets collide at Tucson",
+   "url": "https://apnews.com/article/military-jets-collide-tucson-arizona-6a35443f1cb5f7b9892418469c336147",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Reuters: Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
+   "url": "https://www.reuters.com/world/us/two-f-16-fighter-jets-collide-arizona-runway-pilots-safe-kvoa-reports-2026-12-29/",
+   "kind": "Legacy"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ]
+}
