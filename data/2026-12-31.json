@@ -1,0 +1,480 @@
+{
+ "date": "Thu Dec 31, 2026",
+ "tagline": "A daily summary of the most significant world, defense, U.S., market, and technology developments, drawn from a wide range of sources, including independent and open-source reporting. Coverage is nonpartisan: sources are judged on accuracy and track record, not affiliation or prominence. Each story is rated for veracity based on the strength of its sourcing.",
+ "window": "",
+ "items": [
+  {
+   "id": "iran-ready-for-war",
+   "category": "Defense",
+   "headline": "Iran's foreign minister says his country is ready for war as reports say Trump weighed renewed strikes",
+   "short": "Iran warns it is ready for a return to war",
+   "oneLiner": "Iranian Foreign Minister Abbas Araghchi warned on Thursday that Iran is ready for war, after reports that President Trump met national security officials on Wednesday to discuss options including renewed military action.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "On-record public statements; the account of the presidential meeting rests on unnamed sources.",
+   "whatHappened": "\"Do not threaten us. We are ready for war, more ready than any time before,\" Araghchi said on Thursday, Dec. 31, adding that the whole region should be careful, according to Reuters. He said he saw no seriousness on the U.S. side about reaching an agreement. Reuters, citing two people familiar with the talks, and The New York Times, citing U.S. and Israeli officials, reported that President Trump discussed options for the 10-month conflict at Mar-a-Lago on Wednesday. The Times reported that he has not made a final decision. Qatar said on Thursday that it and Oman are holding new discussions aimed at de-escalation.",
+   "hostileClaims": [
+    {
+     "source": "Iranian military",
+     "claim": "Seven tankers caught fire after striking sea mines in the Strait of Hormuz, and any vessel using what Iran calls unauthorized routes would face further explosions.",
+     "note": "Reuters could not verify the claim. U.S. Central Command has previously disputed similar claims. These sources' reporting is consistently false or inaccurate; the claim is included for context only and is unverified."
+    },
+    {
+     "source": "Iranian Foreign Minister Abbas Araghchi",
+     "claim": "Reports that Trump was considering new strikes were intended to undermine diplomatic efforts, and the United States is not serious about reaching an agreement.",
+     "note": "These sources' reporting is consistently false or inaccurate; the claim is included for context only and is unverified."
+    }
+   ],
+   "whyRating": "Araghchi's remarks were public and were reported by Reuters, AP and CNBC; the story records that he made them, not the assertions contained in them. Reuters and The New York Times separately reported the presidential meeting, both citing unnamed officials; the White House had not confirmed it to CNBC, and no decision to strike has been reported. Rated 4/5 for the public statements.",
+   "assessment": "The reported deliberation and Tehran's public warning raise the risk of renewed major combat, and oil prices reacted immediately on Thursday. The administration has previously backed away from plans to resume strikes and has relied in recent months on economic pressure. Watch for any on-record White House statement, movement by U.S. forces, and whether the Qatari and Omani contacts produce talks.",
+   "sources": [
+    {
+     "label": "Reuters via Al-Monitor: Iran warns it is ready for return to war",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes",
+     "kind": "Legacy"
+    },
+    {
+     "label": "CNBC: Oil prices jump 6% on report Trump is weighing major new strikes on Iran",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: Oman's foreign minister speaks with Qatar",
+     "url": "https://x.com/Osint613/status/2138574032819945606",
+     "kind": "OSINT"
+    },
+    {
+     "label": "OSINT613: Israeli defense minister on readiness regarding Iran",
+     "url": "https://x.com/Osint613/status/2138577109773889966",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "russia-ukraine-new-year-truce",
+   "category": "World",
+   "headline": "U.S.-brokered New Year ceasefire between Russia and Ukraine appears to hold as both sides complete a 1,400-prisoner exchange",
+   "short": "New Year truce holds; 1,400 prisoners exchanged",
+   "oneLiner": "The 48-hour ceasefire that began Wednesday appeared to be holding on Thursday morning, and Russia and Ukraine each returned 350 more prisoners in the second stage of their exchange.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "Official U.S. monitoring announcement and accounts from both belligerents, corroborated by overnight reporting.",
+   "whatHappened": "The ceasefire began at 11:01 p.m. Kyiv time on Wednesday, Dec. 30 (3:01 p.m. CT), and is due to last 48 hours. U.S. European Command said it continues to facilitate a monitoring mechanism between the two sides. The BBC reported a quiet night in Kyiv and across Ukraine, with no air raid sirens or reports of frontline fighting. On Thursday, another 350 Ukrainian prisoners returned, and Russia's Defense Ministry confirmed that 350 people were returned to Russia, according to The Kyiv Independent. An equal number had been exchanged on Wednesday, bringing the total to 1,400. Before the truce, Russian strikes cut power in seven of Kyiv's ten districts. Ukraine's General Staff urged civilians to continue heeding air raid alerts.",
+   "whyRating": "The start of the truce is documented by U.S. European Command. Both governments reported matching figures for the exchanges, and the BBC's correspondents reported the quiet night. Compliance across the entire front cannot yet be established independently, so the story is rated 4/5.",
+   "assessment": "This is the second of three holiday truces; the third is scheduled around Orthodox Christmas in January. Earlier temporary ceasefires did not produce a lasting settlement, and both sides have accused the other of violations. Watch for reported breaches before the truce ends and for confirmation of a further prisoner exchange or resumed peace talks in January.",
+   "sources": [
+    {
+     "label": "The Kyiv Independent: second stage of the prisoner exchange",
+     "url": "https://x.com/KyivIndependent/status/2138584431447445845",
+     "kind": "Independent"
+    },
+    {
+     "label": "The Kyiv Independent: U.S. monitors New Year ceasefire",
+     "url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/",
+     "kind": "Independent"
+    },
+    {
+     "label": "BBC: New year ceasefire between Russia and Ukraine appears to be holding",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+     "kind": "Legacy"
+    },
+    {
+     "label": "CBS News: Ukraine and Russia swap more prisoners as New Year's ceasefire takes effect",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "cuba-embassy-alert",
+   "category": "World",
+   "headline": "U.S. Embassy tells Americans in Cuba to consider leaving as Díaz-Canel vows not to surrender",
+   "short": "U.S. warns Americans in Cuba; Havana defiant",
+   "oneLiner": "The U.S. Embassy in Havana advised Americans on Wednesday to consider departing Cuba, while President Miguel Díaz-Canel said his country would not surrender or kneel before the United States.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Published U.S. Embassy security alert and on-record remarks by Cuba's president.",
+   "whatHappened": "A security alert issued by the U.S. Embassy in Havana on Wednesday, Dec. 30, said the security environment in Cuba is complex and can change quickly. It advised all Americans to limit their visibility in public, consider sheltering in place and consider departing. José Martí International Airport in Havana remains operational, and some flights have resumed, the embassy said. The Federal Aviation Administration has reopened most Cuban airspace to U.S. airlines following Monday's strike on a naval shipyard in Havana. In an interview with state-run Radio Rebelde, Díaz-Canel said Cubans were not prepared \"to surrender and kneel before the empire.\" He disputed the U.S. claim that the targeted facilities posed a threat.",
+   "whyRating": "The travel warning is taken directly from the embassy's alert. Díaz-Canel's broadcast remarks were reported by AFP and Fox News. His assertions about the shipyard are recorded as his position and are not independently verified. Rated 5/5 for the warning and the statements themselves.",
+   "assessment": "Washington has not publicly detailed its demands, and the embassy's warning comes as President Trump has threatened further attacks. Havana's response rules out political concessions in public while both sides continue to dispute whether negotiations exist. Watch for changes to embassy staffing, flight availability and further U.S. military activity.",
+   "sources": [
+    {
+     "label": "U.S. Embassy in Cuba: Security Alert, December 30, 2026",
+     "url": "https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-30-2026/",
+     "kind": "Primary"
+    },
+    {
+     "label": "AFP via ABC News Australia: Cuban president vows not to kneel",
+     "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Fox News: Cuban president vows Cuba will never submit",
+     "url": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "us-chinese-cars-copper",
+   "category": "US",
+   "headline": "Trump signs a ban on Chinese cars and imposes new tariffs on refined copper; Beijing protests",
+   "short": "Trump signs Chinese car ban and copper tariffs",
+   "oneLiner": "President Trump signed the Connected Vehicle Security Act on Wednesday and ordered a 15% tariff on refined copper from Jan. 1; China's Foreign Ministry said it firmly opposes the measures.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Published White House proclamation, congressional record and on-record Chinese Foreign Ministry statement.",
+   "whatHappened": "The bipartisan Connected Vehicle Security Act, passed by Congress on Dec. 17, bans the import, manufacture and sale of Chinese motor vehicles and related technology until at least 2042 and allows the Commerce Department to extend the ban, the BBC reported. It also applies to vehicles from North Korea, Iran and Russia and extends restrictions on Chinese heavy trucks and buses to 2032. Separately, a proclamation signed under Section 232 sets a 15% tariff on most refined copper imports from 12:01 a.m. ET on Jan. 1, 2027, rising to 30% on Jan. 1, 2028. The administration cited national security and the need to expand domestic copper refining. Chinese Foreign Ministry spokesperson Mao Ning said on Thursday that the United States had politicized and weaponized economic and trade issues and that China would safeguard its rights and interests.",
+   "whyRating": "The copper tariff is confirmed by the text of the White House proclamation. The signing of the vehicle law was announced by the White House and reported by the BBC and Reuters, and China's response appears in its Foreign Ministry's published remarks. Rated 5/5.",
+   "assessment": "High tariffs had already kept most Chinese cars out of the U.S. market, but legislation makes the restriction more durable. The copper duty will raise costs for importers and may pass through to manufacturers. Beijing has not announced a specific countermeasure; its response, and the Commerce Department's forthcoming additions to copper-related tariffs, are the next indicators.",
+   "sources": [
+    {
+     "label": "White House: Proclamation on refined copper imports",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+     "kind": "Primary"
+    },
+    {
+     "label": "Congress.gov: H.R.8730, Connected Vehicle Security Act of 2026",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
+     "kind": "Primary"
+    },
+    {
+     "label": "China Foreign Ministry: Mao Ning's press conference, Dec. 31",
+     "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261231_12089481.html",
+     "kind": "Primary"
+    },
+    {
+     "label": "BBC: Trump signs legislation to ban Chinese cars from US market",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Reuters: Trump signs legislation to ban Chinese cars through at least 2042",
+     "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "riyadh-missile-intercepted",
+   "category": "Defense",
+   "headline": "Saudi-led coalition says it destroyed a Houthi ballistic missile fired toward Riyadh after an evacuation warning",
+   "short": "Saudi coalition intercepts missile toward Riyadh",
+   "oneLiner": "The Saudi-led coalition said it destroyed a ballistic missile launched by Yemen's Houthis toward a downtown Riyadh tower, after the Houthis urged people to leave the building.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "Statement by a party to the conflict, partly corroborated by on-the-scene reporting.",
+   "whatHappened": "Late Wednesday, Saudi authorities said they had destroyed a ballistic missile fired by Yemen's Houthis at a tower in downtown Riyadh, with no immediate reports of damage or casualties, Reuters reported. Earlier on Wednesday, coalition spokesperson Maj. Gen. Turki al-Malki said Saudi air defenses had intercepted two cruise missiles and two drones, and he promised a military response against the sources of the threat.",
+   "hostileClaims": [
+    {
+     "source": "Houthi movement",
+     "claim": "A commercial tower in Riyadh was a target for the Houthis, who urged people to evacuate it.",
+     "note": "These sources' reporting is consistently false or inaccurate; the claim is included for context only and is unverified."
+    }
+   ],
+   "whyRating": "The interception is reported by Saudi authorities, who are a party to the war, and was not independently confirmed. Earlier Wednesday interceptions were announced separately by the coalition spokesperson. Rated 4/5.",
+   "assessment": "The exchange extends a campaign in which Houthi attacks have threatened Saudi airports, energy facilities and landmark buildings. The coalition had already promised a military response on Wednesday. Watch for further Saudi strikes in Yemen and for any effect on commercial travel and shipping through the Red Sea.",
+   "sources": [
+    {
+     "label": "Reuters: Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+     "url": "https://www.reuters.com/world/middle-east/yemens-houthis-urge-evacuation-riyadh-commercial-tower-say-it-is-target-2026-12-30/",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Reuters via Al-Monitor: Riyadh interception and Iran crisis",
+     "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Al Arabiya: Saudi-led coalition intercepts cruise missiles and drones",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/30/saudiled-coalition-intercepts-houthi-cruise-missiles-and-drones-vows-response",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "somalia-transfers-ban",
+   "category": "US",
+   "headline": "Trump signs an executive order prohibiting money transfers to Somalia from or through the United States",
+   "short": "Trump bans money transfers to Somalia",
+   "oneLiner": "An executive order signed Wednesday prohibits transfers of funds to Somalia from or through the United States, with limited exemptions and a temporary Treasury license.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Published White House fact sheet and the text of the order.",
+   "whatHappened": "President Trump issued the order on Wednesday, Dec. 30. It covers transfers from or through the United States and transfers by U.S. persons wherever located. Exemptions apply to official U.S. government business and to humanitarian assistance and commercial activities authorized by the Treasury Department. The White House said the order is intended to prevent U.S. resources from reaching terrorists, citing al-Shabaab, an al-Qaeda affiliate. The president has alleged, without presenting specific evidence, that proceeds of welfare fraud sent to Somalia reached the group. A Treasury license allows transactions initiated on or before Dec. 30, as well as commercial transactions, until 11:01 p.m. CT on March 2, 2027 (12:01 a.m. ET on March 3), subject to existing sanctions. Somalia received $3.13 billion in personal remittances worldwide in 2025, equal to 24% of its GDP, according to its central bank, which had warned that restrictions could push transfers into informal channels.",
+   "whyRating": "The order and its stated purpose are documented by the White House and reported consistently by Al Jazeera. The president's allegations about the destination of particular funds are attributed to him and are not established here. Rated 5/5 for the issuance and terms of the order.",
+   "assessment": "The measure affects a country where remittances account for nearly a quarter of economic output. Much will depend on how broadly Treasury grants licenses for humanitarian and commercial payments before March 3. Watch for Treasury guidance, responses from U.S. money-transfer companies and any legal challenge.",
+   "sources": [
+    {
+     "label": "White House: Fact sheet on ending money transfers to Somalia",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
+     "kind": "Primary"
+    },
+    {
+     "label": "White House on X: announcement of the Somalia order",
+     "url": "https://x.com/WhiteHouse/status/2138468400364155033",
+     "kind": "Primary"
+    },
+    {
+     "label": "Al Jazeera: Trump signs order banning money transfers to Somalia",
+     "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "markets-dec-31",
+   "category": "Markets",
+   "headline": "Oil prices jump on renewed Iran war concerns as Asian stocks turn mixed on a thinly traded final day",
+   "short": "Oil jumps; Asian stocks mixed as year ends",
+   "oneLiner": "Brent crude rose 5.9% to $89.31 a barrel by 5:30 a.m. ET on Thursday, while stock markets that remained open traded mixed and China reported a third straight month of contracting factory activity.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Recorded market prices and official Chinese statistical release.",
+   "whatHappened": "CNBC reported Brent crude at $89.31 and U.S. West Texas Intermediate at $80.88, both up 5.9%, at 5:30 a.m. ET (4:30 a.m. CT) on Thursday. Brent is on course for a 47% gain in 2026, its largest since 2021. In earlier AP readings, Brent was up 4.1% at $87.78. Hong Kong's Hang Seng rose 0.2% to 22,773.48 and Shanghai's Composite gained 0.8% to 3,610.97, while Australia's S&P/ASX 200 fell 0.9% to 8,994.50. Markets in Japan, South Korea and Germany were closed. China's official manufacturing purchasing managers' index edged up to 49.5 in December from 49.4, remaining below the 50 mark that separates expansion from contraction; medium-sized and small manufacturers contracted faster than in November.",
+   "whyRating": "Market figures come from AP and CNBC at different points in the session; the differences reflect intraday movement. China's data were released by its National Bureau of Statistics and matched the Reuters poll forecast. Rated 5/5.",
+   "assessment": "Energy markets are pricing in the possibility of a return to major U.S. strikes on Iran, while equity markets remain comparatively subdued in light holiday trading. China's factory figures point to weak demand as the country faces new U.S. trade restrictions. Watch Thursday's U.S. session, the last of the year; U.S. markets are closed Friday.",
+   "sources": [
+    {
+     "label": "CNBC: Oil prices jump 6%",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "AP via Yahoo Finance: Global shares mixed as some Asian markets close",
+     "url": "https://ca.finance.yahoo.com/news/tokyo-other-asian-markets-closed-062438805.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "China State Council Information Office: December manufacturing PMI",
+     "url": "http://english.scio.gov.cn/pressroom/2026-12/31/content_118834928.html",
+     "kind": "Primary"
+    },
+    {
+     "label": "CNBC: China's factory activity contracts for a third straight month",
+     "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "north-korea-russia-china",
+   "category": "Defense",
+   "headline": "Kim Jong Un pledges Putin \"all possible assistance\" and names closer ties with China as a priority for 2027",
+   "short": "Kim pledges Putin all possible assistance",
+   "oneLiner": "North Korean leader Kim Jong Un promised Russian President Vladimir Putin unwavering political support and all possible assistance in a New Year's message reported Thursday.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "North Korea's own published text establishes what Kim wrote; it does not independently establish future actions.",
+   "whatHappened": "Kim's message, sent Wednesday in reply to a letter from Putin and published on the front page of Thursday's Rodong Sinmun, cited the two countries' Treaty on Comprehensive Strategic Partnership. \"The determination of myself and our government to provide unwavering political support and all possible assistance\" is firm, Kim wrote, according to The Korea Herald's translation. The newspaper noted that the phrase was absent from his previous two published New Year's messages to Putin. In a policy address on Tuesday, which became public on Wednesday, Kim said North Korea should give greater importance to relations with China in 2027. He also vowed to deploy more long-range missiles, The New York Times reported.",
+   "whyRating": "The statements were published by North Korean state media and are direct evidence of what the government communicated. The Korea Herald reported the message to Putin, and Lianhe Zaobao reported the address concerning China. The rating covers the existence and content of the statements only. Rated 5/5.",
+   "assessment": "Pyongyang is signaling that closer relations with Beijing will not come at the expense of its partnership with Moscow. Kim did not specify what additional assistance he intends to provide. Watch for further North Korean arms transfers to Russia, missile deployments and visits between the three countries' officials.",
+   "sources": [
+    {
+     "label": "KCNA: Kim Jong Un sends message to the President of the Russian Federation",
+     "url": "http://www.kcna.kp/en/article/detail/3172e7e28016f77c7f7f89d750415b20",
+     "kind": "Primary"
+    },
+    {
+     "label": "The Korea Herald: Kim puts China first, then pledges Putin all possible assistance",
+     "url": "https://www.koreaherald.com/article/10985258",
+     "kind": "Independent"
+    },
+    {
+     "label": "Yonhap: N. Korea's Kim vows unshakable support for Putin",
+     "url": "https://en.yna.co.kr/view/AEN20261231000300315",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Lianhe Zaobao: Kim calls for greater emphasis on ties with China",
+     "url": "https://www.zaobao.com.sg/en/news/china/kim-jong-un-calls-greater-emphasis-ties-china-next-year",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "unifil-mandate-ends",
+   "category": "Defense",
+   "headline": "UN peacekeeping force in Lebanon ends its mandate after nearly five decades and begins a year-long withdrawal",
+   "short": "UNIFIL mandate ends; Lebanon withdrawal begins",
+   "oneLiner": "The mandate of the United Nations Interim Force in Lebanon concludes Thursday, and the mission, established in 1978, will withdraw over the coming year.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Official statement of the UN Secretary-General's spokesperson.",
+   "whatHappened": "The spokesperson for UN Secretary-General António Guterres said the United Nations Interim Force in Lebanon (UNIFIL) concludes its mandate on Thursday, Dec. 31. The mission will begin an orderly drawdown and withdrawal to be completed within one year, while carrying out priority functions requested in Security Council resolutions 2790 (2025) and 2844 (2026). UNIFIL was established in 1978 and has monitored the area between Lebanon and Israel, supported implementation of resolution 1701 and facilitated humanitarian access. Guterres praised the peacekeepers on Wednesday, saying they had saved countless lives, France 24 reported.",
+   "whyRating": "The end of the mandate and the withdrawal timetable are stated by the United Nations itself and were reported by France 24 and OSINT613. Rated 5/5.",
+   "assessment": "The withdrawal begins while southern Lebanon remains unsettled after Israel's campaign against Hezbollah. The phased timetable is intended to avoid an abrupt security vacuum. Watch for the distribution of monitoring duties between the Lebanese army and other parties, and for any incidents during the first phase of the drawdown.",
+   "sources": [
+    {
+     "label": "United Nations: Statement on the conclusion of UNIFIL's mandate",
+     "url": "https://www.un.org/sg/en/content/sg/statements/2026-12-30/statement-attributable-the-spokesperson-for-the-secretary-general-the-conclusion-of-unifils-mandate",
+     "kind": "Primary"
+    },
+    {
+     "label": "UNIFIL: Security Council adopts resolution 2844 (2026)",
+     "url": "https://unifil.unmissions.org/en/press-releases/security-council-adopts-resolution-2844-2026",
+     "kind": "Primary"
+    },
+    {
+     "label": "France 24: Guterres hails UN peacekeepers in Lebanon",
+     "url": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: UNIFIL drawdown in coordination with the Lebanese army",
+     "url": "https://x.com/Osint613/status/2138548134842335591",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "kashmir-avalanche",
+   "category": "World",
+   "headline": "Avalanche buries a remote Kashmir village, killing at least 28 as dozens remain missing",
+   "short": "Kashmir avalanche kills at least 28",
+   "oneLiner": "At least 28 people have died and 60 more are missing after an avalanche struck GG Sheikh village in Indian-administered Kashmir, officials told the BBC.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "B",
+   "sourceGradeNote": "Regional officials' preliminary figures, which remain incomplete.",
+   "whatHappened": "The avalanche buried homes in GG Sheikh, in the Gurez valley of Bandipora district, near the Line of Control separating Indian- and Pakistan-administered Kashmir. Reports emerged on Wednesday afternoon during an exceptionally heavy period of snowfall. By Thursday, officials said at least 28 people had died and 60 were missing, the BBC reported. Jammu and Kashmir Chief Minister Omar Abdullah said early indications suggested the death toll could reach about 60 and that National Disaster Response Force teams were being mobilized. Blocked roads, poor communications and heavy snow that prevented helicopters from landing have hampered rescue efforts. Prime Minister Narendra Modi announced financial assistance for victims' families.",
+   "whyRating": "The avalanche and the rescue operation are confirmed by regional officials and reported by the BBC and Reuters, via Al Jazeera. The casualty count comes from the BBC's later report and may change; earlier figures covered different periods of the wider snowfall. Rated 4/5.",
+   "assessment": "The village had already been cut off by snow for about a week, according to a local official cited by Reuters, which limits the prospect of a rapid evacuation. The final toll is likely to rise once rescuers can reach all buried homes. Watch for an official consolidated count and the reopening of access routes.",
+   "sources": [
+    {
+     "label": "BBC: At least 28 dead and dozens missing after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+     "kind": "Legacy"
+    },
+    {
+     "label": "Reuters via Al Jazeera: Dozens feared dead as avalanche hits Kashmir village",
+     "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+     "kind": "Legacy"
+    },
+    {
+     "label": "OSINT613: Kashmir chief minister on the avalanche",
+     "url": "https://x.com/Osint613/status/2138553456830873815",
+     "kind": "OSINT"
+    }
+   ]
+  },
+  {
+   "id": "ecuador-cuenca-crash",
+   "category": "Aviation",
+   "headline": "Ecuadorian Air Force plane crashes during an emergency landing in Cuenca after reporting total loss of flight controls",
+   "short": "Ecuadorian military plane crashes in Cuenca",
+   "oneLiner": "An Ecuadorian Air Force Beechcraft King Air 350i overran the runway in Cuenca on Wednesday and struck nearby buildings; officials confirmed deaths and injuries and suspended airport operations.",
+   "veracity": 4,
+   "label": "Strong",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Defense ministry and civil aviation statements; casualty figures are preliminary.",
+   "whatHappened": "Ecuador's Ministry of National Defense confirmed that the Beechcraft King Air 350i crashed during an emergency landing at Mariscal La Mar International Airport in Cuenca shortly after 3 p.m. local time on Wednesday, Dec. 30. The crew had declared an emergency after a total loss of flight controls. The aircraft went beyond the southern end of the runway, through the perimeter and into nearby buildings, and caught fire. Ecuador's civil aviation authority reported five people aboard and, in a preliminary account, three survivors. The airport suspended all flights. Video released by Cuenca's Citizen Security Council showed the aircraft leaving the airport grounds.",
+   "whyRating": "Ecuador's Defense Ministry and civil aviation authority confirmed the crash, and local video documents its aftermath. Defense specialist publication Defensa and Fox News reported the same preliminary details but differ slightly on whether the aircraft struck a home or commercial premises. A final casualty count has not been established. Rated 4/5.",
+   "assessment": "Investigators will need to determine why the crew lost flight control. Until authorities publish a consolidated count, the number of victims aboard and on the ground should be treated as provisional.",
+   "sources": [
+    {
+     "label": "Defensa: Ecuadorian Air Force King Air 350i crashes in Cuenca",
+     "url": "https://www.defensa.com/ecuador/beechcraft-king-air-350i-fuerza-aerea-ecuatoriana-estrella-deja",
+     "kind": "Independent"
+    },
+    {
+     "label": "Fox News: Cuenca airport suspends all flights after Ecuador military aircraft crash",
+     "url": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
+     "kind": "Legacy"
+    }
+   ]
+  },
+  {
+   "id": "snap-child-safety-settlement",
+   "category": "Tech",
+   "headline": "Snap agrees to pay up to $500 million and restrict teenage use of Snapchat in a settlement with state attorneys general",
+   "short": "Snap settles states' child safety claims",
+   "oneLiner": "Snap will pay up to $500 million and introduce time limits and stronger parental controls for teenage users to resolve claims by a bipartisan group of state attorneys general.",
+   "veracity": 5,
+   "label": "Confirmed",
+   "sourceGrade": "A",
+   "sourceGradeNote": "Official announcement by a participating attorney general and Snap's own statement.",
+   "whatHappened": "Tennessee Attorney General Jonathan Skrmetti announced on Wednesday, Dec. 30, that a coalition of attorneys general had reached a settlement with Snap, the owner of Snapchat. He put the value of the agreed settlement at $337 million; CNBC reported about $350 million including a separate consent judgment with Nevada. The total can rise to $500 million if more states and territories join. Payments are spread over eight years. The states alleged that Snap designed its platform to be addictive to young users and failed to address abuse. Snap said it would introduce a daily limit of 90 minutes for users aged 13 to 17 in participating states, nighttime restrictions, improved age verification and greater parental visibility into friends and group chats. The agreement takes effect Feb. 1.",
+   "whyRating": "The settlement is documented by the Tennessee attorney general and confirmed by Snap. Published totals differ slightly depending on whether the Nevada agreement is included; the underlying allegations were resolved without a trial finding. Rated 5/5 for the existence and terms of the agreement.",
+   "assessment": "The agreement follows Meta's larger settlement with the states in August and extends similar restrictions to another major platform. Watch for court approvals, additional states joining, and whether competing services adopt comparable time limits, which would lower Snapchat's daily limit to one hour.",
+   "sources": [
+    {
+     "label": "Tennessee Attorney General: States secure Snapchat settlement",
+     "url": "https://www.tn.gov/attorneygeneral/news/2026/12/30/pr26-55.html",
+     "kind": "Primary"
+    },
+    {
+     "label": "CNBC: Snap agrees to pay up to $500 million",
+     "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+     "kind": "Legacy"
+    },
+    {
+     "label": "BBC: Snapchat owner agrees to pay up to $500m",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+     "kind": "Legacy"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  "Iranian military claim that seven tankers caught fire after striking mines in the Strait of Hormuz (1/5).",
+  "Houthi claim that a commercial tower in Riyadh was a legitimate target, and Houthi claims of four further attacks in Saudi Arabia (1/5).",
+  "Reports citing unnamed officials that President Trump is considering major new strikes on Iran; no final decision has been reported (3/5).",
+  "President Trump's assertion that proceeds of U.S. welfare fraud sent to Somalia reached al-Shabaab; no specific evidence was presented (unverified)."
+ ],
+ "splits": [
+  {
+   "topic": "The cause of tanker fires in the Strait of Hormuz",
+   "detail": "Iran attributes a new series of tanker fires to sea mines. This claim is unverified (1/5). Reuters could not verify it, and U.S. Central Command has previously disputed similar Iranian claims."
+  },
+  {
+   "topic": "The Havana shipyard",
+   "detail": "Cuban President Díaz-Canel says the drones and other facilities targeted by the United States posed no threat and that some were assembly plants for household goods. President Trump has said the shipyard held powerful weapons. Neither account has been independently established."
+  },
+  {
+   "topic": "The value of Snap's settlement",
+   "detail": "The Tennessee attorney general cited $337 million. CNBC reported about $350 million, including a separate judgment with Nevada. Both report a maximum of $500 million."
+  }
+ ],
+ "splitSources": [
+  {
+   "label": "Reuters via Al-Monitor: Iran's mine claim",
+   "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes",
+   "kind": "Legacy"
+  },
+  {
+   "label": "AFP via ABC News Australia: Díaz-Canel's account of the strike",
+   "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626",
+   "kind": "Legacy"
+  },
+  {
+   "label": "Tennessee Attorney General: Snapchat settlement",
+   "url": "https://www.tn.gov/attorneygeneral/news/2026/12/30/pr26-55.html",
+   "kind": "Primary"
+  },
+  {
+   "label": "CNBC: Snap settlement",
+   "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "kind": "Legacy"
+  }
+ ],
+ "howWeRate": [
+  "Every source is judged on its track record for accuracy, not its size or reach.",
+  "Primary records, such as official logs, filings and data releases, carry the most weight.",
+  "Open-source intelligence (OSINT: ship and flight tracking, satellite imagery, geolocated video) and independent specialist reporting count alongside major outlets.",
+  "Big outlets get no free pass: a report resting on anonymous officials is capped at 2/5 unless primary records or independent sources back it.",
+  "A rating measures how well a claim is sourced, not whether the news is good or bad.",
+  "Claims sourced to Iran or its proxies (including Hamas and Hamas-run bodies such as the Gaza health ministry, civil defence and hospitals, Hezbollah and the Houthis), al-Qaeda, the Taliban and most Islamist sources are rated 1/5, unless a verified independent source reports exactly the same thing. Wire services repeating those figures do not count as verification.",
+  "Such claims are shown separately from the verified facts, marked \"Unreliable source · 1/5\", and included for context only, because these sources' reporting is consistently false or inaccurate.",
+  "A story's rating reflects its weakest claim stated as fact."
+ ]
+}
